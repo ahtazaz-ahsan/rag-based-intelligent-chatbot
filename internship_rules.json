@@ -1,0 +1,135 @@
+[
+  {
+    "id": "INT-01",
+    "content": "Internship is a mandatory requirement for BS students in the CS & IT department at Hazara University. Students must complete a minimum of 6 to 8 weeks of internship during the summer break, typically after completing Semester 6. The internship must be in a relevant field related to the student's program such as software development, networking, data analysis, artificial intelligence, or IT management.",
+    "metadata": {
+      "type": "internship_policy",
+      "category": "requirement",
+      "institution": "Hazara University",
+      "department": "CS & IT"
+    },
+    "keywords": ["internship", "mandatory", "6 weeks", "8 weeks", "summer", "semester 6", "requirement"],
+    "tags": ["INT-01", "internship_requirement"]
+  },
+  {
+    "id": "INT-02",
+    "content": "Students must get their internship organization approved by the department before starting. To get approval, students must submit the internship offer letter or acceptance email to the internship coordinator of the CS & IT department. Internships done without prior departmental approval will not be accepted or counted toward degree requirements.",
+    "metadata": {
+      "type": "internship_policy",
+      "category": "approval",
+      "institution": "Hazara University"
+    },
+    "keywords": ["internship", "approval", "offer letter", "coordinator", "department", "acceptance"],
+    "tags": ["INT-02", "internship_approval"]
+  },
+  {
+    "id": "INT-03",
+    "content": "Students are eligible to apply for internships after successfully completing Semester 4 with a CGPA of 2.00 or above. Students on academic probation or with incomplete courses may not be allowed to proceed with internship registration until their academic standing is restored.",
+    "metadata": {
+      "type": "internship_policy",
+      "category": "eligibility",
+      "institution": "Hazara University"
+    },
+    "keywords": ["internship", "eligibility", "CGPA", "semester 4", "probation", "incomplete"],
+    "tags": ["INT-03", "internship_eligibility"]
+  },
+  {
+    "id": "INT-04",
+    "content": "After completing the internship, students must submit a detailed internship report to the department. The report should include an introduction to the organization, tasks performed, skills learned, weekly log of activities, and a conclusion. The report must be submitted within 2 weeks of the internship end date. Late submission without a valid reason will result in grade deduction.",
+    "metadata": {
+      "type": "internship_policy",
+      "category": "report",
+      "institution": "Hazara University"
+    },
+    "keywords": ["internship", "report", "submission", "weekly log", "tasks", "skills", "deadline"],
+    "tags": ["INT-04", "internship_report"]
+  },
+  {
+    "id": "INT-05",
+    "content": "Internship evaluation is based on three components: the internship report (40%), a presentation or viva to the internship committee (40%), and the supervisor's evaluation form submitted by the company or organization (20%). Students must score at least 50% overall to pass the internship requirement.",
+    "metadata": {
+      "type": "internship_policy",
+      "category": "evaluation",
+      "institution": "Hazara University"
+    },
+    "keywords": ["internship", "evaluation", "report", "presentation", "viva", "supervisor", "grading", "marks"],
+    "tags": ["INT-05", "internship_evaluation"]
+  },
+  {
+    "id": "INT-06",
+    "content": "Students who fail to complete the internship or fail the internship evaluation will be required to repeat the internship in the next available summer period. Failure to complete the internship requirement will delay the student's graduation. Internship is a non-credit but mandatory degree requirement.",
+    "metadata": {
+      "type": "internship_policy",
+      "category": "failure",
+      "institution": "Hazara University"
+    },
+    "keywords": ["internship", "fail", "repeat", "graduation", "delay", "mandatory", "non-credit"],
+    "tags": ["INT-06", "internship_failure"]
+  },
+  {
+    "id": "INT-07",
+    "content": "Students may do their internship at government organizations, private companies, NGOs, startups, or research institutions, provided the work is relevant to their field of study. Remote or online internships are also acceptable if the student's role involves technical work in their area of study. The organization must be a registered entity.",
+    "metadata": {
+      "type": "internship_policy",
+      "category": "organization",
+      "institution": "Hazara University"
+    },
+    "keywords": ["internship", "organization", "government", "private", "NGO", "startup", "remote", "online", "registered"],
+    "tags": ["INT-07", "internship_organization"]
+  },
+  {
+    "id": "INT-08",
+    "content": "Students must maintain professional conduct during their internship. Any complaint from the host organization regarding unprofessional behavior, dishonesty, or misconduct will be taken seriously by the department and may result in internship cancellation and disciplinary action. Students represent Hazara University during their internship.",
+    "metadata": {
+      "type": "internship_policy",
+      "category": "conduct",
+      "institution": "Hazara University"
+    },
+    "keywords": ["internship", "conduct", "professional", "behavior", "misconduct", "complaint", "disciplinary"],
+    "tags": ["INT-08", "internship_conduct"]
+  },
+  {
+    "id": "INT-09",
+    "content": "The department maintains a list of partner organizations and companies that regularly offer internships to CS & IT students at Hazara University. Students can contact the internship coordinator to get information about these partner companies. Students are also encouraged to find their own internships through platforms like LinkedIn, Rozee.pk, or Internshala.",
+    "metadata": {
+      "type": "internship_policy",
+      "category": "finding_internship",
+      "institution": "Hazara University"
+    },
+    "keywords": ["internship", "partner", "companies", "coordinator", "LinkedIn", "Rozee", "Internshala", "find", "opportunities"],
+    "tags": ["INT-09", "internship_finding"]
+  },
+  {
+    "id": "INT-10",
+    "content": "Students doing internship must submit a weekly progress report to the department's internship coordinator via email every Friday. The weekly report should briefly describe the tasks completed that week, challenges faced, and skills gained. Failure to submit weekly reports without valid reason may affect the internship grade.",
+    "metadata": {
+      "type": "internship_policy",
+      "category": "progress_reporting",
+      "institution": "Hazara University"
+    },
+    "keywords": ["internship", "weekly report", "progress", "coordinator", "email", "Friday", "tasks"],
+    "tags": ["INT-10", "internship_progress"]
+  },
+  {
+    "id": "INT-11",
+    "content": "Students who secure a paid internship are encouraged to do so. The department does not have a fixed stipend policy, as compensation depends entirely on the host organization. Paid or unpaid status does not affect the internship evaluation or grade. Students should clarify compensation terms with the host organization before joining.",
+    "metadata": {
+      "type": "internship_policy",
+      "category": "stipend",
+      "institution": "Hazara University"
+    },
+    "keywords": ["internship", "paid", "stipend", "compensation", "salary", "unpaid"],
+    "tags": ["INT-11", "internship_stipend"]
+  },
+  {
+    "id": "INT-12",
+    "content": "The internship supervisor from the host organization must fill out an official evaluation form provided by the CS & IT department at the end of the internship. This form assesses the student's punctuality, technical skills, teamwork, communication, and overall performance. The completed form must be submitted to the department in a sealed envelope or via official email from the supervisor.",
+    "metadata": {
+      "type": "internship_policy",
+      "category": "supervisor_evaluation",
+      "institution": "Hazara University"
+    },
+    "keywords": ["internship", "supervisor", "evaluation form", "assessment", "punctuality", "teamwork", "technical skills"],
+    "tags": ["INT-12", "internship_supervisor"]
+  }
+]

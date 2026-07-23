@@ -1,0 +1,2218 @@
+[
+  {
+    "id": "BS(ComputerScience)_CS102",
+    "content": "The course \"Object Oriented Programming (CS102)\" is offered in Semester Semester 2 of the BS (Computer Science) program. It belongs to the CC 2/14 domain and carries 4 (3+1) credit hours. The prerequisite(s) for this course are: Programming Fundamental.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 2",
+      "course_code": "CS102",
+      "course_title": "Object Oriented Programming",
+      "domain": "CC 2/14",
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "Object Oriented Programming",
+      "CC 2/14",
+      "CS102",
+      "BS (Computer Science)",
+      "Semester Semester 2"
+    ],
+    "prereq_list": [
+      "Programming Fundamental"
+    ]
+  },
+  {
+    "id": "BS(ComputerScience)_CS300",
+    "content": "The course \"Database Systems (CS300)\" is offered in Semester Semester 2 of the BS (Computer Science) program. It belongs to the CC 3/14 domain and carries 4 (3+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 2",
+      "course_code": "CS300",
+      "course_title": "Database Systems",
+      "domain": "CC 3/14",
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "CC 3/14",
+      "BS (Computer Science)",
+      "Semester Semester 2",
+      "Database Systems",
+      "CS300"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_CS211",
+    "content": "The course \"Digital Logic Design (CS211)\" is offered in Semester Semester 2 of the BS (Computer Science) program. It belongs to the CC 4/14 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 2",
+      "course_code": "CS211",
+      "course_title": "Digital Logic Design",
+      "domain": "CC 4/14",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "Digital Logic Design",
+      "BS (Computer Science)",
+      "Semester Semester 2",
+      "CC 4/14",
+      "CS211"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_MTH201",
+    "content": "The course \"Multivariable Calculus (MTH201)\" is offered in Semester Semester 2 of the BS (Computer Science) program. It belongs to the MS 1/4 domain and carries 3 (3+0) credit hours. The prerequisite(s) for this course are: CAG.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 2",
+      "course_code": "MTH201",
+      "course_title": "Multivariable Calculus",
+      "domain": "MS 1/4",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Multivariable Calculus",
+      "BS (Computer Science)",
+      "MTH201",
+      "Semester Semester 2",
+      "MS 1/4"
+    ],
+    "prereq_list": [
+      "CAG"
+    ]
+  },
+  {
+    "id": "BS(ComputerScience)_ENG100",
+    "content": "The course \"Functional English (ENG100)\" is offered in Semester Semester 2 of the BS (Computer Science) program. It belongs to the GE 4/12 domain and carries 3 (3+0) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 2",
+      "course_code": "ENG100",
+      "course_title": "Functional English",
+      "domain": "GE 4/12",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "BS (Computer Science)",
+      "Functional English",
+      "Semester Semester 2",
+      "ENG100",
+      "GE 4/12"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_IRS201",
+    "content": "The course \"Fehem-e-Qruan-II (IRS201)\" is offered in Semester Semester 2 of the BS (Computer Science) program. It belongs to the GE domain and carries 1 (0+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 2",
+      "course_code": "IRS201",
+      "course_title": "Fehem-e-Qruan-II",
+      "domain": "GE",
+      "credit_hours": "1 (0+1)"
+    },
+    "keywords": [
+      "Fehem-e-Qruan-II",
+      "BS (Computer Science)",
+      "Semester Semester 2",
+      "GE",
+      "IRS201"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_ELM100",
+    "content": "The course \"Elementary Mathematics (For Pre-Medical) (ELM100)\" is offered in Semester Semester 2 of the BS (Computer Science) program. It belongs to the nan domain and carries nan credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 2",
+      "course_code": "ELM100",
+      "course_title": "Elementary Mathematics (For Pre-Medical)",
+      "domain": NaN,
+      "credit_hours": NaN
+    },
+    "keywords": [
+      "Semester Semester 2",
+      "BS (Computer Science)",
+      "Elementary Mathematics (For Pre-Medical)",
+      "ELM100"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_CS210",
+    "content": "The course \"Computer Organization & Assembly Language (CS210)\" is offered in Semester Semester 4 of the BS (Computer Science) program. It belongs to the CC 10/14 domain and carries 3 (2+1) credit hours. The prerequisite(s) for this course are: DLD.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 4",
+      "course_code": "CS210",
+      "course_title": "Computer Organization & Assembly Language",
+      "domain": "CC 10/14",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "CC 10/14",
+      "BS (Computer Science)",
+      "Computer Organization & Assembly Language",
+      "CS210",
+      "Semester Semester 4"
+    ],
+    "prereq_list": [
+      "DLD"
+    ]
+  },
+  {
+    "id": "BS(ComputerScience)_CS212",
+    "content": "The course \"Domain Core 1 (Theory of Automata) (CS212)\" is offered in Semester Semester 4 of the BS (Computer Science) program. It belongs to the CSC 1/6 domain and carries 3 (3+0) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 4",
+      "course_code": "CS212",
+      "course_title": "Domain Core 1 (Theory of Automata)",
+      "domain": "CSC 1/6",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "CSC 1/6",
+      "BS (Computer Science)",
+      "CS212",
+      "Domain Core 1 (Theory of Automata)",
+      "Semester Semester 4"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_MTH102",
+    "content": "The course \"QR 1 (Discrete Structures) (MTH102)\" is offered in Semester Semester 4 of the BS (Computer Science) program. It belongs to the GE 2/12 domain and carries 3 (3+0) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 4",
+      "course_code": "MTH102",
+      "course_title": "QR 1 (Discrete Structures)",
+      "domain": "GE 2/12",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "BS (Computer Science)",
+      "QR 1 (Discrete Structures)",
+      "MTH102",
+      "GE 2/12",
+      "Semester Semester 4"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_CS402",
+    "content": "The course \"Information Security (CS402)\" is offered in Semester Semester 4 of the BS (Computer Science) program. It belongs to the CC 5/14 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 4",
+      "course_code": "CS402",
+      "course_title": "Information Security",
+      "domain": "CC 5/14",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "BS (Computer Science)",
+      "CC 5/14",
+      "CS402",
+      "Semester Semester 4",
+      "Information Security"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_MTH210",
+    "content": "The course \"Linear Algebra (MTH210)\" is offered in Semester Semester 4 of the BS (Computer Science) program. It belongs to the MS 2/4 domain and carries 3 (3+0) credit hours. The prerequisite(s) for this course are: CAG.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 4",
+      "course_code": "MTH210",
+      "course_title": "Linear Algebra",
+      "domain": "MS 2/4",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Linear Algebra",
+      "BS (Computer Science)",
+      "MS 2/4",
+      "MTH210",
+      "Semester Semester 4"
+    ],
+    "prereq_list": [
+      "CAG"
+    ]
+  },
+  {
+    "id": "BS(ComputerScience)_ENG102",
+    "content": "The course \"Expository Writing (ENG102)\" is offered in Semester Semester 4 of the BS (Computer Science) program. It belongs to the GE 6/12 domain and carries 3 (3+0) credit hours. The prerequisite(s) for this course are: Functional English.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 4",
+      "course_code": "ENG102",
+      "course_title": "Expository Writing",
+      "domain": "GE 6/12",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Expository Writing",
+      "BS (Computer Science)",
+      "ENG102",
+      "GE 6/12",
+      "Semester Semester 4"
+    ],
+    "prereq_list": [
+      "Functional English"
+    ]
+  },
+  {
+    "id": "BS(ComputerScience)_CS310",
+    "content": "The course \"Domain Core 5 (Compiler Construction) (CS310)\" is offered in Semester Semester 6 of the BS (Computer Science) program. It belongs to the CSC 5/6 domain and carries 3 (2+1) credit hours. The prerequisite(s) for this course are: Theory of Automata.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 6",
+      "course_code": "CS310",
+      "course_title": "Domain Core 5 (Compiler Construction)",
+      "domain": "CSC 5/6",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "Domain Core 5 (Compiler Construction)",
+      "CS310",
+      "BS (Computer Science)",
+      "Semester Semester 6",
+      "CSC 5/6"
+    ],
+    "prereq_list": [
+      "Theory of Automata"
+    ]
+  },
+  {
+    "id": "BS(ComputerScience)_CS410",
+    "content": "The course \"Domain Core 6 (Parallel & Distributed Computing) (CS410)\" is offered in Semester Semester 6 of the BS (Computer Science) program. It belongs to the CSC 6/6 domain and carries 3 (2+1) credit hours. The prerequisite(s) for this course are: Operating Systems.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 6",
+      "course_code": "CS410",
+      "course_title": "Domain Core 6 (Parallel & Distributed Computing)",
+      "domain": "CSC 6/6",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "Domain Core 6 (Parallel & Distributed Computing)",
+      "CSC 6/6",
+      "CS410",
+      "BS (Computer Science)",
+      "Semester Semester 6"
+    ],
+    "prereq_list": [
+      "Operating Systems"
+    ]
+  },
+  {
+    "id": "BS(ComputerScience)_CS424",
+    "content": "The course \"Domain Elective 3 (Example: Visual Programming) (CS424)\" is offered in Semester Semester 6 of the BS (Computer Science) program. It belongs to the CSE 3/7 domain and carries 3 (2+1) credit hours. The prerequisite(s) for this course are: OOP.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 6",
+      "course_code": "CS424",
+      "course_title": "Domain Elective 3 (Example: Visual Programming)",
+      "domain": "CSE 3/7",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "CS424",
+      "BS (Computer Science)",
+      "CSE 3/7",
+      "Semester Semester 6",
+      "Domain Elective 3 (Example: Visual Programming)"
+    ],
+    "prereq_list": [
+      "OOP"
+    ]
+  },
+  {
+    "id": "BS(ComputerScience)_MTH403",
+    "content": "The course \"Domain Elective 4 (Example: Numerical Analysis) (MTH403)\" is offered in Semester Semester 6 of the BS (Computer Science) program. It belongs to the CSE 4/7 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 6",
+      "course_code": "MTH403",
+      "course_title": "Domain Elective 4 (Example: Numerical Analysis)",
+      "domain": "CSE 4/7",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "MTH403",
+      "BS (Computer Science)",
+      "CSE 4/7",
+      "Domain Elective 4 (Example: Numerical Analysis)",
+      "Semester Semester 6"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_SE313",
+    "content": "The course \"Domain Elective 5 (Example: Web Engineering) (SE313)\" is offered in Semester Semester 6 of the BS (Computer Science) program. It belongs to the CSE 5/7 domain and carries 3 (2+1) credit hours. The prerequisite(s) for this course are: Web Technologies.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 6",
+      "course_code": "SE313",
+      "course_title": "Domain Elective 5 (Example: Web Engineering)",
+      "domain": "CSE 5/7",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "BS (Computer Science)",
+      "Semester Semester 6",
+      "SE313",
+      "Domain Elective 5 (Example: Web Engineering)",
+      "CSE 5/7"
+    ],
+    "prereq_list": [
+      "Web Technologies"
+    ]
+  },
+  {
+    "id": "BS(ComputerScience)_CS402_v2",
+    "content": "The course \"Information Security (CS402)\" is offered in Semester Semester 6 of the BS (Computer Science) program. It belongs to the CC 5/14 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 6",
+      "course_code": "CS402",
+      "course_title": "Information Security",
+      "domain": "CC 5/14",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "BS (Computer Science)",
+      "Semester Semester 6",
+      "CC 5/14",
+      "CS402",
+      "Information Security"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_CS401",
+    "content": "The course \"FYP2 (CS401)\" is offered in Semester Semester 8 of the BS (Computer Science) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 8",
+      "course_code": "CS401",
+      "course_title": "FYP2",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Semester Semester 8",
+      "FYP2",
+      "CS401",
+      "BS (Computer Science)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_CS402_v3",
+    "content": "The course \"Information Security (CS402)\" is offered in Semester Semester 8 of the BS (Computer Science) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 8",
+      "course_code": "CS402",
+      "course_title": "Information Security",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Semester Semester 8",
+      "BS (Computer Science)",
+      "CS402",
+      "Information Security"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_CS423",
+    "content": "The course \"CS Elective-III (Cloud Computing) (CS423)\" is offered in Semester Semester 8 of the BS (Computer Science) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 8",
+      "course_code": "CS423",
+      "course_title": "CS Elective-III (Cloud Computing)",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Semester Semester 8",
+      "BS (Computer Science)",
+      "CS423",
+      "CS Elective-III (Cloud Computing)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_CS322",
+    "content": "The course \"CS Elective-IV (DIP) (CS322)\" is offered in Semester Semester 8 of the BS (Computer Science) program. It belongs to the nan domain and carries 4 (3+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 8",
+      "course_code": "CS322",
+      "course_title": "CS Elective-IV (DIP)",
+      "domain": NaN,
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "Semester Semester 8",
+      "BS (Computer Science)",
+      "CS Elective-IV (DIP)",
+      "CS322"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ComputerScience)_CS421",
+    "content": "The course \"CS Elective-V (Mobile Application Development) (CS421)\" is offered in Semester Semester 8 of the BS (Computer Science) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Computer Science)",
+      "semester": "Semester 8",
+      "course_code": "CS421",
+      "course_title": "CS Elective-V (Mobile Application Development)",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Semester Semester 8",
+      "CS421",
+      "BS (Computer Science)",
+      "CS Elective-V (Mobile Application Development)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_CS102",
+    "content": "The course \"Object Oriented Programming (CS102)\" is offered in Semester Semester 2 of the BS (Software Engineering) program. It belongs to the CC 2/14 domain and carries 4 (3+1) credit hours. The prerequisite(s) for this course are: Programming Fundamental.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 2",
+      "course_code": "CS102",
+      "course_title": "Object Oriented Programming",
+      "domain": "CC 2/14",
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "Object Oriented Programming",
+      "CC 2/14",
+      "CS102",
+      "Semester Semester 2",
+      "BS (Software Engineering)"
+    ],
+    "prereq_list": [
+      "Programming Fundamental"
+    ]
+  },
+  {
+    "id": "BS(SoftwareEngineering)_CS300",
+    "content": "The course \"Database Systems (CS300)\" is offered in Semester Semester 2 of the BS (Software Engineering) program. It belongs to the CC 3/14 domain and carries 4 (3+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 2",
+      "course_code": "CS300",
+      "course_title": "Database Systems",
+      "domain": "CC 3/14",
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "CC 3/14",
+      "Semester Semester 2",
+      "BS (Software Engineering)",
+      "Database Systems",
+      "CS300"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_CS211",
+    "content": "The course \"Digital Logic Design (CS211)\" is offered in Semester Semester 2 of the BS (Software Engineering) program. It belongs to the CC 4/14 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 2",
+      "course_code": "CS211",
+      "course_title": "Digital Logic Design",
+      "domain": "CC 4/14",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "Digital Logic Design",
+      "Semester Semester 2",
+      "CC 4/14",
+      "BS (Software Engineering)",
+      "CS211"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_MTH201",
+    "content": "The course \"Multivariable Calculus (MTH201)\" is offered in Semester Semester 2 of the BS (Software Engineering) program. It belongs to the MS 1/4 domain and carries 3 (3+0) credit hours. The prerequisite(s) for this course are: CAG.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 2",
+      "course_code": "MTH201",
+      "course_title": "Multivariable Calculus",
+      "domain": "MS 1/4",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Multivariable Calculus",
+      "MTH201",
+      "Semester Semester 2",
+      "BS (Software Engineering)",
+      "MS 1/4"
+    ],
+    "prereq_list": [
+      "CAG"
+    ]
+  },
+  {
+    "id": "BS(SoftwareEngineering)_ENG100",
+    "content": "The course \"Functional English (ENG100)\" is offered in Semester Semester 2 of the BS (Software Engineering) program. It belongs to the GE 4/12 domain and carries 3 (3+0) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 2",
+      "course_code": "ENG100",
+      "course_title": "Functional English",
+      "domain": "GE 4/12",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Functional English",
+      "Semester Semester 2",
+      "BS (Software Engineering)",
+      "ENG100",
+      "GE 4/12"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_IRS201",
+    "content": "The course \"Fehem-e-Qruan-II (IRS201)\" is offered in Semester Semester 2 of the BS (Software Engineering) program. It belongs to the GE domain and carries 1 (0+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 2",
+      "course_code": "IRS201",
+      "course_title": "Fehem-e-Qruan-II",
+      "domain": "GE",
+      "credit_hours": "1 (0+1)"
+    },
+    "keywords": [
+      "Fehem-e-Qruan-II",
+      "Semester Semester 2",
+      "GE",
+      "IRS201",
+      "BS (Software Engineering)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_ELM100",
+    "content": "The course \"Elementary Mathematics (For Pre-Medical) (ELM100)\" is offered in Semester Semester 2 of the BS (Software Engineering) program. It belongs to the nan domain and carries nan credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 2",
+      "course_code": "ELM100",
+      "course_title": "Elementary Mathematics (For Pre-Medical)",
+      "domain": NaN,
+      "credit_hours": NaN
+    },
+    "keywords": [
+      "Semester Semester 2",
+      "Elementary Mathematics (For Pre-Medical)",
+      "BS (Software Engineering)",
+      "ELM100"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_CS200",
+    "content": "The course \"Data Structures (CS200)\" is offered in Semester Semester 4 of the BS (Software Engineering) program. It belongs to the CC 9/14 domain and carries 4 (3+1) credit hours. The prerequisite(s) for this course are: OOP.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 4",
+      "course_code": "CS200",
+      "course_title": "Data Structures",
+      "domain": "CC 9/14",
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "CC 9/14",
+      "CS200",
+      "BS (Software Engineering)",
+      "Data Structures",
+      "Semester Semester 4"
+    ],
+    "prereq_list": [
+      "OOP"
+    ]
+  },
+  {
+    "id": "BS(SoftwareEngineering)_SE212",
+    "content": "The course \"Domain Core 1 (Software Design & Architecture) (SE212)\" is offered in Semester Semester 4 of the BS (Software Engineering) program. It belongs to the SEC 1/6 domain and carries 3 (3+0) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 4",
+      "course_code": "SE212",
+      "course_title": "Domain Core 1 (Software Design & Architecture)",
+      "domain": "SEC 1/6",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "SEC 1/6",
+      "BS (Software Engineering)",
+      "SE212",
+      "Domain Core 1 (Software Design & Architecture)",
+      "Semester Semester 4"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_ENG102",
+    "content": "The course \"Expository Writing (ENG102)\" is offered in Semester Semester 4 of the BS (Software Engineering) program. It belongs to the GE 6/12 domain and carries 3 (3+0) credit hours. The prerequisite(s) for this course are: FE.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 4",
+      "course_code": "ENG102",
+      "course_title": "Expository Writing",
+      "domain": "GE 6/12",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Expository Writing",
+      "ENG102",
+      "BS (Software Engineering)",
+      "GE 6/12",
+      "Semester Semester 4"
+    ],
+    "prereq_list": [
+      "FE"
+    ]
+  },
+  {
+    "id": "BS(SoftwareEngineering)_MTH210",
+    "content": "The course \"Linear Algebra (MTH210)\" is offered in Semester Semester 4 of the BS (Software Engineering) program. It belongs to the MS 2/4 domain and carries 3 (3+0) credit hours. The prerequisite(s) for this course are: CAG.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 4",
+      "course_code": "MTH210",
+      "course_title": "Linear Algebra",
+      "domain": "MS 2/4",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Linear Algebra",
+      "MS 2/4",
+      "BS (Software Engineering)",
+      "MTH210",
+      "Semester Semester 4"
+    ],
+    "prereq_list": [
+      "CAG"
+    ]
+  },
+  {
+    "id": "BS(SoftwareEngineering)_MTH102",
+    "content": "The course \"QR 1 (Discrete Structures) (MTH102)\" is offered in Semester Semester 4 of the BS (Software Engineering) program. It belongs to the GE 2/12 domain and carries 3 (3+0) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 4",
+      "course_code": "MTH102",
+      "course_title": "QR 1 (Discrete Structures)",
+      "domain": "GE 2/12",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "QR 1 (Discrete Structures)",
+      "BS (Software Engineering)",
+      "MTH102",
+      "GE 2/12",
+      "Semester Semester 4"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_MGT173",
+    "content": "The course \"Arts & Humanities (Professional Ethics) (MGT173)\" is offered in Semester Semester 4 of the BS (Software Engineering) program. It belongs to the GE 11/12 domain and carries 2 (2+0) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 4",
+      "course_code": "MGT173",
+      "course_title": "Arts & Humanities (Professional Ethics)",
+      "domain": "GE 11/12",
+      "credit_hours": "2 (2+0)"
+    },
+    "keywords": [
+      "Arts & Humanities (Professional Ethics)",
+      "MGT173",
+      "BS (Software Engineering)",
+      "GE 11/12",
+      "Semester Semester 4"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_SE312",
+    "content": "The course \"Domain Elective 4 (Example: Software Re-Engineering) (SE312)\" is offered in Semester Semester 6 of the BS (Software Engineering) program. It belongs to the SEE 4/7 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 6",
+      "course_code": "SE312",
+      "course_title": "Domain Elective 4 (Example: Software Re-Engineering)",
+      "domain": "SEE 4/7",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "SEE 4/7",
+      "Semester Semester 6",
+      "Domain Elective 4 (Example: Software Re-Engineering)",
+      "BS (Software Engineering)",
+      "SE312"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_SE313",
+    "content": "The course \"Domain Elective 5 (Example: Web Engineering) (SE313)\" is offered in Semester Semester 6 of the BS (Software Engineering) program. It belongs to the SEE 5/7 domain and carries 3 (2+1) credit hours. The prerequisite(s) for this course are: Web Technologies.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 6",
+      "course_code": "SE313",
+      "course_title": "Domain Elective 5 (Example: Web Engineering)",
+      "domain": "SEE 5/7",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "SEE 5/7",
+      "Semester Semester 6",
+      "BS (Software Engineering)",
+      "SE313",
+      "Domain Elective 5 (Example: Web Engineering)"
+    ],
+    "prereq_list": [
+      "Web Technologies"
+    ]
+  },
+  {
+    "id": "BS(SoftwareEngineering)_CS313",
+    "content": "The course \"Domain Elective 6 (Example: Computer Architecture) (CS313)\" is offered in Semester Semester 6 of the BS (Software Engineering) program. It belongs to the SEE 6/7 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 6",
+      "course_code": "CS313",
+      "course_title": "Domain Elective 6 (Example: Computer Architecture)",
+      "domain": "SEE 6/7",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "Domain Elective 6 (Example: Computer Architecture)",
+      "Semester Semester 6",
+      "BS (Software Engineering)",
+      "SEE 6/7",
+      "CS313"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_MTH210_v2",
+    "content": "The course \"Linear Algebra (MTH210)\" is offered in Semester Semester 6 of the BS (Software Engineering) program. It belongs to the MS 2/4 domain and carries 3 (3+0) credit hours. The prerequisite(s) for this course are: CAG.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 6",
+      "course_code": "MTH210",
+      "course_title": "Linear Algebra",
+      "domain": "MS 2/4",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Linear Algebra",
+      "Semester Semester 6",
+      "MS 2/4",
+      "BS (Software Engineering)",
+      "MTH210"
+    ],
+    "prereq_list": [
+      "CAG"
+    ]
+  },
+  {
+    "id": "BS(SoftwareEngineering)_SE311",
+    "content": "The course \"Domain Core 3 (Software Quality Engineering) (SE311)\" is offered in Semester Semester 6 of the BS (Software Engineering) program. It belongs to the SEC 3/6 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 6",
+      "course_code": "SE311",
+      "course_title": "Domain Core 3 (Software Quality Engineering)",
+      "domain": "SEC 3/6",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "Domain Core 3 (Software Quality Engineering)",
+      "SE311",
+      "Semester Semester 6",
+      "SEC 3/6",
+      "BS (Software Engineering)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_CS212",
+    "content": "The course \"Domain Elective 7 (Example: Theory of Automata) (CS212)\" is offered in Semester Semester 6 of the BS (Software Engineering) program. It belongs to the SEE 7/7 domain and carries 3 (3+0) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 6",
+      "course_code": "CS212",
+      "course_title": "Domain Elective 7 (Example: Theory of Automata)",
+      "domain": "SEE 7/7",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Domain Elective 7 (Example: Theory of Automata)",
+      "Semester Semester 6",
+      "BS (Software Engineering)",
+      "SEE 7/7",
+      "CS212"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_CS401",
+    "content": "The course \"Final Year Project - II (CS401)\" is offered in Semester Semester 8 of the BS (Software Engineering) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 8",
+      "course_code": "CS401",
+      "course_title": "Final Year Project - II",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Semester Semester 8",
+      "BS (Software Engineering)",
+      "CS401",
+      "Final Year Project - II"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_SE332",
+    "content": "The course \"Operation Research (SE332)\" is offered in Semester Semester 8 of the BS (Software Engineering) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 8",
+      "course_code": "SE332",
+      "course_title": "Operation Research",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Semester Semester 8",
+      "Operation Research",
+      "BS (Software Engineering)",
+      "SE332"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_SE423",
+    "content": "The course \"Software Testing (SE423)\" is offered in Semester Semester 8 of the BS (Software Engineering) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 8",
+      "course_code": "SE423",
+      "course_title": "Software Testing",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Semester Semester 8",
+      "SE423",
+      "Software Testing",
+      "BS (Software Engineering)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_CS340",
+    "content": "The course \"Professional Practices (CS340)\" is offered in Semester Semester 8 of the BS (Software Engineering) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 8",
+      "course_code": "CS340",
+      "course_title": "Professional Practices",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Professional Practices",
+      "Semester Semester 8",
+      "CS340",
+      "BS (Software Engineering)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_CS402",
+    "content": "The course \"Information Security (CS402)\" is offered in Semester Semester 8 of the BS (Software Engineering) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 8",
+      "course_code": "CS402",
+      "course_title": "Information Security",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Semester Semester 8",
+      "BS (Software Engineering)",
+      "CS402",
+      "Information Security"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(SoftwareEngineering)_SE422",
+    "content": "The course \"Software Metrics (SE422)\" is offered in Semester Semester 8 of the BS (Software Engineering) program. It carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Software Engineering)",
+      "semester": "Semester 8",
+      "course_code": "SE422",
+      "course_title": "Software Metrics",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Semester Semester 8",
+      "Software Metrics",
+      "SE422",
+      "BS (Software Engineering)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS102",
+    "content": "The course \"Object Oriented Programming (CS102)\" is offered in Semester Semester 2 of the BS (Artificial Intelligence) program. It belongs to the CC 2/14 domain and carries 4 (3+1) credit hours. The prerequisite(s) for this course are: Programming Fundamental.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 2",
+      "course_code": "CS102",
+      "course_title": "Object Oriented Programming",
+      "domain": "CC 2/14",
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "Object Oriented Programming",
+      "CC 2/14",
+      "CS102",
+      "Semester Semester 2",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": [
+      "Programming Fundamental"
+    ]
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS300",
+    "content": "The course \"Database Systems (CS300)\" is offered in Semester Semester 2 of the BS (Artificial Intelligence) program. It belongs to the CC 3/14 domain and carries 4 (3+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 2",
+      "course_code": "CS300",
+      "course_title": "Database Systems",
+      "domain": "CC 3/14",
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "CC 3/14",
+      "Semester Semester 2",
+      "BS (Artificial Intelligence)",
+      "Database Systems",
+      "CS300"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS211",
+    "content": "The course \"Digital Logic Design (CS211)\" is offered in Semester Semester 2 of the BS (Artificial Intelligence) program. It belongs to the CC 4/14 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 2",
+      "course_code": "CS211",
+      "course_title": "Digital Logic Design",
+      "domain": "CC 4/14",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "Digital Logic Design",
+      "Semester Semester 2",
+      "CC 4/14",
+      "BS (Artificial Intelligence)",
+      "CS211"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_MTH201",
+    "content": "The course \"Multivariable Calculus (MTH201)\" is offered in Semester Semester 2 of the BS (Artificial Intelligence) program. It belongs to the MS 1/4 domain and carries 3 (3+0) credit hours. The prerequisite(s) for this course are: CAG.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 2",
+      "course_code": "MTH201",
+      "course_title": "Multivariable Calculus",
+      "domain": "MS 1/4",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Multivariable Calculus",
+      "MTH201",
+      "Semester Semester 2",
+      "BS (Artificial Intelligence)",
+      "MS 1/4"
+    ],
+    "prereq_list": [
+      "CAG"
+    ]
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_ENG100",
+    "content": "The course \"Functional English (ENG100)\" is offered in Semester Semester 2 of the BS (Artificial Intelligence) program. It belongs to the GE 4/12 domain and carries 3 (3+0) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 2",
+      "course_code": "ENG100",
+      "course_title": "Functional English",
+      "domain": "GE 4/12",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Functional English",
+      "Semester Semester 2",
+      "BS (Artificial Intelligence)",
+      "ENG100",
+      "GE 4/12"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_IRS201",
+    "content": "The course \"Fehem-e-Qruan-II (IRS201)\" is offered in Semester Semester 2 of the BS (Artificial Intelligence) program. It belongs to the GE domain and carries 1 (0+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 2",
+      "course_code": "IRS201",
+      "course_title": "Fehem-e-Qruan-II",
+      "domain": "GE",
+      "credit_hours": "1 (0+1)"
+    },
+    "keywords": [
+      "Fehem-e-Qruan-II",
+      "Semester Semester 2",
+      "GE",
+      "IRS201",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_ELM100",
+    "content": "The course \"Elementary Mathematics (For Pre-Medical) (ELM100)\" is offered in Semester Semester 2 of the BS (Artificial Intelligence) program. It belongs to the nan domain and carries nan credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 2",
+      "course_code": "ELM100",
+      "course_title": "Elementary Mathematics (For Pre-Medical)",
+      "domain": NaN,
+      "credit_hours": NaN
+    },
+    "keywords": [
+      "Semester Semester 2",
+      "Elementary Mathematics (For Pre-Medical)",
+      "BS (Artificial Intelligence)",
+      "ELM100"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS200",
+    "content": "The course \"Data Structures (CS200)\" is offered in Semester Semester 4 of the BS (Artificial Intelligence) program. It belongs to the CC 9/14 domain and carries 4 (3+1) credit hours. The prerequisite(s) for this course are: OOP.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 4",
+      "course_code": "CS200",
+      "course_title": "Data Structures",
+      "domain": "CC 9/14",
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "CC 9/14",
+      "CS200",
+      "BS (Artificial Intelligence)",
+      "Data Structures",
+      "Semester Semester 4"
+    ],
+    "prereq_list": [
+      "OOP"
+    ]
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI210",
+    "content": "The course \"Domain Core 1 (Programming for AI) (AI210)\" is offered in Semester Semester 4 of the BS (Artificial Intelligence) program. It belongs to the AIC 1/6 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 4",
+      "course_code": "AI210",
+      "course_title": "Domain Core 1 (Programming for AI)",
+      "domain": "AIC 1/6",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "Domain Core 1 (Programming for AI)",
+      "AI210",
+      "AIC 1/6",
+      "BS (Artificial Intelligence)",
+      "Semester Semester 4"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_ENG102",
+    "content": "The course \"Expository Writing (ENG102)\" is offered in Semester Semester 4 of the BS (Artificial Intelligence) program. It belongs to the GE 6/12 domain and carries 3 (3+0) credit hours. The prerequisite(s) for this course are: FE.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 4",
+      "course_code": "ENG102",
+      "course_title": "Expository Writing",
+      "domain": "GE 6/12",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Expository Writing",
+      "ENG102",
+      "BS (Artificial Intelligence)",
+      "GE 6/12",
+      "Semester Semester 4"
+    ],
+    "prereq_list": [
+      "FE"
+    ]
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_MTH210",
+    "content": "The course \"Linear Algebra (MTH210)\" is offered in Semester Semester 4 of the BS (Artificial Intelligence) program. It belongs to the MS 2/4 domain and carries 3 (3+0) credit hours. The prerequisite(s) for this course are: CAG.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 4",
+      "course_code": "MTH210",
+      "course_title": "Linear Algebra",
+      "domain": "MS 2/4",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Linear Algebra",
+      "MS 2/4",
+      "BS (Artificial Intelligence)",
+      "MTH210",
+      "Semester Semester 4"
+    ],
+    "prereq_list": [
+      "CAG"
+    ]
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_MTH102",
+    "content": "The course \"QR 1 (Discrete Structures) (MTH102)\" is offered in Semester Semester 4 of the BS (Artificial Intelligence) program. It belongs to the GE 2/12 domain and carries 3 (3+0) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 4",
+      "course_code": "MTH102",
+      "course_title": "QR 1 (Discrete Structures)",
+      "domain": "GE 2/12",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "QR 1 (Discrete Structures)",
+      "BS (Artificial Intelligence)",
+      "MTH102",
+      "GE 2/12",
+      "Semester Semester 4"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_MGT173",
+    "content": "The course \"Arts & Humanities (Professional Ethics) (MGT173)\" is offered in Semester Semester 4 of the BS (Artificial Intelligence) program. It belongs to the GE 11/12 domain and carries 2 (2+0) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 4",
+      "course_code": "MGT173",
+      "course_title": "Arts & Humanities (Professional Ethics)",
+      "domain": "GE 11/12",
+      "credit_hours": "2 (2+0)"
+    },
+    "keywords": [
+      "Arts & Humanities (Professional Ethics)",
+      "MGT173",
+      "BS (Artificial Intelligence)",
+      "GE 11/12",
+      "Semester Semester 4"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI317",
+    "content": "The course \"Domain Core 3 (Artificial Neural Networks & Deep Learning) (AI317)\" is offered in Semester Semester 6 of the BS (Artificial Intelligence) program. It belongs to the AIC 3/6 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 6",
+      "course_code": "AI317",
+      "course_title": "Domain Core 3 (Artificial Neural Networks & Deep Learning)",
+      "domain": "AIC 3/6",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "Domain Core 3 (Artificial Neural Networks & Deep Learning)",
+      "AIC 3/6",
+      "Semester Semester 6",
+      "BS (Artificial Intelligence)",
+      "AI317"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI311",
+    "content": "The course \"Domain Core 4 (Knowledge Representation & Reasoning) (AI311)\" is offered in Semester Semester 6 of the BS (Artificial Intelligence) program. It belongs to the AIC 4/6 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 6",
+      "course_code": "AI311",
+      "course_title": "Domain Core 4 (Knowledge Representation & Reasoning)",
+      "domain": "AIC 4/6",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "AI311",
+      "Semester Semester 6",
+      "BS (Artificial Intelligence)",
+      "AIC 4/6",
+      "Domain Core 4 (Knowledge Representation & Reasoning)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI313",
+    "content": "The course \"Domain Core 5 (Computer Vision) (AI313)\" is offered in Semester Semester 6 of the BS (Artificial Intelligence) program. It belongs to the AIC 5/6 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 6",
+      "course_code": "AI313",
+      "course_title": "Domain Core 5 (Computer Vision)",
+      "domain": "AIC 5/6",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "Domain Core 5 (Computer Vision)",
+      "AI313",
+      "Semester Semester 6",
+      "AIC 5/6",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI314",
+    "content": "The course \"Domain Elective 1 (Example: Natural Language Processing) (AI314)\" is offered in Semester Semester 6 of the BS (Artificial Intelligence) program. It belongs to the AIE 1/7 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 6",
+      "course_code": "AI314",
+      "course_title": "Domain Elective 1 (Example: Natural Language Processing)",
+      "domain": "AIE 1/7",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "AIE 1/7",
+      "Domain Elective 1 (Example: Natural Language Processing)",
+      "Semester Semester 6",
+      "BS (Artificial Intelligence)",
+      "AI314"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI315",
+    "content": "The course \"Domain Elective 2 (Example: Data Mining) (AI315)\" is offered in Semester Semester 6 of the BS (Artificial Intelligence) program. It belongs to the AIE 2/7 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 6",
+      "course_code": "AI315",
+      "course_title": "Domain Elective 2 (Example: Data Mining)",
+      "domain": "AIE 2/7",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "AI315",
+      "AIE 2/7",
+      "Semester Semester 6",
+      "BS (Artificial Intelligence)",
+      "Domain Elective 2 (Example: Data Mining)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI316",
+    "content": "The course \"Domain Elective 3 (Example: Reinforcement Learning) (AI316)\" is offered in Semester Semester 6 of the BS (Artificial Intelligence) program. It belongs to the AIE 3/7 domain and carries 3 (2+1) credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 6",
+      "course_code": "AI316",
+      "course_title": "Domain Elective 3 (Example: Reinforcement Learning)",
+      "domain": "AIE 3/7",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "AI316",
+      "Domain Elective 3 (Example: Reinforcement Learning)",
+      "AIE 3/7",
+      "Semester Semester 6",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS401",
+    "content": "The course \"Final Year Project - II (CS401)\" is offered in Semester Semester 8 of the BS (Artificial Intelligence) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 8",
+      "course_code": "CS401",
+      "course_title": "Final Year Project - II",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "BS (Artificial Intelligence)",
+      "Semester Semester 8",
+      "CS401",
+      "Final Year Project - II"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI321",
+    "content": "The course \"Deep Learning (AI321)\" is offered in Semester Semester 8 of the BS (Artificial Intelligence) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 8",
+      "course_code": "AI321",
+      "course_title": "Deep Learning",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Deep Learning",
+      "Semester Semester 8",
+      "AI321",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_MGT100",
+    "content": "The course \"Principles of Management (MGT100)\" is offered in Semester Semester 8 of the BS (Artificial Intelligence) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 8",
+      "course_code": "MGT100",
+      "course_title": "Principles of Management",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Semester Semester 8",
+      "Principles of Management",
+      "MGT100",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS340",
+    "content": "The course \"Professional Practices (CS340)\" is offered in Semester Semester 8 of the BS (Artificial Intelligence) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 8",
+      "course_code": "CS340",
+      "course_title": "Professional Practices",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Professional Practices",
+      "Semester Semester 8",
+      "CS340",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS201",
+    "content": "The course \"Discrete Structures (CS201)\" is offered in Semester Semester 8 of the BS (Artificial Intelligence) program. It belongs to the nan domain and carries 3 credit hours. This course has no prerequisites.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 8",
+      "course_code": "CS201",
+      "course_title": "Discrete Structures",
+      "domain": NaN,
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Semester Semester 8",
+      "Discrete Structures",
+      "CS201",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "SYS_SEMESTER_SYSTEM",
+    "content": "At Hazara University CS&IT Department, the semester system works as follows: Even semesters (2, 4, 6, 8) are Spring semesters currently running in Spring 2026. Odd semesters (1, 3, 5, 7) are Fall semesters and will commence in Fall 2026. Spring 2026 timetable and faculty data are available only for Semester 2, 4, 6, and 8 courses. For Semester 1, 3, 5, and 7 courses (Fall semesters), only HEC-prescribed credit hours, prerequisites, course codes, and recommended semester placement are available — timetable and faculty assignments happen when Fall semester starts. Credit hour enrollment limits: Maximum 18 credit hours per semester from Semester 1 to Semester 7. In the final semester (Semester 8), the maximum allowed is 24 credit hours."
+  },
+  {
+    "id": "HEC_CURRICULUM_POLICY_2025",
+    "content": "The HEC revised curriculum for BS Computer Science and related programs was issued on October 14, 2025 (Notification No. HEC/NCRC/CS&IT/2025/8163), effective from Spring 2026. The BS CS program requires minimum 130 credit hours: General Education 34 cr (14 courses), Major Core 48 cr (14 courses), Specialization Electives 24 cr (8 courses), Interdisciplinary Courses 12 cr (4 courses), Professional Certification 3 cr, Field Experience/Internship 3 cr, Capstone FYP 6 cr. Course sequence is suggestive; universities may rearrange provided the essence remains. HEIs must implement from Spring 2026."
+  },
+  {
+    "id": "HEC_FULL_4YEAR_PLAN_BSCS",
+    "content": "HEC 2025 BS Computer Science complete 4-year plan: SEMESTER 1 (Fall): Programming Fundamentals [4(3+1)cr, CC1/14], Calculus & Analytical Geometry [3cr, IDS-Mandatory], Quantitative Reasoning-I [3cr, GE], Functional English [3cr, GE], Applications of ICT [3(2+1)cr, GE], Social Sciences [2cr, GE] — Total 18 cr. SEMESTER 2 (Spring): OOP [4(3+1)cr, CC2/14, Prereq:PF], Digital Logic Design [3(2+1)cr, CC4/14], Linear Algebra [3cr, IDS-Mandatory, Prereq:CAG], QR-II [3cr,GE], Arts & Humanities [2cr,GE], Pakistan Studies [2cr,GE], Fehm-e-Quran I [1cr,GE] — Total 19 cr. SEMESTER 3 (Fall): Data Structures [4(3+1)cr, CC5/14, Prereq:OOP], Database Systems [4(3+1)cr, CC3/14], Operating Systems [4(3+1)cr, CC11/14], Expository Writing [3cr,GE, Prereq:FE], Natural Sciences [3(2+1)cr,GE], Fehm-e-Quran II [1cr,GE] — Total 19 cr. SEMESTER 4 (Spring): Software Engineering [3cr, CC9/14], COA+Assembly [3(2+1)cr, CC10/14, Prereq:DLD], DAA [3cr, CC12/14], Civics [2cr,GE], Ideology & Constitution [2cr,GE], Entrepreneurship [2cr,GE], Islamic Studies/Ethics [2cr,GE] — Total 17 cr. SEMESTER 5 (Fall): Computer Networks [3cr, CC8/14], Information Security [3cr, CC6/14], Artificial Intelligence [3cr, CC7/14], Theory of Automata [3cr, CC13/14], IDS-III [3cr], IDS-IV [3cr] — Total 18 cr. SEMESTER 6 (Spring): Cloud Computing [3cr, CC14/14], Elective I [3cr], Elective II [3cr], Elective III [3cr], Elective IV [3cr] — Total 15 cr. SEMESTER 7 (Fall): Elective V [3cr], Elective VI [3cr], Elective VII [3cr], Elective VIII [3cr], Professional Certification [3cr] — Total 15 cr. SEMESTER 8 (Spring): Final Year Project [6cr], Field Experience/Internship [3cr] — Total 9 cr. Grand Total: 130 credit hours minimum."
+  },
+  {
+    "id": "HEC_BSCS_S1_PF",
+    "content": "BS Computer Science — Semester 1 (Fall Semester). Course: Programming Fundamentals. Course Code (HEC): CC 1/14. Credit Hours: 4 (3+1). Prerequisites: None. Domain: Major Core. HEC Suggested Semester: 1. This is a Fall semester course (Semester 1). Since Spring 2026 is currently running, this course's timetable and assigned faculty are not yet available — they will be set when Fall 2026 commences. Course outcomes include: writing/debugging basic programs, understanding variables/control structures/functions, developing simple algorithms, applying best coding practices, analyzing program outputs."
+  },
+  {
+    "id": "HEC_BSCS_S1_CAG",
+    "content": "BS Computer Science — Semester 1 (Fall Semester). Course: Calculus and Analytical Geometry. Domain: IDS-Mandatory (Interdisciplinary 1/4). Credit Hours: 3 (3+0). Prerequisites: None. HEC Suggested Semester: 1. This is a mandatory Interdisciplinary course required before Multivariable Calculus or Linear Algebra in later semesters. This is a Fall semester course — no Spring timetable or faculty assignment exists yet. Will be offered in Fall 2026."
+  },
+  {
+    "id": "HEC_BSCS_S1_QR1",
+    "content": "BS Computer Science — Semester 1 (Fall Semester). Course: Quantitative Reasoning-I. Domain: General Education (GE 1/12). Credit Hours: 3 (3+0). Prerequisites: None. HEC Suggested Semester: 1. This is a Fall semester course. No Spring timetable or faculty data available. Will run in Fall 2026."
+  },
+  {
+    "id": "HEC_BSCS_S1_FUNE",
+    "content": "BS Computer Science — Semester 1 (Fall Semester). Course: Functional English. Domain: General Education (GE 4/12). Credit Hours: 3 (3+0). Prerequisites: None. HEC Suggested Semester: 1. At Hazara University, Functional English is offered as ENG100. This is a Fall semester (Semester 1) course — no Spring timetable or faculty is available. Will run in Fall 2026."
+  },
+  {
+    "id": "HEC_BSCS_S1_ICT",
+    "content": "BS Computer Science — Semester 1 (Fall Semester). Course: Applications of Information and Communication Technologies. Domain: General Education (GE 8/12). Credit Hours: 3 (2+1). Prerequisites: None. HEC Suggested Semester: 1. This is a Fall semester course — no Spring timetable or faculty yet. Will run in Fall 2026."
+  },
+  {
+    "id": "HEC_BSCS_S1_SOC",
+    "content": "BS Computer Science — Semester 1 (Fall Semester). Course: Social Sciences (one course from the Social Sciences cluster). Domain: General Education (GE 3/12). Credit Hours: 2 (2+0). Prerequisites: None. HEC Suggested Semester: 1. This is a Fall semester course — no Spring timetable or faculty yet. Will run in Fall 2026."
+  },
+  {
+    "id": "HEC_BSCS_SEM1_OVERVIEW",
+    "content": "HEC 2025 BS Computer Science — Semester 1 Complete Overview (Fall Semester). Total Credits: 18. All 6 courses in Semester 1 are Fall semester courses — no Spring timetable or faculty assignments exist for them. For credit hours, prerequisites, and course codes, see below. Courses: (1) Programming Fundamentals [CC1/14, 4(3+1)cr, No prereq] (2) Calculus & Analytical Geometry [IDS-Mandatory, 3cr, No prereq] (3) Quantitative Reasoning-I [GE, 3cr, No prereq] (4) Functional English [GE/ENG100, 3cr, No prereq] (5) Applications of ICT [GE, 3(2+1)cr, No prereq] (6) Social Sciences [GE, 2cr, No prereq]. Faculty and timetable will be assigned in Fall 2026."
+  },
+  {
+    "id": "HEC_BSCS_S3_DS",
+    "content": "BS Computer Science — Semester 3 (Fall Semester). Course: Data Structures. Course Code at HU: CS200. Domain: Major Core (CC 5/14). Credit Hours: 4 (3+1). Prerequisite: Object Oriented Programming (OOP / CS102). HEC Suggested Semester: 3. This is a Fall semester course. At Hazara University, Data Structures (CS200) is offered in Semester 4 for BSSE in Spring, but the HEC places it in Semester 3 for BSCS. No Spring timetable for Semester 3 — timetable and faculty will be assigned in Fall 2026. Course outcomes: implement/analyze arrays, linked lists, stacks, queues, trees, graphs; select appropriate data structures; evaluate algorithm efficiency."
+  },
+  {
+    "id": "HEC_BSCS_S3_OS",
+    "content": "BS Computer Science — Semester 3 (Fall Semester). Course: Operating Systems. Domain: Major Core (CC 11/14). Credit Hours: 4 (3+1). Prerequisites: None. HEC Suggested Semester: 3. This is a Fall semester course — no Spring timetable or faculty. Will run in Fall 2026. Course outcomes: explain OS functions and services, manage processes/threads/synchronization, analyze memory management and file systems, implement basic scheduling algorithms."
+  },
+  {
+    "id": "HEC_BSCS_S3_EW",
+    "content": "BS Computer Science — Semester 3 (Fall Semester). Course: Expository Writing. Course Code at HU: ENG102. Domain: General Education (GE 6/12). Credit Hours: 3 (3+0). Prerequisite: Functional English (ENG100). HEC Suggested Semester: 3. This is a Fall semester course. Note: Hazara University offers ENG102 in Semester 4 (Spring) — aligned with local batch pattern. No Spring Semester 3 timetable available."
+  },
+  {
+    "id": "HEC_BSCS_S3_NS",
+    "content": "BS Computer Science — Semester 3 (Fall Semester). Course: Natural Sciences (one course from the Natural Sciences cluster). Domain: General Education (GE 2/12). Credit Hours: 3 (2+1). Prerequisites: None. HEC Suggested Semester: 3. Fall semester course — no Spring timetable."
+  },
+  {
+    "id": "HEC_BSCS_SEM3_OVERVIEW",
+    "content": "HEC 2025 BS Computer Science — Semester 3 Complete Overview (Fall Semester). Total Credits: 19. All Semester 3 courses are Fall courses — no Spring timetable or faculty assignments exist. Courses: (1) Data Structures [CC5/14, CS200, 4(3+1)cr, Prereq:OOP] (2) Database Systems [CC3/14, CS300, 4(3+1)cr, No prereq] (3) Operating Systems [CC11/14, 4(3+1)cr, No prereq] (4) Expository Writing [GE, ENG102, 3cr, Prereq:Functional English] (5) Natural Sciences [GE, 3(2+1)cr, No prereq] (6) Fehm-e-Quran II [GE, 1(0+1)cr, No prereq]. Timetable and faculty will be assigned in Fall 2026."
+  },
+  {
+    "id": "HEC_BSCS_S5_CN",
+    "content": "BS Computer Science — Semester 5 (Fall Semester). Course: Computer Networks. Domain: Major Core (CC 8/14). Credit Hours: 3 (2+1 or 3+0). Prerequisites: None. HEC Suggested Semester: 5. This is a Fall semester course. No Spring timetable or faculty. Will run in Fall 2026. Course outcomes: explain networking concepts (OSI/TCP-IP), configure/troubleshoot network devices, analyze network security threats, design simple network architectures."
+  },
+  {
+    "id": "HEC_BSCS_S5_IS",
+    "content": "BS Computer Science — Semester 5 (Fall Semester). Course: Information Security. Course Code at HU: CS402. Domain: Major Core (CC 6/14). Credit Hours: 3 (2+1 or 3+0). Prerequisites: None. HEC Suggested Semester: 5. This is a Fall semester course. Note: At Hazara University, CS402 Information Security is also taught in Semester 4 (Spring), Semester 6 (Spring), and Semester 8 (Spring) across different batches and programs. No Semester 5 Spring timetable."
+  },
+  {
+    "id": "HEC_BSCS_S5_AI",
+    "content": "BS Computer Science — Semester 5 (Fall Semester). Course: Artificial Intelligence. Domain: Major Core (CC 7/14). Credit Hours: 3 (2+1 or 3+0). Prerequisites: None. HEC Suggested Semester: 5. This is a Fall semester course — no Spring timetable. Will run in Fall 2026. Course outcomes: describe core AI concepts (search, KR, reasoning), implement basic AI algorithms, analyze real-world AI applications, discuss ethical considerations."
+  },
+  {
+    "id": "HEC_BSCS_S5_TOA",
+    "content": "BS Computer Science — Semester 5 (Fall Semester). Course: Theory of Automata. Course Code at HU: CS212. Domain: Major Core (CC 13/14). Credit Hours: 3 (3+0). Prerequisites: None. HEC Suggested Semester: 5. This is a Fall semester course. Note: At Hazara University, TOA (CS212) is offered in Semester 4 (Spring) for BSCS and Semester 6 (Spring) for BSSE in Spring 2026. HEC places it in Semester 5 for BSCS. No Semester 5 Spring timetable available."
+  },
+  {
+    "id": "HEC_BSCS_SEM5_OVERVIEW",
+    "content": "HEC 2025 BS Computer Science — Semester 5 Complete Overview (Fall Semester). Total Credits: 18. All Semester 5 courses are Fall courses — no Spring timetable or faculty assignments. Courses: (1) Computer Networks [CC8/14, 3cr, No prereq] (2) Information Security [CC6/14, CS402, 3cr, No prereq] (3) Artificial Intelligence [CC7/14, 3cr, No prereq] (4) Theory of Automata [CC13/14, CS212, 3cr, No prereq] (5) IDS-III [Interdisciplinary Elective, 3cr] (6) IDS-IV [Interdisciplinary Elective, 3cr]. Students in Semester 5 are typically from the Fall 2024 batch. Timetable and faculty will be assigned in Fall 2026."
+  },
+  {
+    "id": "HEC_BSCS_S7_ELECTIVES",
+    "content": "BS Computer Science — Semester 7 (Fall Semester). Courses: Elective V, VI, VII, VIII (4 specialization electives). Domain: Major Electives. Credit Hours: 3 each (total 12 cr). Prerequisites: Depend on specific elective chosen. HEC Suggested Semester: 7. These are Fall semester courses — no Spring timetable or faculty. Students choose electives from their specialization cluster (e.g., AI, SE, Data Science, Cyber Security, IoT, etc.). Will run in Fall 2026."
+  },
+  {
+    "id": "HEC_BSCS_S7_CERT",
+    "content": "BS Computer Science — Semester 7 (Fall Semester). Professional Certification Requirement: 3 credit hours (mandatory for degree). Students must earn industry-relevant certifications during the 4-year program. Each certification = 1 credit if it comprises minimum 16 hours of study. Recommended certifications include: Microsoft Azure AI Fundamentals (AI-900), AWS Developer Associate, Oracle Java Professional, PCEP Python Programmer, IBM Full Stack Developer, Google UX Design, ISTQB Tester, CEH Cybersecurity. Cannot substitute with coursework, internship, or FYP. HEC Suggested Completion: by Semester 7."
+  },
+  {
+    "id": "HEC_BSCS_SEM7_OVERVIEW",
+    "content": "HEC 2025 BS Computer Science — Semester 7 Complete Overview (Fall Semester). Total Credits: 15. All Semester 7 courses are Fall courses — no Spring timetable or faculty assignments. Courses: (1) Elective-V [Major Elective, 3cr] (2) Elective-VI [Major Elective, 3cr] (3) Elective-VII [Major Elective, 3cr] (4) Elective-VIII [Major Elective, 3cr] (5) Professional Certification [3cr mandatory]. Students in Semester 7 are typically from the Fall 2023 batch. Electives chosen from one of 14 HEC-approved specialization clusters. Timetable and faculty will be assigned in Fall 2026."
+  },
+  {
+    "id": "HEC_BSSE_SEM1_OVERVIEW",
+    "content": "BS Software Engineering — Semester 1 (Fall Semester). Total Credits: ~18. All Semester 1 courses are Fall courses — no Spring timetable or faculty. Courses: (1) Programming Fundamentals [Major Core, 4(3+1)cr, No prereq] (2) Calculus & Analytical Geometry [IDS-Mandatory, 3cr] (3) Quantitative Reasoning-I [GE, 3cr] (4) Functional English [GE/ENG100, 3cr] (5) Applications of ICT [GE, 3(2+1)cr] (6) Social Sciences [GE, 2cr]. Timetable and faculty assigned in Fall 2026."
+  },
+  {
+    "id": "HEC_BSSE_SEM3_OVERVIEW",
+    "content": "BS Software Engineering — Semester 3 (Fall Semester). Total Credits: ~19. All Semester 3 courses are Fall courses — no Spring timetable. Typical courses: Data Structures [4(3+1)cr, Prereq:OOP], Database Systems [4(3+1)cr], Operating Systems [4(3+1)cr], Expository Writing [GE, 3cr, Prereq:FE], Natural Sciences [GE, 3(2+1)cr], Fehm-e-Quran II [1cr]. Timetable and faculty will be set in Fall 2026."
+  },
+  {
+    "id": "HEC_BSSE_SEM5_OVERVIEW",
+    "content": "BS Software Engineering — Semester 5 (Fall Semester). Total Credits: 18. All Semester 5 courses are Fall courses — no Spring timetable. Courses: Computer Networks [3cr], Information Security [3cr], Artificial Intelligence [3cr], Theory of Automata [3cr], IDS-III [3cr], IDS-IV [3cr]. Timetable and faculty assigned in Fall 2026."
+  },
+  {
+    "id": "HEC_BSSE_SEM7_OVERVIEW",
+    "content": "BS Software Engineering — Semester 7 (Fall Semester). Total Credits: 15. All Semester 7 courses are Fall courses — no Spring timetable. Courses: Elective-V through VIII (4 SE specialization electives, 3cr each) + Professional Certification (3cr). SE electives include: Software Re-Engineering, Software Design & Architecture, DevOps, Software Construction & Development, Cross-Platform App Development, Advanced SE Topics, Machine Learning, IoT Applications, Green Software Engineering, HCI. Timetable assigned in Fall 2026."
+  },
+  {
+    "id": "HEC_BSAI_SEM1_OVERVIEW",
+    "content": "BS Artificial Intelligence — Semester 1 (Fall Semester). Total Credits: 18. All Semester 1 courses are Fall courses — no Spring timetable or faculty. Courses: Programming Fundamentals [Major Core, 4(3+1)cr], Calculus & Analytical Geometry [IDS-Mandatory, 3cr], Quantitative Reasoning-I [GE, 3cr], Functional English [GE/ENG100, 3cr], Applications of ICT [GE, 3(2+1)cr], Social Sciences [GE, 2cr]. Timetable and faculty assigned in Fall 2026."
+  },
+  {
+    "id": "HEC_BSAI_SEM3_OVERVIEW",
+    "content": "BS Artificial Intelligence — Semester 3 (Fall Semester). Total Credits: ~19. All Semester 3 courses are Fall courses — no Spring timetable. Courses: Data Structures [4(3+1)cr, Prereq:OOP/CS102], Database Systems [4(3+1)cr], Operating Systems [4(3+1)cr], Expository Writing [GE/ENG102, 3cr], Natural Sciences [GE, 3(2+1)cr], Fehm-e-Quran II [1cr]. Timetable and faculty will be set in Fall 2026."
+  },
+  {
+    "id": "HEC_BSAI_SEM5_OVERVIEW",
+    "content": "BS Artificial Intelligence — Semester 5 (Fall Semester). Total Credits: 18. All Semester 5 courses are Fall — no Spring timetable. Courses: Computer Networks [3cr], Information Security [3cr], Artificial Intelligence Core [3cr], Theory of Automata [3cr], IDS-III [3cr], IDS-IV [3cr]. Timetable and faculty assigned in Fall 2026."
+  },
+  {
+    "id": "HEC_BSAI_SEM7_OVERVIEW",
+    "content": "BS Artificial Intelligence — Semester 7 (Fall Semester). Total Credits: 15. All Semester 7 courses are Fall — no Spring timetable. Courses: 4 AI specialization electives (3cr each) + Professional Certification (3cr). AI Semester 7 electives include: MLOps, Agentic AI, Speech Processing, Evolutionary Computing & Swarm Intelligence, Stochastic Processes, Optimization Techniques, Reinforcement Learning. Timetable assigned in Fall 2026."
+  },
+  {
+    "id": "HEC_BSCS_SEM2_HU_SPRING26",
+    "content": "BS Computer Science — Semester 2 (Spring 2026 at Hazara University). Fall 2025 Batch. Courses offered: Object Oriented Programming [CS102, 4(3+1)cr, Prereq: Programming Fundamentals, Faculty: Dr. Aman Ullah (Sec A&B)], Database Systems [CS300, 4(3+1)cr, No prereq, Faculty: Ms. Yusra (Sec A&B)], Digital Logic Design [CS211, 3(2+1)cr, No prereq, Faculty: Ms. Manazara Rehman (Sec A&B)], Multivariable Calculus [MTH201, 3(3+0)cr, Prereq:CAG, Faculty: Dr. M. Shakeel], Functional English [ENG100, 3(3+0)cr, Faculty: Eng. Dept.], Fehm-e-Quran II [IRS201, 1(0+1)cr, Faculty: Muhammad Sabir]. Total: 18 credits."
+  },
+  {
+    "id": "HEC_BSCS_SEM4_HU_SPRING26",
+    "content": "BS Computer Science — Semester 4 (Spring 2026 at Hazara University). Fall 2024 Batch. Courses offered: Computer Organization & Assembly Language [CS210, 3(2+1)cr, Prereq:DLD, Faculty: Ms. Manazara Rehman (Sec A&B)], Theory of Automata [CS212, 3(3+0)cr, Faculty: Miraj Gul (Sec A&B)], Discrete Structures [MTH102, 3(3+0)cr, Faculty: Ms. Tayyba (Sec A&B)], Information Security [CS402, 3(2+1)cr, Faculty: Dr. Assad Khan (Sec A&B)], Linear Algebra [MTH210, 3(3+0)cr, Prereq:CAG, Faculty: Ms. Sidra Niaz (Sec A&B)], Expository Writing [ENG102, 3(3+0)cr, Prereq:FE, Faculty: Mr. Syed Junaid (Sec A&B)]. Total: 18 credits."
+  },
+  {
+    "id": "HEC_BSCS_SEM6_HU_SPRING26",
+    "content": "BS Computer Science — Semester 6 (Spring 2026 at Hazara University). Fall 2023 Batch. Courses offered: Compiler Construction [CS310, 3(2+1)cr, Prereq: Theory of Automata, Faculty: Miraj Gul (Sec A&B)], Parallel & Distributed Computing [CS410, 3(2+1)cr, Prereq: OS, Faculty: Miraj Gul (Sec A&B)], Visual Programming [CS424, 3(2+1)cr, Prereq:OOP, Faculty: Ms. Romana Saleem (Sec A&B)], Numerical Analysis [MTH403, 3(2+1)cr, Faculty: Dr. Waris (Sec A&B)], Web Engineering [SE313, 3(2+1)cr, Prereq: Web Technologies, Faculty: Mr. Imtiaz (Sec A&B)], Information Security [CS402, 3(2+1)cr, Faculty: Mr. Bashir Khan (Sec A&B)]. Total: 18 credits."
+  },
+  {
+    "id": "HEC_BSCS_SEM8_HU_SPRING26",
+    "content": "BS Computer Science — Semester 8 (Spring 2026 at Hazara University). Fall 2022 Batch. FINAL semester — max 24 credit hours allowed; actual enrolled: 16 credits (5 courses). Courses: FYP2/Final Year Project II [CS401, 3cr, Mr. Saqib Haneef], Information Security [CS402, 3cr, Dr. Asfandyar (Sec A), Faqir Gul (Sec B)], Cloud Computing/CS Elective-III [CS423, 3cr, Dr. Asif Umer (Sec A&B)], Digital Image Processing DIP/CS Elective-IV [CS322, 4(3+1)cr, Dr. Faqir Gul (Sec A&B)], Mobile Application Development/CS Elective-V [CS421, 3cr, Dr. Asfandyar (Sec A&B)]."
+  },
+  {
+    "id": "HEC_BSSE_SEM2_HU_SPRING26",
+    "content": "BS Software Engineering — Semester 2 (Spring 2026 at Hazara University). Fall 2025 Batch. Courses: Object Oriented Programming [CS102, 4(3+1)cr, Prereq:PF, Faculty: Dr. Asif Umer (Sec A), Mr. Ghulam Mustafa (Sec B)], Database Systems [CS300, 4(3+1)cr, Faculty: Mr. Bilal Haider (Sec A&B)], Digital Logic Design [CS211, 3(2+1)cr, Faculty: Dr. Noor ul Amin (Sec A&B)], Multivariable Calculus [MTH201, 3cr, Prereq:CAG, Faculty: Mr. Abdul Manan (Sec A&B)], Functional English [ENG100, 3cr, Faculty: Eng. Dept.], Fehm-e-Quran II [IRS201, 1cr, Faculty: Dr. M. Ibrahim (Sec A), Dr. Saeed ul Haq (Sec B)]. Total: 18 credits."
+  },
+  {
+    "id": "HEC_BSSE_SEM4_HU_SPRING26",
+    "content": "BS Software Engineering — Semester 4 (Spring 2026 at Hazara University). Fall 2024 Batch. Courses: Data Structures [CS200, 4(3+1)cr, Prereq:OOP, Faculty: Ghulam Mustafa (Sec A&B)], Software Design & Architecture [SE212, 3(3+0)cr, Faculty: Nadir (Sec A&B)], Expository Writing [ENG102, 3cr, Prereq:FE, Faculty: Ms. Akasha (Sec A&B)], Linear Algebra [MTH210, 3cr, Prereq:CAG, Faculty: Ms. Nosheen Riaz (Sec A&B)], Discrete Structures [MTH102, 3cr, Faculty: Ms. Tayyba (Sec A&B)], Arts & Humanities/Prof. Ethics [MGT173, 2cr, Faculty: Mr. Awais]. Total: 18 credits."
+  },
+  {
+    "id": "HEC_BSSE_SEM6_HU_SPRING26",
+    "content": "BS Software Engineering — Semester 6 (Spring 2026 at Hazara University). Fall 2023 Batch. Courses: Software Re-Engineering [SE312, 3(2+1)cr, Faculty: Dr. Faisal (Sec A&B)], Web Engineering [SE313, 3(2+1)cr, Prereq:Web Tech, Faculty: Mr. Imtiaz (Sec A&B)], Computer Architecture [CS313, 3(2+1)cr, Faculty: Mr. Bilal (Sec A&B)], Linear Algebra [MTH210, 3cr, Prereq:CAG, Faculty: Ms. Nosheen Riaz (Sec A&B)], Software Quality Engineering [SE311, 3(2+1)cr, Faculty: Dr. Asfandyar (Sec A&B)], Theory of Automata [CS212, 3(3+0)cr, Faculty: Dr. Hizbullah Khattak (Sec A&B)]. Total: 18 credits."
+  },
+  {
+    "id": "HEC_BSSE_SEM8_HU_SPRING26",
+    "content": "BS Software Engineering — Semester 8 (Spring 2026 at Hazara University). Fall 2022 Batch. FINAL semester — max 24 credit hours allowed; actual enrolled: 18 credits (6 courses). Courses: Final Year Project II [CS401, 3cr, Mr. Saqib Haneef], Operation Research [SE332, 3cr, Mr. Nadir], Software Testing [SE423, 3cr, Ms. Romana Saleem (Sec A), Dr. Faisal (Sec B)], Professional Practices [CS340, 3cr, Mr. Rizwan Munawar (Sec A&B)], Information Security [CS402, 3cr, Dr. Ibrar Afzal (Sec A&B)], Software Metrics [SE422, 3cr, Dr. Faisal (Sec A&B)]."
+  },
+  {
+    "id": "HEC_BSAI_SEM2_HU_SPRING26",
+    "content": "BS Artificial Intelligence — Semester 2 (Spring 2026 at Hazara University). Fall 2025 Batch. Courses: Object Oriented Programming [CS102, 4(3+1)cr, Prereq:PF], Database Systems [CS300, 4(3+1)cr, Faculty: Bilal Haider], Digital Logic Design [CS211, 3(2+1)cr, Faculty: Ms. Yusra], Multivariable Calculus [MTH201, 3cr, Prereq:CAG, Faculty: Math Dept.], Functional English [ENG100, 3cr, Faculty: Eng. Dept.], Fehm-e-Quran II [IRS201, 1cr, Faculty: Isl. Dept.]. Total: 18 credits. (BSAI has 1 section only)"
+  },
+  {
+    "id": "HEC_BSAI_SEM4_HU_SPRING26",
+    "content": "BS Artificial Intelligence — Semester 4 (Spring 2026 at Hazara University). Fall 2024 Batch. Courses: Data Structures [CS200, 4(3+1)cr, Prereq:OOP, Faculty: Ghulam Mustafa], Programming for AI [AI210, 3(2+1)cr, Faculty: Zulfiqar Ahmad], Expository Writing [ENG102, 3cr, Prereq:FE, Faculty: Ms. Akasha], Linear Algebra [MTH210, 3cr, Prereq:CAG, Faculty: Mr. Sheikh Rashid], Discrete Structures [MTH102, 3cr, Faculty: Dr. Ibrar Afzal], Arts & Humanities/Professional Ethics [MGT173, 2cr, Faculty: Awais Khan]. Total: 18 credits."
+  },
+  {
+    "id": "HEC_BSAI_SEM6_HU_SPRING26",
+    "content": "BS Artificial Intelligence — Semester 6 (Spring 2026 at Hazara University). Fall 2023 Batch. Courses: Artificial Neural Networks & Deep Learning [AI317, 3(2+1)cr, Faculty: Dr. Hamad Shirazi], Knowledge Representation & Reasoning [AI311, 3(2+1)cr], Computer Vision [AI313, 3(2+1)cr, Faculty: Dr. Faqir Gul], Natural Language Processing [AI314, 3(2+1)cr, Faculty: Dr. Assad Khan], Data Mining [AI315, 3(2+1)cr, Faculty: Dr. Hamad Shirazi], Reinforcement Learning [AI316, 3(2+1)cr, Faculty: Dr. Assad Khan]. Total: 18 credits."
+  },
+  {
+    "id": "HEC_BSAI_SEM8_HU_SPRING26",
+    "content": "BS Artificial Intelligence — Semester 8 (Spring 2026 at Hazara University). Fall 2022 Batch. FINAL semester — max 24 credit hours allowed; actual enrolled: 15 credits (5 courses, single section only). Courses: Final Year Project II [CS401, 3cr, Mr. Saqib Haneef], Deep Learning [AI321, 3cr, Dr. Hamad Shirazi], Principles of Management [MGT100, 3cr, Mr. Awais Khan], Professional Practices [CS340, 3cr, Mr. Awais Khan], Discrete Structures [CS201, 3cr, Dr. Aman Ullah]."
+  },
+  {
+    "id": "HEC_SPEC_AI_ELECTIVES",
+    "content": "HEC 2025 BS Computer Science — AI Specialization Electives (for Semesters 6 & 7). Students choose 7-8 courses from: Programming for AI [3cr], Machine Learning [3cr], Deep Learning [3cr], Knowledge Representation & Reasoning [3cr], Generative AI [3cr], Computer Vision [3cr], Natural Language Processing [3cr], Data Mining [3cr], Reinforcement Learning [3cr], Optimization Techniques [3cr], Stochastic Processes [3cr], Machine Learning Operations (MLOps) [3cr], Agentic AI [3cr], Speech Processing [3cr], Evolutionary Computing & Swarm Intelligence [3cr]. Electives in Semester 6 (Spring) and Semester 7 (Fall)."
+  },
+  {
+    "id": "HEC_SPEC_SE_ELECTIVES",
+    "content": "HEC 2025 BS Computer Science — Software Engineering Specialization Electives (for Semesters 6 & 7). Students choose 7-8 courses from: Software Requirement Engineering [3cr], Software Project Management [3cr], Software Quality & Testing [3cr], DevOps Principles & Practices [3cr], Software Re-Engineering [3cr], Software Design & Architecture [3cr], Parallel & Distributed Computing [3cr], Software Construction & Development [3cr], Human Computer Interaction [3cr], Formal Methods & Design [3cr], Cross-Platform App Development [3cr], Advanced Topics in SE [3cr], Machine Learning [3cr], IoT & Its Applications [3cr], Green Software Engineering [3cr]. Electives in Semester 6 (Spring) and Semester 7 (Fall)."
+  },
+  {
+    "id": "HEC_SPEC_CYBERSEC_ELECTIVES",
+    "content": "HEC 2025 BS Computer Science — Cyber Security Specialization Electives (for Semesters 6 & 7). 21 courses to choose 7-8 from including: Information Assurance, Network Security, Secure Software Design, Digital Forensics & Incident Response, Applied Cryptography, Vulnerability Assessment & Penetration Testing, Ethics in Cyber Security, Cloud Security, Embedded Systems Security, Cyber Threat Intelligence, AI for Cyber Security, IoT Security, OSINT Techniques, Usable Security & Privacy, Malware Analysis & Reverse Engineering, SOAR, Cyber Security Policy & Governance, Security Analytics & DevSecOps, Quantum Security, Blockchain & Web3 Security, Wireless & Mobile Security. All are 3cr electives."
+  },
+  {
+    "id": "HEC_SPEC_DS_ELECTIVES",
+    "content": "HEC 2025 BS Computer Science — Data Science Specialization Electives (for Semesters 6 & 7). Choose 7-8 from: Introduction to Data Science [3cr], Computational Statistics [3cr], Data Engineering [3cr], Data Visualization [3cr], Business Intelligence [3cr], Tools & Techniques in Data Science [3cr], Big Data Analytics [3cr], Machine Learning [3cr], Deep Learning [3cr], Natural Language Processing [3cr], Data Ethics & Security [3cr], Computer Vision [3cr], Information Retrieval [3cr], Generative AI [3cr], Data Mining [3cr]."
+  },
+  {
+    "id": "HEC_BSCS_ALL_CORE_COURSES",
+    "content": "HEC 2025 BS Computer Science — All 14 Major Core Courses with semesters, codes, credits, and prerequisites: (1) Programming Fundamentals [CC1/14, Sem 1-Fall, 4(3+1)cr, No prereq] (2) Object Oriented Programming [CC2/14, CS102, Sem 2-Spring, 4(3+1)cr, Prereq:PF] (3) Database Systems [CC3/14, CS300, Sem 2/3, 4(3+1)cr, No prereq] (4) Digital Logic Design [CC4/14, CS211, Sem 2-Spring, 3(2+1)cr, No prereq] (5) Data Structures [CC5/14, CS200, Sem 3-Fall, 4(3+1)cr, Prereq:OOP] (6) Information Security [CC6/14, CS402, Sem 5-Fall, 3cr, No prereq] (7) Artificial Intelligence [CC7/14, Sem 5-Fall, 3cr, No prereq] (8) Computer Networks [CC8/14, Sem 5-Fall, 3cr, No prereq] (9) Software Engineering [CC9/14, Sem 4-Spring, 3cr, No prereq] (10) COA+Assembly Language [CC10/14, CS210, Sem 4-Spring, 3(2+1)cr, Prereq:DLD] (11) Operating Systems [CC11/14, Sem 3-Fall, 4(3+1)cr, No prereq] (12) Design & Analysis of Algorithms [CC12/14, Sem 4-Spring, 3cr, No prereq] (13) Theory of Automata [CC13/14, CS212, Sem 5/4, 3cr, No prereq] (14) Cloud Computing [CC14/14, CS423, Sem 6-Spring, 3cr, No prereq]."
+  },
+  {
+    "id": "HEC_BSCS_IDS_COURSES",
+    "content": "HEC 2025 BS Computer Science — Interdisciplinary (IDS) Courses (12 credit hours, 4 courses): (1) Calculus & Analytical Geometry [IDS-Mandatory, Sem 1-Fall, 3cr, No prereq] (2) Linear Algebra [IDS-Mandatory, MTH210, Sem 2-Spring, 3cr, Prereq:CAG] (3) IDS-III [Sem 5-Fall, 3cr – choose from: Discrete Structures/MTH102, Probability & Statistics, Economics, Organizational Behavior, Media & Info Literacy, E-Governance, Environmental Science, Professional Practice, Digital Marketing, Technology Mgmt, FinTech, GIS, Bioinformatics, Smart Cities, Cyber Law, Tech & Sustainable Dev, Digital Media & Comms, Project Management, EdTech] (4) IDS-IV [Sem 5-Fall, 3cr – same pool as IDS-III]. First two are mandatory; universities choose IDS-III and IV from the approved pool."
+  },
+  {
+    "id": "HEC_ODD_SEMESTER_QUERY_GUIDE",
+    "content": "When a student asks about courses in Semester 1, 3, 5, or 7 at Hazara University CS&IT department: These are Fall (odd) semesters and are currently NOT running in Spring 2026. For these courses, only the following information is available from HEC curriculum: course name, course code (HEC/HU), credit hours, prerequisites, and the HEC-recommended semester. Timetable, section, room number, and faculty assignment for odd semesters will be published when Fall 2026 begins. Students may contact the department office (CS&IT Dept., Hazara University, Mansehra) for further details about odd-semester planning."
+  },
+  {
+    "id": "HEC_EVEN_SEMESTER_QUERY_GUIDE",
+    "content": "When a student asks about courses in Semester 2, 4, 6, or 8 at Hazara University CS&IT department: These are Spring (even) semesters currently running in Spring 2026. Full information is available: course name, course code, credit hours, prerequisites, assigned faculty/instructor, section (A or B), timetable (days and times), and room/lab numbers. These courses are active and in session."
+  },
+  {
+    "id": "HEC_CREDIT_HOUR_ENROLLMENT_POLICY",
+    "content": "Credit Hour Enrollment Policy at Hazara University CS&IT Department (HEC Guidelines): Maximum credit hours per semester — Semesters 1 through 7: 18 credit hours maximum. Semester 8 (Final/Last semester): 24 credit hours maximum. Spring 2026 actual enrolled credits by program and semester: BSCS Sem2=18cr, Sem4=18cr, Sem6=18cr, Sem8=16cr. BSSE Sem2=18cr, Sem4=18cr, Sem6=18cr, Sem8=18cr. BSAI Sem2=18cr, Sem4=18cr, Sem6=18cr, Sem8=15cr. Students on academic probation may have further restrictions on course load."
+  },
+  {
+    "id": "ALL_PROGRAMS_SEM8_SPRING26_SUMMARY",
+    "content": "All Semester 8 programs Spring 2026 at HU CS&IT (Final semester, currently running). BSCS 8th Semester (Fall 2022 batch, 16 credits): CS401 FYP2 (3cr, Saqib Haneef), CS402 Information Security (3cr, Asfandyar Sec-A / Faqir Gul Sec-B), CS423 Cloud Computing (3cr, Asif Umer Sec A&B), CS322 Digital Image Processing (4cr, Faqir Gul Sec A&B), CS421 Mobile App Dev (3cr, Asfandyar Sec A&B). BSSE 8th Semester (Fall 2022 batch, 18 credits): CS401 FYP2 (3cr, Saqib Haneef), SE332 Operation Research (3cr, Nadir), SE423 Software Testing (3cr, Romana Saleem Sec-A/Faisal Sec-B), CS340 Professional Practices (3cr, Rizwan Munawar), CS402 Info Security (3cr, Ibrar Afzal), SE422 Software Metrics (3cr, Faisal). BSAI 8th Semester (Fall 2022 batch, 15 credits, 1 section): CS401 FYP2 (3cr, Saqib Haneef), AI321 Deep Learning (3cr, Hamad Shirazi), MGT100 Principles of Management (3cr, Awais Khan), CS340 Professional Practices (3cr, Awais Khan), CS201 Discrete Structures (3cr, Aman Ullah)."
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS101",
+    "content": "The course \"Programming Fundamentals (CS101)\" is offered in Semester 1 of the BS (Artificial Intelligence) program. It belongs to the Major Core domain and carries 4 (3+1) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 1",
+      "course_code": "CS101",
+      "course_title": "Programming Fundamentals",
+      "domain": "Major Core",
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "Programming Fundamentals",
+      "CS101",
+      "Semester 1",
+      "BS (Artificial Intelligence)",
+      "Major Core"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_MTH101",
+    "content": "The course \"Calculus & Analytical Geometry (MTH101)\" is offered in Semester 1 of the BS (Artificial Intelligence) program. It belongs to the IDS-Mandatory domain and carries 3 (3+0) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 1",
+      "course_code": "MTH101",
+      "course_title": "Calculus & Analytical Geometry",
+      "domain": "IDS-Mandatory",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Calculus",
+      "Analytical Geometry",
+      "MTH101",
+      "Semester 1",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_GE_QR1",
+    "content": "The course \"Quantitative Reasoning-I\" is offered in Semester 1 of the BS (Artificial Intelligence) program. It belongs to the General Education (GE) domain and carries 3 (3+0) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 1",
+      "course_code": "GE-QR1",
+      "course_title": "Quantitative Reasoning-I",
+      "domain": "GE",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Quantitative Reasoning",
+      "Semester 1",
+      "BS (Artificial Intelligence)",
+      "GE"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_ENG100_S1",
+    "content": "The course \"Functional English (ENG100)\" is offered in Semester 1 of the BS (Artificial Intelligence) program. It belongs to the General Education (GE) domain and carries 3 (3+0) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 1",
+      "course_code": "ENG100",
+      "course_title": "Functional English",
+      "domain": "GE",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Functional English",
+      "ENG100",
+      "Semester 1",
+      "BS (Artificial Intelligence)",
+      "GE"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_GE_ICT_S1",
+    "content": "The course \"Applications of ICT\" is offered in Semester 1 of the BS (Artificial Intelligence) program. It belongs to the General Education (GE) domain and carries 3 (2+1) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 1",
+      "course_code": "GE-ICT",
+      "course_title": "Applications of ICT",
+      "domain": "GE",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "Applications of ICT",
+      "ICT",
+      "Semester 1",
+      "BS (Artificial Intelligence)",
+      "GE"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_GE_SS_S1",
+    "content": "The course \"Social Sciences\" is offered in Semester 1 of the BS (Artificial Intelligence) program. It belongs to the General Education (GE) domain and carries 2 (2+0) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 1",
+      "course_code": "GE-SS",
+      "course_title": "Social Sciences",
+      "domain": "GE",
+      "credit_hours": "2 (2+0)"
+    },
+    "keywords": [
+      "Social Sciences",
+      "Semester 1",
+      "BS (Artificial Intelligence)",
+      "GE"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS202_S3",
+    "content": "The course \"Data Structures (CS202)\" is offered in Semester 3 of the BS (Artificial Intelligence) program. It belongs to the Major Core domain and carries 4 (3+1) credit hours. The prerequisite(s) for this course are: OOP / CS102. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 3",
+      "course_code": "CS202",
+      "course_title": "Data Structures",
+      "domain": "Major Core",
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "Data Structures",
+      "CS202",
+      "Semester 3",
+      "BS (Artificial Intelligence)",
+      "Major Core"
+    ],
+    "prereq_list": [
+      "OOP",
+      "CS102"
+    ]
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS300_S3",
+    "content": "The course \"Database Systems (CS300)\" is offered in Semester 3 of the BS (Artificial Intelligence) program. It belongs to the Major Core domain and carries 4 (3+1) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 3",
+      "course_code": "CS300",
+      "course_title": "Database Systems",
+      "domain": "Major Core",
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "Database Systems",
+      "CS300",
+      "Semester 3",
+      "BS (Artificial Intelligence)",
+      "Major Core"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS310_S3",
+    "content": "The course \"Operating Systems (CS310)\" is offered in Semester 3 of the BS (Artificial Intelligence) program. It belongs to the Major Core domain and carries 4 (3+1) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 3",
+      "course_code": "CS310",
+      "course_title": "Operating Systems",
+      "domain": "Major Core",
+      "credit_hours": "4 (3+1)"
+    },
+    "keywords": [
+      "Operating Systems",
+      "CS310",
+      "Semester 3",
+      "BS (Artificial Intelligence)",
+      "Major Core"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_ENG102_S3",
+    "content": "The course \"Expository Writing (ENG102)\" is offered in Semester 3 of the BS (Artificial Intelligence) program. It belongs to the General Education (GE) domain and carries 3 (3+0) credit hours. The prerequisite(s) for this course are: Functional English (ENG100). It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 3",
+      "course_code": "ENG102",
+      "course_title": "Expository Writing",
+      "domain": "GE",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Expository Writing",
+      "ENG102",
+      "Semester 3",
+      "BS (Artificial Intelligence)",
+      "GE"
+    ],
+    "prereq_list": [
+      "ENG100"
+    ]
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_GE_NS_S3",
+    "content": "The course \"Natural Sciences\" is offered in Semester 3 of the BS (Artificial Intelligence) program. It belongs to the General Education (GE) domain and carries 3 (2+1) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 3",
+      "course_code": "GE-NS",
+      "course_title": "Natural Sciences",
+      "domain": "GE",
+      "credit_hours": "3 (2+1)"
+    },
+    "keywords": [
+      "Natural Sciences",
+      "Semester 3",
+      "BS (Artificial Intelligence)",
+      "GE"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_IRS102_S3",
+    "content": "The course \"Fehm-e-Quran II (IRS102)\" is offered in Semester 3 of the BS (Artificial Intelligence) program. It belongs to the General Education (GE) domain and carries 1 (0+1) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 3",
+      "course_code": "IRS102",
+      "course_title": "Fehm-e-Quran II",
+      "domain": "GE",
+      "credit_hours": "1 (0+1)"
+    },
+    "keywords": [
+      "Fehm-e-Quran",
+      "IRS102",
+      "Semester 3",
+      "BS (Artificial Intelligence)",
+      "GE",
+      "Islamic Studies"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS_CN_S5",
+    "content": "The course \"Computer Networks\" is offered in Semester 5 of the BS (Artificial Intelligence) program. It belongs to the Major Core domain and carries 3 (3+0) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 5",
+      "course_code": "CS-CN",
+      "course_title": "Computer Networks",
+      "domain": "Major Core",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Computer Networks",
+      "Semester 5",
+      "BS (Artificial Intelligence)",
+      "Major Core"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS_IS_S5",
+    "content": "The course \"Information Security\" is offered in Semester 5 of the BS (Artificial Intelligence) program. It belongs to the Major Core domain and carries 3 (3+0) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 5",
+      "course_code": "CS-IS",
+      "course_title": "Information Security",
+      "domain": "Major Core",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Information Security",
+      "Semester 5",
+      "BS (Artificial Intelligence)",
+      "Major Core"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI_CORE_S5",
+    "content": "The course \"Artificial Intelligence Core\" is offered in Semester 5 of the BS (Artificial Intelligence) program. It belongs to the Domain Core (AI) domain and carries 3 (3+0) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 5",
+      "course_code": "AI-CORE",
+      "course_title": "Artificial Intelligence Core",
+      "domain": "Domain Core",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Artificial Intelligence",
+      "AI Core",
+      "Semester 5",
+      "BS (Artificial Intelligence)",
+      "Domain Core"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS212_S5",
+    "content": "The course \"Theory of Automata (CS212)\" is offered in Semester 5 of the BS (Artificial Intelligence) program. It belongs to the Major Core domain and carries 3 (3+0) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 5",
+      "course_code": "CS212",
+      "course_title": "Theory of Automata",
+      "domain": "Major Core",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Theory of Automata",
+      "CS212",
+      "Semester 5",
+      "BS (Artificial Intelligence)",
+      "Major Core"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_IDS3_S5",
+    "content": "The course \"IDS-III (Interdisciplinary Elective)\" is offered in Semester 5 of the BS (Artificial Intelligence) program. It belongs to the IDS (Interdisciplinary Studies) domain and carries 3 (3+0) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 5",
+      "course_code": "IDS-III",
+      "course_title": "IDS-III (Interdisciplinary Elective)",
+      "domain": "IDS",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "IDS-III",
+      "Interdisciplinary",
+      "Semester 5",
+      "BS (Artificial Intelligence)",
+      "IDS Elective"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_IDS4_S5",
+    "content": "The course \"IDS-IV (Interdisciplinary Elective)\" is offered in Semester 5 of the BS (Artificial Intelligence) program. It belongs to the IDS (Interdisciplinary Studies) domain and carries 3 (3+0) credit hours. This course has no prerequisites. It is a Fall semester (odd) course — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 5",
+      "course_code": "IDS-IV",
+      "course_title": "IDS-IV (Interdisciplinary Elective)",
+      "domain": "IDS",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "IDS-IV",
+      "Interdisciplinary",
+      "Semester 5",
+      "BS (Artificial Intelligence)",
+      "IDS Elective"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI_EL1_S7",
+    "content": "In Semester 7 of the BS (Artificial Intelligence) program, students choose domain electives from a list that includes: Software Re-Engineering, Software Design & Architecture, DevOps, Software Construction & Development, Cross-Platform App Development, Advanced SE Topics, Machine Learning, IoT Applications, Green Software Engineering, and Human-Computer Interaction (HCI). Each elective carries 3 (3+0) credit hours. Semester 7 is a Fall semester (odd) — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 7",
+      "course_code": "AI-EL1",
+      "course_title": "Domain Elective 4",
+      "domain": "Domain Elective",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Domain Elective",
+      "Machine Learning",
+      "IoT",
+      "DevOps",
+      "HCI",
+      "Semester 7",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI_EL2_S7",
+    "content": "In Semester 7 of the BS (Artificial Intelligence) program, a second Domain Elective is offered. Options include: Software Re-Engineering, Software Design & Architecture, DevOps, Software Construction & Development, Cross-Platform App Development, Advanced SE Topics, Machine Learning, IoT Applications, Green Software Engineering, and HCI. Each carries 3 (3+0) credit hours. Semester 7 is a Fall semester (odd) — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 7",
+      "course_code": "AI-EL2",
+      "course_title": "Domain Elective 5",
+      "domain": "Domain Elective",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Domain Elective 5",
+      "Software Architecture",
+      "Cross-Platform",
+      "Green Software",
+      "Semester 7",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI_EL3_S7",
+    "content": "In Semester 7 of the BS (Artificial Intelligence) program, a third Domain Elective is offered. Options include: Software Re-Engineering, Software Design & Architecture, DevOps, Software Construction & Development, Cross-Platform App Development, Advanced SE Topics, Machine Learning, IoT Applications, Green Software Engineering, and HCI. Each carries 3 (3+0) credit hours. Semester 7 is a Fall semester (odd) — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 7",
+      "course_code": "AI-EL3",
+      "course_title": "Domain Elective 6",
+      "domain": "Domain Elective",
+      "credit_hours": "3 (3+0)"
+    },
+    "keywords": [
+      "Domain Elective 6",
+      "Advanced SE Topics",
+      "Software Construction",
+      "Semester 7",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_AI_CERT_S7",
+    "content": "The course \"Professional Certification\" is offered in Semester 7 of the BS (Artificial Intelligence) program. It carries 3 credit hours and is designed to help students obtain industry-recognized certifications in AI, cloud, or related fields. Semester 7 is a Fall semester (odd) — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 7",
+      "course_code": "AI-CERT",
+      "course_title": "Professional Certification",
+      "domain": "Professional Development",
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "Professional Certification",
+      "Certification",
+      "Semester 7",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "BS(ArtificialIntelligence)_CS400_FYP1_S7",
+    "content": "The course \"Final Year Project - I (CS400)\" is offered in Semester 7 of the BS (Artificial Intelligence) program. It carries 3 credit hours. Students begin their final year project, selecting a topic and supervisor. Semester 7 is a Fall semester (odd) — timetable and faculty will be assigned when Fall 2026 begins.",
+    "metadata": {
+      "department": "BS (Artificial Intelligence)",
+      "semester": "Semester 7",
+      "course_code": "CS400",
+      "course_title": "Final Year Project - I",
+      "domain": "FYP",
+      "credit_hours": "3"
+    },
+    "keywords": [
+      "FYP",
+      "Final Year Project",
+      "CS400",
+      "Semester 7",
+      "BS (Artificial Intelligence)"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "HEC_ML_COURSE_BSAI",
+    "content": "Machine Learning is a core AI elective course offered in BS (Artificial Intelligence) program at Hazara University. According to HEC 2025 BS Computer Science curriculum guidelines, Machine Learning (3 credit hours) is listed under the AI Specialization electives. Prerequisites for Machine Learning: Programming for AI (AI210) and a foundational understanding of mathematics (Linear Algebra, Probability & Statistics). The course covers: ML paradigms (supervised, unsupervised, reinforcement learning), classical ML models (SVM, Decision Trees, K-Means Clustering), model evaluation metrics, and implementation using Python-based ML frameworks. At Hazara University BSAI, Machine Learning may be taken as a Domain Elective in Semester 7 (Fall). Note: Machine Learning is NOT a separately scheduled Spring 2026 course — it is a Fall Semester 7 elective option.",
+    "keywords": [
+      "Machine Learning",
+      "ML",
+      "AI elective",
+      "BSAI",
+      "prerequisite",
+      "supervised learning",
+      "unsupervised learning",
+      "SVM",
+      "Decision Trees",
+      "Programming for AI",
+      "AI210",
+      "Semester 7"
+    ],
+    "prereq_list": [
+      "Programming for AI (AI210)",
+      "Linear Algebra (MTH210)"
+    ]
+  },
+  {
+    "id": "HEC_BS_PROGRAM_DURATION_POLICY",
+    "content": "BS Program Duration and Maximum Semesters at Hazara University (per HEC Undergraduate Education Policy 2023 V1.1): The standard duration for all BS programs (BSCS, BSSE, BSAI) is 4 years (8 regular semesters). Minimum duration: 4 years (8 semesters). Maximum duration: 6 years (12 semesters) as per HEC policy — meaning a student can take up to 12 semesters to complete the degree. This maximum is further extendable to 7 years (14 semesters) subject to approval by the university's statutory body, as per HEC Undergraduate Education Policy 2023 V1.1. So in total, the maximum a student can study in a BS program is up to 12 semesters (normally), and up to 14 semesters with university approval. Semester duration: 16–18 weeks for regular semesters (including 1–2 weeks for exams). Summer/winter semesters: 8–9 weeks, available only for remedial, deficiency, failure, or repetition courses. Source: HEC Curriculum Booklet CS 2025, Program Structure of BS Computer Science.",
+    "keywords": [
+      "maximum semesters",
+      "max semesters",
+      "program duration",
+      "how many semesters",
+      "12 semesters",
+      "6 years",
+      "7 years",
+      "14 semesters",
+      "BS duration",
+      "BSCS duration",
+      "BSSE duration",
+      "BSAI duration",
+      "HEC policy",
+      "extend degree"
+    ],
+    "prereq_list": []
+  },
+  {
+    "id": "SYS_DATA_SOURCES",
+    "content": "Data Sources for HU Chatbot responses: 1. Timetable & Schedule data: Class Time Table Spring 2026 V4 (official Hazara University CS&IT Department document). 2. Faculty & Subject assignments: Spring 2026 Faculty Subject List (official Hazara University CS&IT Department document). 3. Course prerequisites & program structure: HEC Curriculum Booklet for BS Computer Science 2025 (Higher Education Commission, Pakistan, October 2025, No. HEC/NCRC/CS&IT/2025/8163). 4. Exam & academic rules: Hazara University CS&IT Department Academic Rules. 5. Hostel, transport, internship rules: Hazara University official policy documents. Always cite the appropriate source when answering student queries.",
+    "keywords": [
+      "source",
+      "data source",
+      "reference",
+      "HEC",
+      "timetable source",
+      "faculty list",
+      "curriculum booklet",
+      "official document"
+    ],
+    "prereq_list": []
+  }
+]

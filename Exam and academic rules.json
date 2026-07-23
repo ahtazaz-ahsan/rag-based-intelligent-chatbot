@@ -1,0 +1,147 @@
+[
+  {
+    "id": "EP-01",
+    "content": "Students must have at least 75% attendance in lectures and practicals to be eligible for final exams. If attendance is below 75%, the student is placed on a freeze list and cannot sit in exams. Late enrollment does not excuse missed classes and may result in failure.",
+    "metadata": {
+      "type": "exam_policy",
+      "category": "eligibility",
+      "institution": "Hazara University",
+      "department": "CS & IT"
+    },
+    "keywords": [
+      "attendance",
+      "eligibility",
+      "75%",
+      "freeze list",
+      "exam rules"
+    ],
+    "tags": [
+      "EP-01",
+      "attendance_rule"
+    ]
+  },
+  {
+    "id": "EP-02",
+    "content": "Exam date sheets are announced 1 to 2 weeks before exams. If a clash occurs where two exams are scheduled at the same time, students must inform the department, and arrangements will be made.",
+    "metadata": {
+      "type": "exam_policy",
+      "category": "schedule",
+      "institution": "Hazara University"
+    },
+    "keywords": [
+      "date sheet",
+      "exam schedule",
+      "clash",
+      "reschedule"
+    ],
+    "tags": [
+      "EP-02"
+    ]
+  },
+  {
+    "id": "EP-03",
+    "content": "Students must arrive 10 minutes before exams. Entry is not allowed after 30 minutes. Possession of unauthorized material or devices leads to paper cancellation or ban. Impersonation leads to expulsion.",
+    "metadata": {
+      "type": "exam_policy",
+      "category": "conduct",
+      "institution": "Hazara University"
+    },
+    "keywords": [
+      "conduct",
+      "UFM",
+      "cheating",
+      "rules",
+      "ban"
+    ],
+    "tags": [
+      "EP-03"
+    ]
+  },
+  {
+    "id": "EP-04",
+    "content": "Grading follows a 4.0 scale. Passing marks are 50%. Assessment includes 20% sessional, 30% midterm, and 50% final. Rechecking is allowed within 5 days only for totaling errors.",
+    "metadata": {
+      "type": "exam_policy",
+      "category": "grading",
+      "institution": "Hazara University"
+    },
+    "keywords": [
+      "grading",
+      "GPA",
+      "marks",
+      "rechecking"
+    ],
+    "tags": [
+      "EP-04"
+    ]
+  },
+  {
+    "id": "EP-05",
+    "content": "Make-up exams may be allowed for valid reasons like medical emergencies. Supplementary exams are available for failed students or those wanting to improve grades below C.",
+    "metadata": {
+      "type": "exam_policy",
+      "category": "supplementary",
+      "institution": "Hazara University"
+    },
+    "keywords": [
+      "supplementary",
+      "makeup",
+      "improvement"
+    ],
+    "tags": [
+      "EP-05"
+    ]
+  },
+  {
+    "id": "EP-06",
+    "content": "Final Year Project is 6 credit hours, evaluated through report (30%), Software demo (40%), and viva (30%). External examiners are involved.",
+    "metadata": {
+      "type": "academic_policy",
+      "category": "FYP",
+      "institution": "Hazara University"
+    },
+    "keywords": [
+      "FYP",
+      "project",
+      "evaluation",
+      "viva"
+    ],
+    "tags": [
+      "EP-06"
+    ]
+  },
+  {
+    "id": "AC-01",
+    "content": "Students must complete 130\u2013140 credit hours and maintain a minimum CGPA of 2.00 to graduate.",
+    "metadata": {
+      "type": "academic_policy",
+      "category": "degree_requirements",
+      "institution": "Hazara University"
+    },
+    "keywords": [
+      "CGPA",
+      "graduation",
+      "credits"
+    ],
+    "tags": [
+      "AC-01"
+    ]
+  },
+  {
+    "id": "AC-02",
+    "content": "Students with CGPA below 2.00 are placed on academic probation. Continued low performance may result in dismissal.",
+    "metadata": {
+      "type": "academic_policy",
+      "category": "probation",
+      "institution": "Hazara University"
+    },
+    "keywords": [
+      "probation",
+      "CGPA",
+      "dismissal"
+    ],
+    "tags": [
+      "AC-02"
+    ]
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "TR-01",
+    "content": "Hazara University Transport Rules 2023 were framed under Section 31(2) of Khyber Pakhtunkhwa Universities Act 2012. These rules came into force with immediate effect and are applicable to all university employees. The rules are approved by the 61st Syndicate on August 26, 2023.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "general",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "rules", "2023", "syndicate", "KPK", "employees", "applicable"],
+    "tags": ["TR-01", "transport_general"]
+  },
+  {
+    "id": "TR-02",
+    "content": "There is a Transport Standing Committee at Hazara University comprising of: Pro-Vice Chancellor (Convener), one Syndicate member nominated by the Vice Chancellor, Director Administration, Treasurer or Nominee, Registrar or nominee, Transport Officer cum Secretary, and Procurement Officer. All members other than ex-officio members are appointed for three years. If there is no Pro-VC, the meeting is chaired by the Senior most Dean.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "committee",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "committee", "Pro-Vice Chancellor", "Syndicate", "Registrar", "Treasurer", "Transport Officer"],
+    "tags": ["TR-02", "transport_committee"]
+  },
+  {
+    "id": "TR-03",
+    "content": "The Transport Standing Committee at Hazara University is responsible for: managing and authorizing repair and maintenance of university vehicles, periodic inspection of vehicles, assessing transport section requirements, recommending purchase of new vehicles, and recommending and managing auction of old vehicles, tyres, batteries, and materials.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "committee_responsibilities",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "committee", "repair", "maintenance", "inspection", "auction", "vehicles"],
+    "tags": ["TR-03", "transport_committee"]
+  },
+  {
+    "id": "TR-04",
+    "content": "Hazara University has a Transport Office to manage the transport fleet. The Transport Officer is the officer in-charge of the Transport Office. The Transport Officer is responsible for: assigning duties to drivers, mechanics, supervisors and staff; keeping all vehicles in custody unless allotted to designated officers; authorizing movement of vehicles and keeping movement records; ensuring safe custody of vehicles and keys; maintaining vehicles in working order including fuel, oil, lubricants and repairs; and performing other duties assigned by the Vice Chancellor.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "transport_office",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "officer", "office", "drivers", "vehicles", "custody", "maintenance", "fuel"],
+    "tags": ["TR-04", "transport_office"]
+  },
+  {
+    "id": "TR-05",
+    "content": "The Transport Supervisor at Hazara University is responsible for: overseeing that drivers and transport staff perform their duties; coordinating allocation of university vehicles to staff and departments; assisting the Transport Officer in purchasing spare parts; coordinating regular service, repair and maintenance of vehicles; and registering all university vehicles and renewing registration documents periodically.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "transport_supervisor",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "supervisor", "drivers", "allocation", "spare parts", "registration", "maintenance"],
+    "tags": ["TR-05", "transport_supervisor"]
+  },
+  {
+    "id": "TR-06",
+    "content": "University vehicle drivers at Hazara University must strictly observe the following rules: they are responsible for proper maintenance, cleaning, recording fuel consumption, careful driving, accident prevention, and timely service of the vehicle. They must record logbook entries before any officer leaves the vehicle. Drivers are responsible for any damage caused by their negligence. They must follow traffic regulations and speed limits and pay all fines imposed on them. Drivers must never leave the vehicle unattended or in a dangerous position while on duty. All university drivers must undergo a medical and physical fitness test every six months through the University Medical Board.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "driver_rules",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "driver", "logbook", "maintenance", "traffic", "fines", "fitness", "medical", "negligence"],
+    "tags": ["TR-06", "transport_driver"]
+  },
+  {
+    "id": "TR-07",
+    "content": "The university transport fleet consists of all motor vehicles registered in the name of Hazara University. The fleet is used primarily for aiding education and research of students and for performing official duty of the university. The Vice Chancellor is entitled to a Staff Car driven and maintained by a designated Staff Car Driver, with fuel provided as per actual usage.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "transport_fleet",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "fleet", "vehicles", "Vice Chancellor", "Staff Car", "fuel", "education", "research"],
+    "tags": ["TR-07", "transport_fleet"]
+  },
+  {
+    "id": "TR-08",
+    "content": "Hazara University vehicles are allotted by designation to key officials with a fuel limit of 120 liters per month for local duty. The following officials are entitled to a Motor Car (maximum engine capacity 1300cc or lower as per availability): Registrar, Dean(s), Provost, Treasurer, Director Administration, Controller of Examinations, and any other officer specifically assigned by the Vice Chancellor. Officers who have been allocated vehicles by designation are not entitled for conveyance allowance.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "vehicle_allotment",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "vehicle", "allotment", "designation", "fuel", "120 liters", "Registrar", "Dean", "Provost", "Treasurer", "conveyance allowance"],
+    "tags": ["TR-08", "transport_allotment"]
+  },
+  {
+    "id": "TR-09",
+    "content": "All Hazara University vehicles except the Staff Car are kept in the general pool with the Transport Officer. Vehicles from the general pool can be allotted to designated officers or allowed for official work upon submission of a requisition form through proper channel. For outstation journeys, only the Vice Chancellor can authorize the issuance of vehicles. Vehicles must not be driven to a place other than the approved destination; otherwise a penalty will be imposed based on the extra distance travelled, charged at double the prescribed rates.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "general_pool",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "general pool", "requisition", "outstation", "Vice Chancellor", "penalty", "destination"],
+    "tags": ["TR-09", "transport_pool"]
+  },
+  {
+    "id": "TR-10",
+    "content": "A logbook must be maintained for each Hazara University vehicle and kept in the custody of the driver. Every person requisitioning a vehicle must sign the logbook, verifying the journey details, duration, and distance. Petrol or diesel entries in the logbook must be signed by the concerned officer. Repair and service entries are also recorded in the logbook. The Transport Office is responsible for maintaining the full profile of each vehicle from purchase through maintenance, repairs, and fuel usage.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "logbook",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "logbook", "driver", "fuel", "repair", "journey", "record", "maintenance"],
+    "tags": ["TR-10", "transport_logbook"]
+  },
+  {
+    "id": "TR-11",
+    "content": "Hazara University ensures round-the-clock availability of two vehicles for emergency service. In case of emergency, vehicles are provided free of charge to take a sick student or employee to the nearest hospital and bring them back. During working hours the student must be accompanied by a teacher; after working hours by the hostel Warden or Assistant Warden. In case of death of a student on campus or in a nearby hospital, the university provides free transportation of the dead body via ambulance. In case of death of an employee or their family member, transportation is arranged on an actual cost basis with approval of the Transport Officer.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "emergency",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "emergency", "ambulance", "hospital", "sick", "student", "employee", "death", "free", "warden"],
+    "tags": ["TR-11", "transport_emergency"]
+  },
+  {
+    "id": "TR-12",
+    "content": "University vehicles at Hazara University cannot be used for political purposes including political public meetings, reception of political leaders, processions, demonstrations by political parties, political celebrations or mourning, or student election campaigns. Use of university vehicles for private purposes by employees or students is discouraged. In exceptional cases, private use may be allowed with permission of the Vice Chancellor on payment of prescribed charges over and above the Vehicle Operating Cost.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "prohibited_use",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "political", "private use", "prohibited", "Vice Chancellor", "charges", "students"],
+    "tags": ["TR-12", "transport_prohibited"]
+  },
+  {
+    "id": "TR-13",
+    "content": "University transport can be made available for student excursion or educational trips on payment of Vehicle Operating Cost, provided that: the group is accompanied by a member of the teaching staff; the Head of Department recommends the excursion or educational activity; the Vice Chancellor approves the trip; and a proper requisition is submitted on the Vehicle Requisition Proforma. Educational trips must be arranged by the Head of Department or Dean in accordance with the general policy of the university.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "student_trips",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "excursion", "trip", "students", "educational", "Head of Department", "Vice Chancellor", "approval", "requisition"],
+    "tags": ["TR-13", "transport_trips"]
+  },
+  {
+    "id": "TR-14",
+    "content": "To requisition a university vehicle at Hazara University, a Requisition Slip must be submitted. The slip must include: the type of vehicle required (car, van, double cabin, truck, or bus), whether it is for official or private duty, registration number, destination (from and to), date, and time. The slip requires signature of the requisitioner with designation and rubber stamp, recommendation and signature of the Transport Officer, and approval of the Competent Authority. After use, the logbook must record: registration number, date, journey details, vehicle return time, meter readings in and out, and total distance in KM or miles.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "requisition",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "requisition", "slip", "form", "vehicle", "approval", "logbook", "meter reading", "signature"],
+    "tags": ["TR-14", "transport_requisition"]
+  },
+  {
+    "id": "TR-15",
+    "content": "All operations of Hazara University vehicles are subject to audit by the Resident Audit Officer (RAO). The RAO performs audit of accounts at the time of passing fuel bills for each vehicle and verifies that all codal formalities were observed in the use of university vehicles. These transport rules are subject to periodic revision by the Vice Chancellor or on the recommendation of the Transport Standing Committee. If any matter is not covered in these rules, the corresponding rules of the Higher Education Commission or Provincial Government shall prevail.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "audit",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "audit", "RAO", "fuel", "bills", "revision", "HEC", "provincial government"],
+    "tags": ["TR-15", "transport_audit"]
+  },
+  {
+    "id": "TR-16",
+    "content": "Only authorized drivers of Hazara University are permitted to drive university vehicles. Authorized drivers must leave the vehicle clean and in presentable condition in designated parking spaces after duty and report to the Transport Officer. Officers entitled to a vehicle by designation may drive their own vehicle when a driver is not available, but they are fully responsible for the safety and maintenance of the vehicle. No other person is allowed to drive a university vehicle without authorization.",
+    "metadata": {
+      "type": "transport_policy",
+      "category": "driving_authorization",
+      "institution": "Hazara University",
+      "source": "HU Transport Rules 2023"
+    },
+    "keywords": ["transport", "authorized driver", "parking", "vehicle", "safety", "designated officer", "maintenance"],
+    "tags": ["TR-16", "transport_authorization"]
+  }
+]

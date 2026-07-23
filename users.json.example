@@ -1,0 +1,10 @@
+{
+    "student": {
+        "email": "student@hu.edu.pk",
+        "password": "change_me"
+    },
+    "admin": {
+        "email": "admin@hu.edu.pk",
+        "password": "change_me"
+    }
+}

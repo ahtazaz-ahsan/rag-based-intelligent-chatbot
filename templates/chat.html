@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="slate">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>University Knowledge Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/chat.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════ SIDEBAR ═══════════════════════════ -->
+<aside class="sidebar" id="sidebar">
+
+  <!-- Brand -->
+  <div class="sidebar-brand">
+    <span class="brand-icon">🎓</span>
+    <div class="brand-text">
+      <div class="brand-name">HU Knowledge</div>
+      <div class="brand-sub">CS &amp; IT Engine</div>
+    </div>
+  </div>
+
+  <!-- New chat -->
+  <button class="btn-new-chat" onclick="newChat()">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+    New Chat
+  </button>
+
+  <!-- Chat history -->
+  <div class="sidebar-section-label">Recent Chats</div>
+  <div class="chat-list" id="chatList"></div>
+
+  <!-- Divider -->
+  <div class="sidebar-divider"></div>
+
+  <!-- Settings accordion -->
+  <div class="sidebar-section-label">Appearance</div>
+
+  <div class="setting-row">
+    <span class="setting-label">🎨 Theme</span>
+    <select class="setting-select" id="themeSelect" onchange="applyTheme(this.value)">
+      <option value="slate">Corporate Slate</option>
+      <option value="dark">Midnight Dark</option>
+      <option value="emerald">Emerald Academic</option>
+    </select>
+  </div>
+
+  <div class="sidebar-section-label" style="margin-top:1rem">Response</div>
+
+  <div class="setting-row">
+    <span class="setting-label">📏 Length</span>
+    <span class="slider-val" id="lengthVal">6</span>
+  </div>
+  <input type="range" class="slider" id="lengthSlider" min="1" max="10" value="6"
+         oninput="document.getElementById('lengthVal').textContent=this.value">
+
+  <div class="setting-row" style="margin-top:.8rem">
+    <span class="setting-label">🔍 Sources</span>
+    <span class="slider-val" id="sourcesVal">8</span>
+  </div>
+  <input type="range" class="slider" id="sourcesSlider" min="3" max="15" value="8"
+         oninput="document.getElementById('sourcesVal').textContent=this.value">
+
+  <!-- Spacer pushes user panel to bottom -->
+  <div style="flex:1"></div>
+
+  <!-- User panel -->
+  <div class="user-panel">
+    <div class="user-avatar" id="userAvatar">H</div>
+    <div class="user-info">
+      <div class="user-name" id="userName">{{ username }}</div>
+      <div class="user-sub">Spring 2026</div>
+    </div>
+    <button class="btn-icon" title="Sign out" onclick="doLogout()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9"/></svg>
+    </button>
+  </div>
+
+</aside>
+
+<!-- ═══════════════════════════ MAIN PANEL ═══════════════════════════ -->
+<div class="main" id="main">
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <button class="sidebar-toggle" onclick="toggleSidebar()" title="Toggle sidebar">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <div class="topbar-title">University Knowledge Assistant</div>
+    <div class="topbar-actions">
+      <button class="btn-icon" title="Clear messages in current chat" onclick="confirmClearChat()">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Chat viewport -->
+  <div class="chat-viewport" id="chatViewport">
+
+    <!-- Welcome card -->
+    <div class="welcome-wrap" id="welcomeWrap">
+      <div class="welcome-card">
+        <div class="welcome-icon">🎓</div>
+        <h2 class="welcome-title" id="greetingText">{{ greeting }}, {{ username|capitalize }}!</h2>
+        <p class="welcome-sub">Ask me anything about courses, timetables, exams, hostel, internships, or transport rules.</p>
+        <div class="suggestion-chips" id="suggestionChips">
+          <div class="chips-loading">
+            <div class="chips-loader"></div>
+            Generating suggestions…
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div class="messages" id="messages"></div>
+
+    <!-- Typing indicator -->
+    <div class="typing-row" id="typingRow" style="display:none">
+      <div class="bot-avatar-sm">HU</div>
+      <div class="typing-bubble">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Fixed input bar -->
+  <div class="input-bar" id="inputBar">
+    <div class="input-inner">
+      <textarea
+        id="queryInput"
+        class="query-textarea"
+        placeholder="Ask about courses, exams, timetables, hostel or transport…"
+        rows="1"
+        onkeydown="handleKey(event)"
+        oninput="autoResize(this)"
+      ></textarea>
+      <button class="send-btn" id="sendBtn" onclick="sendMessage()" title="Send">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    University Knowledge Assistant &nbsp;·&nbsp; Hazara University Mansehra &nbsp;·&nbsp; Spring 2026
+  </footer>
+
+</div>
+
+<!-- ══ Confirm Delete Chat Modal ══ -->
+<div class="modal-overlay" id="modalDeleteChat">
+  <div class="modal-box">
+    <div class="modal-icon">🗑️</div>
+    <div class="modal-title">Delete Chat?</div>
+    <div class="modal-sub" id="modalDeleteChatSub">This will permanently remove this chat and all its messages.</div>
+    <div class="modal-actions">
+      <button class="modal-btn modal-cancel" onclick="closeModal('modalDeleteChat')">Cancel</button>
+      <button class="modal-btn modal-confirm-del" id="modalDeleteChatConfirm">Delete</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══ Confirm Clear Chat Modal ══ -->
+<div class="modal-overlay" id="modalClearChat">
+  <div class="modal-box">
+    <div class="modal-icon">🧹</div>
+    <div class="modal-title">Clear Messages?</div>
+    <div class="modal-sub">All messages in this chat will be deleted, but the chat will remain in the sidebar.</div>
+    <div class="modal-actions">
+      <button class="modal-btn modal-cancel" onclick="closeModal('modalClearChat')">Cancel</button>
+      <button class="modal-btn modal-confirm-del" onclick="doClearChat()">Clear</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══ Confirm Delete Message Modal ══ -->
+<div class="modal-overlay" id="modalDeleteMsg">
+  <div class="modal-box">
+    <div class="modal-icon">💬</div>
+    <div class="modal-title">Delete Message?</div>
+    <div class="modal-sub">This will remove the message (and its paired reply) from this conversation.</div>
+    <div class="modal-actions">
+      <button class="modal-btn modal-cancel" onclick="closeModal('modalDeleteMsg')">Cancel</button>
+      <button class="modal-btn modal-confirm-del" id="modalDeleteMsgConfirm">Delete</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  window.INIT = {
+    username:    "{{ username }}",
+    greeting:    "{{ greeting }}",
+    currentChat: "{{ current_chat }}",
+    sessions:    {{ chat_sessions | tojson }},
+  };
+</script>
+<script src="/static/js/chat.js"></script>
+</body>
+</html>

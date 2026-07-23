@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HU Knowledge Portal — Login</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --primary:#1a73e8;
+  --primary-dark:#0d47a1;
+  --primary-light:#e8f0fe;
+  --primary-glow:rgba(26,115,232,.22);
+  --accent:#7c3aed;
+  --accent-glow:rgba(124,58,237,.18);
+  --bg:#f0f4ff;
+  --card:#fff;
+  --text:#1e293b;
+  --sub:#64748b;
+  --border:#e2e8f0;
+  --err:#ef4444;
+  --ok:#16a34a;
+  --radius:20px;
+}
+html,body{height:100%}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  min-height:100vh;
+  display:flex;
+  align-items:stretch;
+  background-image:
+    radial-gradient(ellipse 80% 80% at 0% 0%,rgba(26,115,232,.13),transparent),
+    radial-gradient(ellipse 70% 70% at 100% 100%,rgba(124,58,237,.10),transparent);
+}
+
+/* ── Two-column layout ── */
+.layout{
+  display:flex;
+  width:100%;
+  min-height:100vh;
+}
+
+/* ── Left panel — welcome slider ── */
+.welcome-panel{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:3rem;
+  background:linear-gradient(145deg,#0d47a1 0%,#1a73e8 45%,#4f46e5 100%);
+  position:relative;
+  overflow:hidden;
+}
+.welcome-panel::before{
+  content:'';
+  position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 20% 20%,rgba(255,255,255,.08),transparent 50%),
+    radial-gradient(circle at 80% 80%,rgba(124,58,237,.25),transparent 50%);
+  pointer-events:none;
+}
+.welcome-panel::after{
+  content:'';
+  position:absolute;
+  width:500px;height:500px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.06);
+  top:-100px;left:-100px;
+  pointer-events:none;
+}
+.wp-inner{
+  position:relative;z-index:1;
+  max-width:420px;
+  text-align:center;
+}
+.wp-logo{
+  display:inline-flex;
+  align-items:center;justify-content:center;
+  width:80px;height:80px;
+  background:rgba(255,255,255,.15);
+  border-radius:24px;
+  font-size:2.6rem;
+  margin-bottom:2rem;
+  box-shadow:0 8px 32px rgba(0,0,0,.18);
+  backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,.2);
+}
+.wp-brand{
+  font-size:1.5rem;font-weight:800;color:#fff;
+  letter-spacing:-.02em;margin-bottom:.4rem;
+}
+.wp-brand-sub{
+  font-size:.82rem;color:rgba(255,255,255,.65);
+  margin-bottom:2.8rem;letter-spacing:.02em;text-transform:uppercase;
+}
+
+/* Slider */
+.slider-container{
+  position:relative;
+  min-height:120px;
+  margin-bottom:2.5rem;
+}
+.slide{
+  position:absolute;inset:0;
+  display:flex;flex-direction:column;
+  justify-content:center;align-items:center;
+  opacity:0;
+  transform:translateY(20px);
+  transition:opacity .6s ease,transform .6s ease;
+  pointer-events:none;
+}
+.slide.active{
+  opacity:1;transform:translateY(0);pointer-events:auto;
+  position:relative;
+}
+.slide-quote{
+  font-size:1.25rem;font-weight:300;color:rgba(255,255,255,.9);
+  line-height:1.6;font-style:italic;
+  padding:0 1rem;
+}
+.slide-icon{
+  font-size:2rem;margin-bottom:.8rem;
+}
+
+/* Dots */
+.slider-dots{
+  display:flex;gap:.5rem;justify-content:center;
+  margin-bottom:2.5rem;
+}
+.dot{
+  width:8px;height:8px;border-radius:50%;
+  background:rgba(255,255,255,.3);
+  cursor:pointer;transition:background .3s,transform .3s;
+  border:none;padding:0;
+}
+.dot.active{
+  background:#fff;transform:scale(1.3);
+}
+
+/* Stats row */
+.wp-stats{
+  display:flex;gap:2rem;justify-content:center;
+}
+.stat{
+  text-align:center;
+}
+.stat-num{font-size:1.6rem;font-weight:800;color:#fff}
+.stat-label{font-size:.72rem;color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.05em;margin-top:.15rem}
+
+/* Floating shapes */
+.shape{
+  position:absolute;
+  border-radius:50%;
+  background:rgba(255,255,255,.04);
+  pointer-events:none;
+}
+.shape-1{width:300px;height:300px;bottom:-80px;right:-80px}
+.shape-2{width:150px;height:150px;top:30%;left:-40px}
+.shape-3{width:80px;height:80px;top:10%;right:15%}
+
+/* ── Right panel — auth card ── */
+.auth-panel{
+  width:460px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:2.5rem;
+  background:var(--card);
+  box-shadow:-20px 0 60px rgba(0,0,0,.06);
+}
+.auth-inner{
+  width:100%;max-width:380px;
+}
+.auth-header{
+  text-align:center;margin-bottom:2rem;
+}
+.auth-title{
+  font-size:1.6rem;font-weight:800;color:var(--text);
+  letter-spacing:-.02em;margin-bottom:.3rem;
+}
+.auth-sub{
+  font-size:.83rem;color:var(--sub);
+}
+
+/* Tabs */
+.tabs{display:flex;background:#f8fafc;border-radius:12px;padding:4px;margin-bottom:1.8rem;gap:4px}
+.tab-btn{
+  flex:1;padding:.6rem;font-size:.85rem;font-weight:600;
+  color:var(--sub);background:none;border:none;cursor:pointer;
+  border-radius:9px;transition:all .2s;
+}
+.tab-btn.active{
+  color:var(--primary);background:#fff;
+  box-shadow:0 2px 8px rgba(26,115,232,.12);
+}
+.tab-panel{display:none}
+.tab-panel.active{display:block}
+
+/* Form */
+.form-group{margin-bottom:1rem}
+label{display:block;font-size:.78rem;font-weight:600;color:var(--text);margin-bottom:.4rem;letter-spacing:.01em}
+input[type=text],input[type=password],input[type=email]{
+  width:100%;padding:.72rem 1rem;
+  border:1.5px solid var(--border);border-radius:10px;
+  font-size:.92rem;font-family:'Inter',sans-serif;
+  color:var(--text);background:#fafbff;
+  transition:border-color .2s,box-shadow .2s;outline:none;
+}
+input:focus{border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-glow);background:#fff}
+.btn-primary{
+  width:100%;padding:.82rem;margin-top:.4rem;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;border:none;border-radius:11px;
+  font-size:.95rem;font-weight:700;font-family:'Inter',sans-serif;
+  cursor:pointer;transition:transform .15s,box-shadow .15s,opacity .15s;
+  letter-spacing:.01em;
+}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 6px 24px var(--primary-glow)}
+.btn-primary:active{transform:translateY(0)}
+.alert{
+  padding:.6rem .85rem;border-radius:8px;font-size:.81rem;
+  font-weight:500;margin-top:.8rem;display:none;
+}
+.alert.error{background:#fef2f2;color:var(--err);border:1px solid #fecaca}
+.alert.success{background:#f0fdf4;color:var(--ok);border:1px solid #bbf7d0}
+.spinner{
+  display:none;width:15px;height:15px;
+  border:2px solid rgba(255,255,255,.4);border-top-color:#fff;
+  border-radius:50%;animation:spin .7s linear infinite;
+  vertical-align:middle;margin-right:6px;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Loading overlay for welcome notes */
+.slide-loading{
+  color:rgba(255,255,255,.5);
+  font-size:.9rem;font-style:italic;
+  animation:pulse 1.5s ease-in-out infinite;
+}
+@keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
+
+footer.auth-footer{
+  text-align:center;margin-top:1.6rem;
+  font-size:.7rem;color:var(--sub);
+}
+
+/* ── Responsive ── */
+@media(max-width:780px){
+  .welcome-panel{display:none}
+  .auth-panel{width:100%;box-shadow:none;padding:2rem 1.5rem}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+
+  <!-- ══ Left: Welcome Slider ══ -->
+  <div class="welcome-panel">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+
+    <div class="wp-inner">
+      <div class="wp-logo">🎓</div>
+      <div class="wp-brand">HU Knowledge Portal</div>
+      <div class="wp-brand-sub">CS &amp; IT · Hazara University · Spring 2026</div>
+
+      <!-- Slider -->
+      <div class="slider-container" id="sliderContainer">
+        <div class="slide active" id="slide-0">
+          <div class="slide-icon">✨</div>
+          <div class="slide-quote slide-loading">Loading personalized welcome messages…</div>
+        </div>
+      </div>
+
+      <!-- Dots -->
+      <div class="slider-dots" id="sliderDots">
+        <button class="dot active" onclick="goSlide(0)"></button>
+      </div>
+
+      <!-- Stats -->
+      <div class="wp-stats">
+        <div class="stat">
+          <div class="stat-num">6+</div>
+          <div class="stat-label">Data Sources</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">24/7</div>
+          <div class="stat-label">Available</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">AI</div>
+          <div class="stat-label">Powered</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ Right: Auth Card ══ -->
+  <div class="auth-panel">
+    <div class="auth-inner">
+
+      <div class="auth-header">
+        <div class="auth-title">Welcome Back 👋</div>
+        <div class="auth-sub">Sign in to access your AI knowledge assistant</div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('login')">🔒 Sign In</button>
+        <button class="tab-btn" onclick="switchTab('register')">📝 Register</button>
+      </div>
+
+      <!-- LOGIN -->
+      <div class="tab-panel active" id="tab-login">
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="l-email" placeholder="Enter your email…" autocomplete="email">
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="l-pass" placeholder="Enter your password…" autocomplete="current-password">
+        </div>
+        <button class="btn-primary" onclick="doLogin()">
+          <span class="spinner" id="l-spin"></span>Sign In
+        </button>
+        <div class="alert" id="l-alert"></div>
+      </div>
+
+      <!-- REGISTER -->
+      <div class="tab-panel" id="tab-register">
+        <div class="form-group">
+          <label>Full Name / Username</label>
+          <input type="text" id="r-user" placeholder="Create a unique username…" autocomplete="off">
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="r-email" placeholder="Enter your email address…" autocomplete="email">
+        </div>
+        <div class="form-group">
+          <label>Choose Password</label>
+          <input type="password" id="r-pass" placeholder="Create a strong password…" autocomplete="new-password">
+        </div>
+        <div class="form-group">
+          <label>Confirm Password</label>
+          <input type="password" id="r-conf" placeholder="Confirm your password…" autocomplete="new-password">
+        </div>
+        <button class="btn-primary" onclick="doRegister()">
+          <span class="spinner" id="r-spin"></span>Create Account
+        </button>
+        <div class="alert" id="r-alert"></div>
+      </div>
+
+      <footer class="auth-footer">CS &amp; IT Knowledge Engine · Hazara University Mansehra</footer>
+    </div>
+  </div>
+
+</div>
+
+<script>
+// ── Tabs ──────────────────────────────────────────────────────────────────────
+function switchTab(name){
+  document.querySelectorAll('.tab-btn').forEach((b,i)=>b.classList.toggle('active',i===(name==='login'?0:1)));
+  document.querySelectorAll('.tab-panel').forEach((p,i)=>p.classList.toggle('active',i===(name==='login'?0:1)));
+}
+
+// ── Alerts ────────────────────────────────────────────────────────────────────
+function showAlert(id,msg,type){
+  const el=document.getElementById(id);
+  el.textContent=msg; el.className='alert '+type; el.style.display='block';
+}
+function setSpinner(id,on){
+  document.getElementById(id).style.display=on?'inline-block':'none';
+}
+
+// ── Auth ──────────────────────────────────────────────────────────────────────
+async function doLogin(){
+  const e=document.getElementById('l-email').value.trim();
+  const p=document.getElementById('l-pass').value;
+  if(!e||!p){showAlert('l-alert','Please fill in all fields.','error');return}
+  setSpinner('l-spin',true);
+  try{
+    const res=await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:e,password:p})});
+    const data=await res.json();
+    if(data.ok) window.location='/chat';
+    else showAlert('l-alert',data.error||'Login failed.','error');
+  }catch(e){showAlert('l-alert','Network error. Please try again.','error');}
+  setSpinner('l-spin',false);
+}
+
+async function doRegister(){
+  const u=document.getElementById('r-user').value.trim();
+  const e=document.getElementById('r-email').value.trim();
+  const p=document.getElementById('r-pass').value;
+  const c=document.getElementById('r-conf').value;
+  if(!u||!e||!p){showAlert('r-alert','Please fill in all fields.','error');return}
+  setSpinner('r-spin',true);
+  try{
+    const res=await fetch('/api/register',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:u,email:e,password:p,confirm:c})});
+    const data=await res.json();
+    if(data.ok){showAlert('r-alert','Account created! You can now sign in.','success');setTimeout(()=>switchTab('login'),1500)}
+    else showAlert('r-alert',data.error||'Registration failed.','error');
+  }catch(e){showAlert('r-alert','Network error. Please try again.','error');}
+  setSpinner('r-spin',false);
+}
+
+// Enter key
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Enter')return;
+  if(document.getElementById('tab-login').classList.contains('active'))doLogin();
+  else doRegister();
+});
+
+// ── Welcome Slider ────────────────────────────────────────────────────────────
+const SLIDE_ICONS = ['✨','🚀','💡','🌟','🎯','🏆','📚','🔬'];
+let slides = [];
+let currentSlide = 0;
+let sliderTimer = null;
+
+function buildSlides(notes){
+  const container = document.getElementById('sliderContainer');
+  const dotsEl    = document.getElementById('sliderDots');
+  container.innerHTML = '';
+  dotsEl.innerHTML    = '';
+  slides = notes;
+
+  notes.forEach((note, i) => {
+    const div = document.createElement('div');
+    div.className = 'slide' + (i===0?' active':'');
+    div.id = 'slide-'+i;
+    div.innerHTML = `
+      <div class="slide-icon">${SLIDE_ICONS[i % SLIDE_ICONS.length]}</div>
+      <div class="slide-quote">${escapeHtml(note)}</div>
+    `;
+    container.appendChild(div);
+
+    const dot = document.createElement('button');
+    dot.className = 'dot' + (i===0?' active':'');
+    dot.onclick = () => goSlide(i);
+    dotsEl.appendChild(dot);
+  });
+
+  startAutoSlide();
+}
+
+function goSlide(idx){
+  const allSlides = document.querySelectorAll('.slide');
+  const allDots   = document.querySelectorAll('.dot');
+  allSlides.forEach((s,i)=>{
+    s.classList.toggle('active', i===idx);
+    if(i!==idx) s.style.position='absolute';
+    else s.style.position='relative';
+  });
+  allDots.forEach((d,i)=>d.classList.toggle('active',i===idx));
+  currentSlide = idx;
+  resetAutoSlide();
+}
+
+function nextSlide(){
+  if(slides.length === 0) return;
+  goSlide((currentSlide + 1) % slides.length);
+}
+
+function startAutoSlide(){
+  sliderTimer = setInterval(nextSlide, 4000);
+}
+
+function resetAutoSlide(){
+  clearInterval(sliderTimer);
+  startAutoSlide();
+}
+
+function escapeHtml(s){
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+// Fetch dynamic welcome notes
+async function loadWelcomeNotes(){
+  const fallback = [
+    "Welcome to HU Knowledge Portal — your smart academic companion.",
+    "Get instant answers about courses, timetables, and university rules.",
+    "Powered by AI to help CS & IT students at Hazara University.",
+    "Ask anything, anytime — your knowledge engine is always ready.",
+    "Curiosity is the engine of achievement — start asking today.",
+  ];
+  try{
+    const res  = await fetch('/api/welcome_notes');
+    const data = await res.json();
+    if(data.ok && data.notes && data.notes.length >= 3){
+      buildSlides(data.notes);
+    } else {
+      buildSlides(fallback);
+    }
+  } catch(e){
+    buildSlides(fallback);
+  }
+}
+
+loadWelcomeNotes();
+</script>
+</body>
+</html>

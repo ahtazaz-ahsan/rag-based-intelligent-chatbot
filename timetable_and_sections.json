@@ -1,0 +1,4322 @@
+[
+  {
+    "id": "SCH-CS102-CS2-A",
+    "content": "Object Oriented Programming (CS102) is offered in BS (Computer Science), Semester 2, Section A during Spring 2026. It is taught by Dr. Aman Ullah. Schedule: Monday 09:35-11:40 (3 hrs), Tuesday 13:30-16:40 Lab. Room: Room 837 / Lab 837.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS102",
+      "course_title": "Object Oriented Programming",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Dr. Aman Ullah",
+      "schedule": "Monday 09:35-11:40 (3 hrs), Tuesday 13:30-16:40 Lab",
+      "room": "Room 837 / Lab 837",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Object Oriented Programming",
+      "CS102",
+      "Section A",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Dr. Aman Ullah",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 837 / Lab 837"
+    ],
+    "tags": [
+      "SCH-CS102-CS2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS102-CS2-B",
+    "content": "Object Oriented Programming (CS102) is offered in BS (Computer Science), Semester 2, Section B during Spring 2026. It is taught by Dr. Aman Ullah. Schedule: Tuesday 09:35-11:40, Monday 13:30-16:40 Lab. Room: Room 837 / Lab 837.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS102",
+      "course_title": "Object Oriented Programming",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Dr. Aman Ullah",
+      "schedule": "Tuesday 09:35-11:40, Monday 13:30-16:40 Lab",
+      "room": "Room 837 / Lab 837",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Object Oriented Programming",
+      "CS102",
+      "Section B",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Dr. Aman Ullah",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 837 / Lab 837"
+    ],
+    "tags": [
+      "SCH-CS102-CS2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS300-CS2-A",
+    "content": "Database Systems (CS300) is offered in BS (Computer Science), Semester 2, Section A during Spring 2026. It is taught by Ms. Yusra. Schedule: Thursday 10:40-12:45, Friday 11:45-12:45, Thursday 13:30-16:40 Lab. Room: VR-1 / Lab 833.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS300",
+      "course_title": "Database Systems",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Ms. Yusra",
+      "schedule": "Thursday 10:40-12:45, Friday 11:45-12:45, Thursday 13:30-16:40 Lab",
+      "room": "VR-1 / Lab 833",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Database Systems",
+      "CS300",
+      "Section A",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Ms. Yusra",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "VR-1 / Lab 833"
+    ],
+    "tags": [
+      "SCH-CS300-CS2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS300-CS2-B",
+    "content": "Database Systems (CS300) is offered in BS (Computer Science), Semester 2, Section B during Spring 2026. It is taught by Ms. Yusra. Schedule: Friday 09:35-11:40, Thursday 13:30-16:40 Lab. Room: Room 827 / Lab 833.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS300",
+      "course_title": "Database Systems",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Ms. Yusra",
+      "schedule": "Friday 09:35-11:40, Thursday 13:30-16:40 Lab",
+      "room": "Room 827 / Lab 833",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Database Systems",
+      "CS300",
+      "Section B",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Ms. Yusra",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 827 / Lab 833"
+    ],
+    "tags": [
+      "SCH-CS300-CS2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS211-CS2-A",
+    "content": "Digital Logic Design (CS211) is offered in BS (Computer Science), Semester 2, Section A during Spring 2026. It is taught by Ms. Manazara Rehman. Schedule: Tuesday 08:30-10:35, Wednesday 08:30-11:40 Lab. Room: Room 822 / Lab 838.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS211",
+      "course_title": "Digital Logic Design",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Ms. Manazara Rehman",
+      "schedule": "Tuesday 08:30-10:35, Wednesday 08:30-11:40 Lab",
+      "room": "Room 822 / Lab 838",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Digital Logic Design",
+      "CS211",
+      "Section A",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Ms. Manazara Rehman",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 822 / Lab 838"
+    ],
+    "tags": [
+      "SCH-CS211-CS2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS211-CS2-B",
+    "content": "Digital Logic Design (CS211) is offered in BS (Computer Science), Semester 2, Section B during Spring 2026. It is taught by Ms. Manazara Rehman. Schedule: Monday 08:30-10:35, Tuesday 13:30-16:40 Lab. Room: Room 822 / Lab 838.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS211",
+      "course_title": "Digital Logic Design",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Ms. Manazara Rehman",
+      "schedule": "Monday 08:30-10:35, Tuesday 13:30-16:40 Lab",
+      "room": "Room 822 / Lab 838",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Digital Logic Design",
+      "CS211",
+      "Section B",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Ms. Manazara Rehman",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 822 / Lab 838"
+    ],
+    "tags": [
+      "SCH-CS211-CS2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH201-CS2-A",
+    "content": "Multivariable Calculus (MTH201) is offered in BS (Computer Science), Semester 2, Section A during Spring 2026. It is taught by Dr. M. Shakeel. Schedule: Monday 13:30-16:40. Room: Room 834.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "MTH201",
+      "course_title": "Multivariable Calculus",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Dr. M. Shakeel",
+      "schedule": "Monday 13:30-16:40",
+      "room": "Room 834",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Multivariable Calculus",
+      "MTH201",
+      "Section A",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Dr. M. Shakeel",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 834"
+    ],
+    "tags": [
+      "SCH-MTH201-CS2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH201-CS2-B",
+    "content": "Multivariable Calculus (MTH201) is offered in BS (Computer Science), Semester 2, Section B during Spring 2026. It is taught by Dr. M. Shakeel. Schedule: Thursday 13:30-16:40. Room: Room 834.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "MTH201",
+      "course_title": "Multivariable Calculus",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Dr. M. Shakeel",
+      "schedule": "Thursday 13:30-16:40",
+      "room": "Room 834",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Multivariable Calculus",
+      "MTH201",
+      "Section B",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Dr. M. Shakeel",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 834"
+    ],
+    "tags": [
+      "SCH-MTH201-CS2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ENG100-CS2-A",
+    "content": "Functional English (ENG100) is offered in BS (Computer Science), Semester 2, Section A during Spring 2026. It is taught by Ms. Saima (Eng. Dept.). Schedule: Monday 08:30-09:30, Thursday 08:30-10:35. Room: Room 825.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "ENG100",
+      "course_title": "Functional English",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Ms. Saima (Eng. Dept.)",
+      "schedule": "Monday 08:30-09:30, Thursday 08:30-10:35",
+      "room": "Room 825",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Functional English",
+      "ENG100",
+      "Section A",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Ms. Saima (Eng. Dept.)",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 825"
+    ],
+    "tags": [
+      "SCH-ENG100-CS2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ENG100-CS2-B",
+    "content": "Functional English (ENG100) is offered in BS (Computer Science), Semester 2, Section B during Spring 2026. It is taught by Ms. Saima (Eng. Dept.). Schedule: Wednesday 11:45-12:45, Thursday 09:35-11:40. Room: Room 838/828.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "ENG100",
+      "course_title": "Functional English",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Ms. Saima (Eng. Dept.)",
+      "schedule": "Wednesday 11:45-12:45, Thursday 09:35-11:40",
+      "room": "Room 838/828",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Functional English",
+      "ENG100",
+      "Section B",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Ms. Saima (Eng. Dept.)",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 838/828"
+    ],
+    "tags": [
+      "SCH-ENG100-CS2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-IRS201-CS2-A",
+    "content": "Fehem-e-Quran-II (IRS201) is offered in BS (Computer Science), Semester 2, Section A during Spring 2026. It is taught by Muhammad Sabir. Schedule: Tuesday 10:40-12:45, Wednesday 11:45-12:45. Room: Room 834.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "IRS201",
+      "course_title": "Fehem-e-Quran-II",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Muhammad Sabir",
+      "schedule": "Tuesday 10:40-12:45, Wednesday 11:45-12:45",
+      "room": "Room 834",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Fehem-e-Quran-II",
+      "IRS201",
+      "Section A",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Muhammad Sabir",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 834"
+    ],
+    "tags": [
+      "SCH-IRS201-CS2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-IRS201-CS2-B",
+    "content": "Fehem-e-Quran-II (IRS201) is offered in BS (Computer Science), Semester 2, Section B during Spring 2026. It is taught by Muhammad Sabir. Schedule: Wednesday 10:40-11:40. Room: Room 834.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "IRS201",
+      "course_title": "Fehem-e-Quran-II",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Muhammad Sabir",
+      "schedule": "Wednesday 10:40-11:40",
+      "room": "Room 834",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Fehem-e-Quran-II",
+      "IRS201",
+      "Section B",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Muhammad Sabir",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 834"
+    ],
+    "tags": [
+      "SCH-IRS201-CS2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ELM100-CS2-A",
+    "content": "Elementary Mathematics (For Pre-Medical) (ELM100) is offered in BS (Computer Science), Semester 2, Section A during Spring 2026. It is taught by Dr. Ahmad Bin Azim. Schedule: Wednesday 13:30-16:40. Room: Room 831.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "ELM100",
+      "course_title": "Elementary Mathematics (For Pre-Medical)",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Dr. Ahmad Bin Azim",
+      "schedule": "Wednesday 13:30-16:40",
+      "room": "Room 831",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Elementary Mathematics (For Pre-Medical)",
+      "ELM100",
+      "Section A",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Dr. Ahmad Bin Azim",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831"
+    ],
+    "tags": [
+      "SCH-ELM100-CS2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ELM100-CS2-B",
+    "content": "Elementary Mathematics (For Pre-Medical) (ELM100) is offered in BS (Computer Science), Semester 2, Section B during Spring 2026. It is taught by Dr. Ahmad Bin Azim. Schedule: Wednesday 13:30-16:40. Room: Room 831.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "ELM100",
+      "course_title": "Elementary Mathematics (For Pre-Medical)",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Dr. Ahmad Bin Azim",
+      "schedule": "Wednesday 13:30-16:40",
+      "room": "Room 831",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Elementary Mathematics (For Pre-Medical)",
+      "ELM100",
+      "Section B",
+      "Semester 2",
+      "BS (Computer Science)",
+      "Dr. Ahmad Bin Azim",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831"
+    ],
+    "tags": [
+      "SCH-ELM100-CS2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS210-CS4-A",
+    "content": "Computer Organization & Assembly Language (CS210) is offered in BS (Computer Science), Semester 4, Section A during Spring 2026. It is taught by Ms. Manazara Rehman. Schedule: Tuesday 10:40-12:45, Thursday 13:30-16:40 Lab. Room: Room 836 / Lab 837.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS210",
+      "course_title": "Computer Organization & Assembly Language",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Ms. Manazara Rehman",
+      "schedule": "Tuesday 10:40-12:45, Thursday 13:30-16:40 Lab",
+      "room": "Room 836 / Lab 837",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Computer Organization & Assembly Language",
+      "CS210",
+      "Section A",
+      "Semester 4",
+      "BS (Computer Science)",
+      "Ms. Manazara Rehman",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 836 / Lab 837"
+    ],
+    "tags": [
+      "SCH-CS210-CS4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS210-CS4-B",
+    "content": "Computer Organization & Assembly Language (CS210) is offered in BS (Computer Science), Semester 4, Section B during Spring 2026. It is taught by Ms. Manazara Rehman. Schedule: Thursday 10:40-12:45, Wednesday 13:30-16:40 Lab. Room: Room 823 / Lab 837.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS210",
+      "course_title": "Computer Organization & Assembly Language",
+      "semester": "Semester 4",
+      "section": "B",
+      "teacher": "Ms. Manazara Rehman",
+      "schedule": "Thursday 10:40-12:45, Wednesday 13:30-16:40 Lab",
+      "room": "Room 823 / Lab 837",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Computer Organization & Assembly Language",
+      "CS210",
+      "Section B",
+      "Semester 4",
+      "BS (Computer Science)",
+      "Ms. Manazara Rehman",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 823 / Lab 837"
+    ],
+    "tags": [
+      "SCH-CS210-CS4-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS212-CS4-A",
+    "content": "Theory of Automata (CS212) is offered in BS (Computer Science), Semester 4, Section A during Spring 2026. It is taught by Miraj Gul. Schedule: Monday 10:40-12:45, Tuesday 09:35-10:35. Room: Room 824.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS212",
+      "course_title": "Theory of Automata",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Miraj Gul",
+      "schedule": "Monday 10:40-12:45, Tuesday 09:35-10:35",
+      "room": "Room 824",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Theory of Automata",
+      "CS212",
+      "Section A",
+      "Semester 4",
+      "BS (Computer Science)",
+      "Miraj Gul",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 824"
+    ],
+    "tags": [
+      "SCH-CS212-CS4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS212-CS4-B",
+    "content": "Theory of Automata (CS212) is offered in BS (Computer Science), Semester 4, Section B during Spring 2026. It is taught by Miraj Gul. Schedule: Monday 08:30-10:35, Tuesday 08:30-09:30. Room: Room 824.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS212",
+      "course_title": "Theory of Automata",
+      "semester": "Semester 4",
+      "section": "B",
+      "teacher": "Miraj Gul",
+      "schedule": "Monday 08:30-10:35, Tuesday 08:30-09:30",
+      "room": "Room 824",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Theory of Automata",
+      "CS212",
+      "Section B",
+      "Semester 4",
+      "BS (Computer Science)",
+      "Miraj Gul",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 824"
+    ],
+    "tags": [
+      "SCH-CS212-CS4-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH102-CS4-A",
+    "content": "Discrete Structures (MTH102) is offered in BS (Computer Science), Semester 4, Section A during Spring 2026. It is taught by Ms. Tayyba. Schedule: Monday 08:30-10:35, Tuesday 08:30-09:30. Room: Room 828.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "MTH102",
+      "course_title": "Discrete Structures",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Ms. Tayyba",
+      "schedule": "Monday 08:30-10:35, Tuesday 08:30-09:30",
+      "room": "Room 828",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Discrete Structures",
+      "MTH102",
+      "Section A",
+      "Semester 4",
+      "BS (Computer Science)",
+      "Ms. Tayyba",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 828"
+    ],
+    "tags": [
+      "SCH-MTH102-CS4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH102-CS4-B",
+    "content": "Discrete Structures (MTH102) is offered in BS (Computer Science), Semester 4, Section B during Spring 2026. It is taught by Ms. Tayyba. Schedule: Monday 10:40-12:45, Tuesday 09:35-10:35. Room: Room 828.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "MTH102",
+      "course_title": "Discrete Structures",
+      "semester": "Semester 4",
+      "section": "B",
+      "teacher": "Ms. Tayyba",
+      "schedule": "Monday 10:40-12:45, Tuesday 09:35-10:35",
+      "room": "Room 828",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Discrete Structures",
+      "MTH102",
+      "Section B",
+      "Semester 4",
+      "BS (Computer Science)",
+      "Ms. Tayyba",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 828"
+    ],
+    "tags": [
+      "SCH-MTH102-CS4-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS402-CS4-A",
+    "content": "Information Security (CS402) is offered in BS (Computer Science), Semester 4, Section A during Spring 2026. It is taught by Dr. Assad Khan. Schedule: Wednesday 08:30-09:30, Friday 08:30-09:30, Friday 13:30-16:40 Lab. Room: Room 834 / Lab 835.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS402",
+      "course_title": "Information Security",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Dr. Assad Khan",
+      "schedule": "Wednesday 08:30-09:30, Friday 08:30-09:30, Friday 13:30-16:40 Lab",
+      "room": "Room 834 / Lab 835",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Information Security",
+      "CS402",
+      "Section A",
+      "Semester 4",
+      "BS (Computer Science)",
+      "Dr. Assad Khan",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 834 / Lab 835"
+    ],
+    "tags": [
+      "SCH-CS402-CS4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS402-CS4-B",
+    "content": "Information Security (CS402) is offered in BS (Computer Science), Semester 4, Section B during Spring 2026. It is taught by Dr. Assad Khan. Schedule: Tuesday 10:40-12:45 Lab, Friday 10:40-12:45, Thursday 13:30-16:40 Lab. Room: Room 822 / Lab 835.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS402",
+      "course_title": "Information Security",
+      "semester": "Semester 4",
+      "section": "B",
+      "teacher": "Dr. Assad Khan",
+      "schedule": "Tuesday 10:40-12:45 Lab, Friday 10:40-12:45, Thursday 13:30-16:40 Lab",
+      "room": "Room 822 / Lab 835",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Information Security",
+      "CS402",
+      "Section B",
+      "Semester 4",
+      "BS (Computer Science)",
+      "Dr. Assad Khan",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 822 / Lab 835"
+    ],
+    "tags": [
+      "SCH-CS402-CS4-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH210-CS4-A",
+    "content": "Linear Algebra (MTH210) is offered in BS (Computer Science), Semester 4, Section A during Spring 2026. It is taught by Ms. Sidra Niaz. Schedule: Wednesday 13:30-16:40. Room: Room 836.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "MTH210",
+      "course_title": "Linear Algebra",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Ms. Sidra Niaz",
+      "schedule": "Wednesday 13:30-16:40",
+      "room": "Room 836",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Linear Algebra",
+      "MTH210",
+      "Section A",
+      "Semester 4",
+      "BS (Computer Science)",
+      "Ms. Sidra Niaz",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 836"
+    ],
+    "tags": [
+      "SCH-MTH210-CS4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH210-CS4-B",
+    "content": "Linear Algebra (MTH210) is offered in BS (Computer Science), Semester 4, Section B during Spring 2026. It is taught by Ms. Sidra Niaz. Schedule: Monday 13:30-16:40. Room: Room 414.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "MTH210",
+      "course_title": "Linear Algebra",
+      "semester": "Semester 4",
+      "section": "B",
+      "teacher": "Ms. Sidra Niaz",
+      "schedule": "Monday 13:30-16:40",
+      "room": "Room 414",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Linear Algebra",
+      "MTH210",
+      "Section B",
+      "Semester 4",
+      "BS (Computer Science)",
+      "Ms. Sidra Niaz",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 414"
+    ],
+    "tags": [
+      "SCH-MTH210-CS4-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ENG102-CS4-A",
+    "content": "Expository Writing (ENG102) is offered in BS (Computer Science), Semester 4, Section A during Spring 2026. It is taught by Mr. Syed Junaid Shirazi. Schedule: Wednesday 09:35-10:35, Thursday 09:35-10:35, Friday 09:35-10:35. Room: VR-1 / Room 836.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "ENG102",
+      "course_title": "Expository Writing",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Mr. Syed Junaid Shirazi",
+      "schedule": "Wednesday 09:35-10:35, Thursday 09:35-10:35, Friday 09:35-10:35",
+      "room": "VR-1 / Room 836",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Expository Writing",
+      "ENG102",
+      "Section A",
+      "Semester 4",
+      "BS (Computer Science)",
+      "Mr. Syed Junaid Shirazi",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "VR-1 / Room 836"
+    ],
+    "tags": [
+      "SCH-ENG102-CS4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ENG102-CS4-B",
+    "content": "Expository Writing (ENG102) is offered in BS (Computer Science), Semester 4, Section B during Spring 2026. It is taught by Mr. Syed Junaid Shirazi. Schedule: Wednesday 08:30-09:30, Thursday 08:30-09:30, Friday 08:30-09:30. Room: Room 836.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "ENG102",
+      "course_title": "Expository Writing",
+      "semester": "Semester 4",
+      "section": "B",
+      "teacher": "Mr. Syed Junaid Shirazi",
+      "schedule": "Wednesday 08:30-09:30, Thursday 08:30-09:30, Friday 08:30-09:30",
+      "room": "Room 836",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Expository Writing",
+      "ENG102",
+      "Section B",
+      "Semester 4",
+      "BS (Computer Science)",
+      "Mr. Syed Junaid Shirazi",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 836"
+    ],
+    "tags": [
+      "SCH-ENG102-CS4-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS310-CS6-A",
+    "content": "Compiler Construction (CS310) is offered in BS (Computer Science), Semester 6, Section A during Spring 2026. It is taught by Miraj Gul. Schedule: Wednesday 10:40-12:45, Monday 13:30-16:40 Lab. Room: Room 824 / Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS310",
+      "course_title": "Compiler Construction",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Miraj Gul",
+      "schedule": "Wednesday 10:40-12:45, Monday 13:30-16:40 Lab",
+      "room": "Room 824 / Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Compiler Construction",
+      "CS310",
+      "Section A",
+      "Semester 6",
+      "BS (Computer Science)",
+      "Miraj Gul",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 824 / Lab 333"
+    ],
+    "tags": [
+      "SCH-CS310-CS6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS310-CS6-B",
+    "content": "Compiler Construction (CS310) is offered in BS (Computer Science), Semester 6, Section B during Spring 2026. It is taught by Miraj Gul. Schedule: Wednesday 08:30-10:35, Tuesday 13:30-16:40 Lab. Room: Room 824 / Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS310",
+      "course_title": "Compiler Construction",
+      "semester": "Semester 6",
+      "section": "B",
+      "teacher": "Miraj Gul",
+      "schedule": "Wednesday 08:30-10:35, Tuesday 13:30-16:40 Lab",
+      "room": "Room 824 / Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Compiler Construction",
+      "CS310",
+      "Section B",
+      "Semester 6",
+      "BS (Computer Science)",
+      "Miraj Gul",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 824 / Lab 333"
+    ],
+    "tags": [
+      "SCH-CS310-CS6-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS410-CS6-A",
+    "content": "Parallel & Distributed Computing (CS410) is offered in BS (Computer Science), Semester 6, Section A during Spring 2026. It is taught by Mr. Miraj Gul. Schedule: Tuesday 10:40-12:45, Friday 13:30-16:40 Lab. Room: Room 826 / Lab 837.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS410",
+      "course_title": "Parallel & Distributed Computing",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Mr. Miraj Gul",
+      "schedule": "Tuesday 10:40-12:45, Friday 13:30-16:40 Lab",
+      "room": "Room 826 / Lab 837",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Parallel & Distributed Computing",
+      "CS410",
+      "Section A",
+      "Semester 6",
+      "BS (Computer Science)",
+      "Mr. Miraj Gul",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826 / Lab 837"
+    ],
+    "tags": [
+      "SCH-CS410-CS6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS410-CS6-B",
+    "content": "Parallel & Distributed Computing (CS410) is offered in BS (Computer Science), Semester 6, Section B during Spring 2026. It is taught by Mr. Miraj Gul. Schedule: Thursday 08:30-10:35, Friday 09:35-13:30 Lab. Room: Room 827 / Lab 837.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS410",
+      "course_title": "Parallel & Distributed Computing",
+      "semester": "Semester 6",
+      "section": "B",
+      "teacher": "Mr. Miraj Gul",
+      "schedule": "Thursday 08:30-10:35, Friday 09:35-13:30 Lab",
+      "room": "Room 827 / Lab 837",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Parallel & Distributed Computing",
+      "CS410",
+      "Section B",
+      "Semester 6",
+      "BS (Computer Science)",
+      "Mr. Miraj Gul",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 827 / Lab 837"
+    ],
+    "tags": [
+      "SCH-CS410-CS6-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS424-CS6-A",
+    "content": "Visual Programming (CS424) is offered in BS (Computer Science), Semester 6, Section A during Spring 2026. It is taught by Ms. Romana Saleem. Schedule: Monday 10:40-12:45, Tuesday 13:30-16:40 Lab. Room: Room 822 / Lab 825.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS424",
+      "course_title": "Visual Programming",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Ms. Romana Saleem",
+      "schedule": "Monday 10:40-12:45, Tuesday 13:30-16:40 Lab",
+      "room": "Room 822 / Lab 825",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Visual Programming",
+      "CS424",
+      "Section A",
+      "Semester 6",
+      "BS (Computer Science)",
+      "Ms. Romana Saleem",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 822 / Lab 825"
+    ],
+    "tags": [
+      "SCH-CS424-CS6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS424-CS6-B",
+    "content": "Visual Programming (CS424) is offered in BS (Computer Science), Semester 6, Section B during Spring 2026. It is taught by Ms. Romana Saleem. Schedule: Tuesday 10:40-12:45, Monday 13:30-16:40 Lab. Room: Room 822 / Lab 825.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS424",
+      "course_title": "Visual Programming",
+      "semester": "Semester 6",
+      "section": "B",
+      "teacher": "Ms. Romana Saleem",
+      "schedule": "Tuesday 10:40-12:45, Monday 13:30-16:40 Lab",
+      "room": "Room 822 / Lab 825",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Visual Programming",
+      "CS424",
+      "Section B",
+      "Semester 6",
+      "BS (Computer Science)",
+      "Ms. Romana Saleem",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 822 / Lab 825"
+    ],
+    "tags": [
+      "SCH-CS424-CS6-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH403-CS6-A",
+    "content": "Numerical Analysis (MTH403) is offered in BS (Computer Science), Semester 6, Section A during Spring 2026. It is taught by Dr. Waris. Schedule: Thursday 08:30-10:35, Friday 09:35-13:30 Lab. Room: Room 822 / Lab 825.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "MTH403",
+      "course_title": "Numerical Analysis",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Dr. Waris",
+      "schedule": "Thursday 08:30-10:35, Friday 09:35-13:30 Lab",
+      "room": "Room 822 / Lab 825",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Numerical Analysis",
+      "MTH403",
+      "Section A",
+      "Semester 6",
+      "BS (Computer Science)",
+      "Dr. Waris",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 822 / Lab 825"
+    ],
+    "tags": [
+      "SCH-MTH403-CS6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH403-CS6-B",
+    "content": "Numerical Analysis (MTH403) is offered in BS (Computer Science), Semester 6, Section B during Spring 2026. It is taught by Dr. Waris. Schedule: Thursday 10:40-12:45, Friday 13:30-16:40 Lab. Room: Room 827 / Lab 825.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "MTH403",
+      "course_title": "Numerical Analysis",
+      "semester": "Semester 6",
+      "section": "B",
+      "teacher": "Dr. Waris",
+      "schedule": "Thursday 10:40-12:45, Friday 13:30-16:40 Lab",
+      "room": "Room 827 / Lab 825",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Numerical Analysis",
+      "MTH403",
+      "Section B",
+      "Semester 6",
+      "BS (Computer Science)",
+      "Dr. Waris",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 827 / Lab 825"
+    ],
+    "tags": [
+      "SCH-MTH403-CS6-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE313-CS6-A",
+    "content": "Web Engineering (SE313) is offered in BS (Computer Science), Semester 6, Section A during Spring 2026. It is taught by Mr. Imtiaz. Schedule: Thursday 10:40-12:45, Wednesday 13:30-16:40 Lab. Room: Room 824 / Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "SE313",
+      "course_title": "Web Engineering",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Mr. Imtiaz",
+      "schedule": "Thursday 10:40-12:45, Wednesday 13:30-16:40 Lab",
+      "room": "Room 824 / Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Web Engineering",
+      "SE313",
+      "Section A",
+      "Semester 6",
+      "BS (Computer Science)",
+      "Mr. Imtiaz",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 824 / Lab 333"
+    ],
+    "tags": [
+      "SCH-SE313-CS6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE313-CS6-B",
+    "content": "Web Engineering (SE313) is offered in BS (Computer Science), Semester 6, Section B during Spring 2026. It is taught by Mr. Imtiaz. Schedule: Wednesday 10:40-12:45, Thursday 13:30-16:40 Lab. Room: Room 826 / Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "SE313",
+      "course_title": "Web Engineering",
+      "semester": "Semester 6",
+      "section": "B",
+      "teacher": "Mr. Imtiaz",
+      "schedule": "Wednesday 10:40-12:45, Thursday 13:30-16:40 Lab",
+      "room": "Room 826 / Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Web Engineering",
+      "SE313",
+      "Section B",
+      "Semester 6",
+      "BS (Computer Science)",
+      "Mr. Imtiaz",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826 / Lab 333"
+    ],
+    "tags": [
+      "SCH-SE313-CS6-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS402-CS6-A",
+    "content": "Information Security (CS402) is offered in BS (Computer Science), Semester 6, Section A during Spring 2026. It is taught by Mr. Bashir Khan. Schedule: Tuesday 08:30-10:35, Thursday 13:30-16:40 Lab. Room: Room 826 / Lab 825.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS402",
+      "course_title": "Information Security",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Mr. Bashir Khan",
+      "schedule": "Tuesday 08:30-10:35, Thursday 13:30-16:40 Lab",
+      "room": "Room 826 / Lab 825",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Information Security",
+      "CS402",
+      "Section A",
+      "Semester 6",
+      "BS (Computer Science)",
+      "Mr. Bashir Khan",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826 / Lab 825"
+    ],
+    "tags": [
+      "SCH-CS402-CS6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS402-CS6-B",
+    "content": "Information Security (CS402) is offered in BS (Computer Science), Semester 6, Section B during Spring 2026. It is taught by Mr. Bashir Khan. Schedule: Monday 08:30-10:35, Wednesday 13:30-16:40 Lab. Room: Room 826/834 / Lab 825.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS402",
+      "course_title": "Information Security",
+      "semester": "Semester 6",
+      "section": "B",
+      "teacher": "Mr. Bashir Khan",
+      "schedule": "Monday 08:30-10:35, Wednesday 13:30-16:40 Lab",
+      "room": "Room 826/834 / Lab 825",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Information Security",
+      "CS402",
+      "Section B",
+      "Semester 6",
+      "BS (Computer Science)",
+      "Mr. Bashir Khan",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826/834 / Lab 825"
+    ],
+    "tags": [
+      "SCH-CS402-CS6-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS401-CS8-A",
+    "content": "Final Year Project - II (CS401) is offered in BS (Computer Science), Semester 8, Section A during Spring 2026. It is taught by Mr. Saqib Haneef. Schedule: Supervisor meetings as scheduled. Room: TBD.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS401",
+      "course_title": "Final Year Project - II",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Mr. Saqib Haneef",
+      "schedule": "Supervisor meetings as scheduled",
+      "room": "TBD",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Final Year Project - II",
+      "CS401",
+      "Section A",
+      "Semester 8",
+      "BS (Computer Science)",
+      "Mr. Saqib Haneef",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "TBD"
+    ],
+    "tags": [
+      "SCH-CS401-CS8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS401-CS8-B",
+    "content": "Final Year Project - II (CS401) is offered in BS (Computer Science), Semester 8, Section B during Spring 2026. It is taught by Mr. Saqib Haneef. Schedule: Supervisor meetings as scheduled. Room: TBD.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS401",
+      "course_title": "Final Year Project - II",
+      "semester": "Semester 8",
+      "section": "B",
+      "teacher": "Mr. Saqib Haneef",
+      "schedule": "Supervisor meetings as scheduled",
+      "room": "TBD",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Final Year Project - II",
+      "CS401",
+      "Section B",
+      "Semester 8",
+      "BS (Computer Science)",
+      "Mr. Saqib Haneef",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "TBD"
+    ],
+    "tags": [
+      "SCH-CS401-CS8-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS322-CS8-A",
+    "content": "Digital Image Processing (CS322) is offered in BS (Computer Science), Semester 8, Section A during Spring 2026. It is taught by Dr. Faqir Gul. Schedule: Monday 09:35-13:30 Lab, Tuesday 09:35-10:35, Wednesday 09:35-11:40. Room: Room 836 / Lab 835.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS322",
+      "course_title": "Digital Image Processing",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Dr. Faqir Gul",
+      "schedule": "Monday 09:35-13:30 Lab, Tuesday 09:35-10:35, Wednesday 09:35-11:40",
+      "room": "Room 836 / Lab 835",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Digital Image Processing",
+      "CS322",
+      "Section A",
+      "Semester 8",
+      "BS (Computer Science)",
+      "Dr. Faqir Gul",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 836 / Lab 835"
+    ],
+    "tags": [
+      "SCH-CS322-CS8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS322-CS8-B",
+    "content": "Digital Image Processing (CS322) is offered in BS (Computer Science), Semester 8, Section B during Spring 2026. It is taught by Dr. Faqir Gul. Schedule: Tuesday 10:40-12:45, Wednesday 11:45-12:45, Thursday 09:35-13:30 Lab. Room: Room 828 / Lab 835.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS322",
+      "course_title": "Digital Image Processing",
+      "semester": "Semester 8",
+      "section": "B",
+      "teacher": "Dr. Faqir Gul",
+      "schedule": "Tuesday 10:40-12:45, Wednesday 11:45-12:45, Thursday 09:35-13:30 Lab",
+      "room": "Room 828 / Lab 835",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Digital Image Processing",
+      "CS322",
+      "Section B",
+      "Semester 8",
+      "BS (Computer Science)",
+      "Dr. Faqir Gul",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 828 / Lab 835"
+    ],
+    "tags": [
+      "SCH-CS322-CS8-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS423-CS8-A",
+    "content": "Cloud Computing (CS423) is offered in BS (Computer Science), Semester 8, Section A during Spring 2026. It is taught by Dr. Asif Umer. Schedule: Tuesday 13:30-16:40, Monday 13:30-16:40. Room: Room 824.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS423",
+      "course_title": "Cloud Computing",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Dr. Asif Umer",
+      "schedule": "Tuesday 13:30-16:40, Monday 13:30-16:40",
+      "room": "Room 824",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Cloud Computing",
+      "CS423",
+      "Section A",
+      "Semester 8",
+      "BS (Computer Science)",
+      "Dr. Asif Umer",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 824"
+    ],
+    "tags": [
+      "SCH-CS423-CS8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS423-CS8-B",
+    "content": "Cloud Computing (CS423) is offered in BS (Computer Science), Semester 8, Section B during Spring 2026. It is taught by Dr. Asif Umer. Schedule: Monday 13:30-16:40. Room: Room 824.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS423",
+      "course_title": "Cloud Computing",
+      "semester": "Semester 8",
+      "section": "B",
+      "teacher": "Dr. Asif Umer",
+      "schedule": "Monday 13:30-16:40",
+      "room": "Room 824",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Cloud Computing",
+      "CS423",
+      "Section B",
+      "Semester 8",
+      "BS (Computer Science)",
+      "Dr. Asif Umer",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 824"
+    ],
+    "tags": [
+      "SCH-CS423-CS8-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS402-CS8-A",
+    "content": "Information Security (CS402) is offered in BS (Computer Science), Semester 8, Section A during Spring 2026. It is taught by Dr. Asfandyar. Schedule: Wednesday 13:30-16:40. Room: Room 828.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS402",
+      "course_title": "Information Security",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Dr. Asfandyar",
+      "schedule": "Wednesday 13:30-16:40",
+      "room": "Room 828",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Information Security",
+      "CS402",
+      "Section A",
+      "Semester 8",
+      "BS (Computer Science)",
+      "Dr. Asfandyar",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 828"
+    ],
+    "tags": [
+      "SCH-CS402-CS8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS402-CS8-B",
+    "content": "Information Security (CS402) is offered in BS (Computer Science), Semester 8, Section B during Spring 2026. It is taught by Dr. Faqir Gul. Schedule: Wednesday 13:30-16:40. Room: Room 824.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS402",
+      "course_title": "Information Security",
+      "semester": "Semester 8",
+      "section": "B",
+      "teacher": "Dr. Faqir Gul",
+      "schedule": "Wednesday 13:30-16:40",
+      "room": "Room 824",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Information Security",
+      "CS402",
+      "Section B",
+      "Semester 8",
+      "BS (Computer Science)",
+      "Dr. Faqir Gul",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 824"
+    ],
+    "tags": [
+      "SCH-CS402-CS8-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS421-CS8-A",
+    "content": "Mobile Application Development (CS421) is offered in BS (Computer Science), Semester 8, Section A during Spring 2026. It is taught by Dr. Asfandyar. Schedule: Monday 13:30-16:40. Room: Room 822.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS421",
+      "course_title": "Mobile Application Development",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Dr. Asfandyar",
+      "schedule": "Monday 13:30-16:40",
+      "room": "Room 822",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Mobile Application Development",
+      "CS421",
+      "Section A",
+      "Semester 8",
+      "BS (Computer Science)",
+      "Dr. Asfandyar",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 822"
+    ],
+    "tags": [
+      "SCH-CS421-CS8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS421-CS8-B",
+    "content": "Mobile Application Development (CS421) is offered in BS (Computer Science), Semester 8, Section B during Spring 2026. It is taught by Dr. Asfandyar. Schedule: Tuesday 13:30-16:40. Room: Room 834.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Computer Science)",
+      "course_code": "CS421",
+      "course_title": "Mobile Application Development",
+      "semester": "Semester 8",
+      "section": "B",
+      "teacher": "Dr. Asfandyar",
+      "schedule": "Tuesday 13:30-16:40",
+      "room": "Room 834",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Mobile Application Development",
+      "CS421",
+      "Section B",
+      "Semester 8",
+      "BS (Computer Science)",
+      "Dr. Asfandyar",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 834"
+    ],
+    "tags": [
+      "SCH-CS421-CS8-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS102-SE2-A",
+    "content": "Object Oriented Programming (CS102) is offered in BS (Software Engineering), Semester 2, Section A during Spring 2026. It is taught by Dr. Asif Umer. Schedule: Friday 09:35-12:45, Wednesday 13:30-16:40 Lab. Room: Room 823 / Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS102",
+      "course_title": "Object Oriented Programming",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Dr. Asif Umer",
+      "schedule": "Friday 09:35-12:45, Wednesday 13:30-16:40 Lab",
+      "room": "Room 823 / Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Object Oriented Programming",
+      "CS102",
+      "Section A",
+      "Semester 2",
+      "BS (Software Engineering)",
+      "Dr. Asif Umer",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 823 / Lab 333"
+    ],
+    "tags": [
+      "SCH-CS102-SE2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS102-SE2-B",
+    "content": "Object Oriented Programming (CS102) is offered in BS (Software Engineering), Semester 2, Section B during Spring 2026. It is taught by Mr. Ghulam Mustafa. Schedule: Thursday 11:45-12:45, Friday 10:40-12:45, Friday 13:30-16:40 Lab. Room: Room 838 / Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS102",
+      "course_title": "Object Oriented Programming",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Mr. Ghulam Mustafa",
+      "schedule": "Thursday 11:45-12:45, Friday 10:40-12:45, Friday 13:30-16:40 Lab",
+      "room": "Room 838 / Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Object Oriented Programming",
+      "CS102",
+      "Section B",
+      "Semester 2",
+      "BS (Software Engineering)",
+      "Mr. Ghulam Mustafa",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 838 / Lab 333"
+    ],
+    "tags": [
+      "SCH-CS102-SE2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS300-SE2-A",
+    "content": "Database Systems (CS300) is offered in BS (Software Engineering), Semester 2, Section A during Spring 2026. It is taught by Mr. Bilal Haider. Schedule: Monday 08:30-09:30, Tuesday 08:30-10:35, Monday 13:30-16:40 Lab. Room: Room 823 / Lab 833.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS300",
+      "course_title": "Database Systems",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Mr. Bilal Haider",
+      "schedule": "Monday 08:30-09:30, Tuesday 08:30-10:35, Monday 13:30-16:40 Lab",
+      "room": "Room 823 / Lab 833",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Database Systems",
+      "CS300",
+      "Section A",
+      "Semester 2",
+      "BS (Software Engineering)",
+      "Mr. Bilal Haider",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 823 / Lab 833"
+    ],
+    "tags": [
+      "SCH-CS300-SE2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS300-SE2-B",
+    "content": "Database Systems (CS300) is offered in BS (Software Engineering), Semester 2, Section B during Spring 2026. It is taught by Mr. Bilal Haider. Schedule: Monday 09:35-10:35, Wednesday 08:30-10:35, Tuesday 13:30-16:40 Lab. Room: Room 823 / Lab 833.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS300",
+      "course_title": "Database Systems",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Mr. Bilal Haider",
+      "schedule": "Monday 09:35-10:35, Wednesday 08:30-10:35, Tuesday 13:30-16:40 Lab",
+      "room": "Room 823 / Lab 833",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Database Systems",
+      "CS300",
+      "Section B",
+      "Semester 2",
+      "BS (Software Engineering)",
+      "Mr. Bilal Haider",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 823 / Lab 833"
+    ],
+    "tags": [
+      "SCH-CS300-SE2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS211-SE2-A",
+    "content": "Digital Logic Design (CS211) is offered in BS (Software Engineering), Semester 2, Section A during Spring 2026. It is taught by Dr. Noor ul Amin. Schedule: Monday 09:35-13:30 Lab, Tuesday 13:30-15:35. Room: Room 828 / Lab 838.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS211",
+      "course_title": "Digital Logic Design",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Dr. Noor ul Amin",
+      "schedule": "Monday 09:35-13:30 Lab, Tuesday 13:30-15:35",
+      "room": "Room 828 / Lab 838",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Digital Logic Design",
+      "CS211",
+      "Section A",
+      "Semester 2",
+      "BS (Software Engineering)",
+      "Dr. Noor ul Amin",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 828 / Lab 838"
+    ],
+    "tags": [
+      "SCH-CS211-SE2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS211-SE2-B",
+    "content": "Digital Logic Design (CS211) is offered in BS (Software Engineering), Semester 2, Section B during Spring 2026. It is taught by Dr. Noor ul Amin. Schedule: Tuesday 10:40-12:45, Monday 13:30-16:40 Lab. Room: Room 828 / Lab 838.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS211",
+      "course_title": "Digital Logic Design",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Dr. Noor ul Amin",
+      "schedule": "Tuesday 10:40-12:45, Monday 13:30-16:40 Lab",
+      "room": "Room 828 / Lab 838",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Digital Logic Design",
+      "CS211",
+      "Section B",
+      "Semester 2",
+      "BS (Software Engineering)",
+      "Dr. Noor ul Amin",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 828 / Lab 838"
+    ],
+    "tags": [
+      "SCH-CS211-SE2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH201-SE2-A",
+    "content": "Multivariable Calculus (MTH201) is offered in BS (Software Engineering), Semester 2, Section A during Spring 2026. It is taught by Mr. Abdul Manan. Schedule: Wednesday 09:35-10:35, Thursday 09:35-11:40. Room: Room 831/834.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "MTH201",
+      "course_title": "Multivariable Calculus",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Mr. Abdul Manan",
+      "schedule": "Wednesday 09:35-10:35, Thursday 09:35-11:40",
+      "room": "Room 831/834",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Multivariable Calculus",
+      "MTH201",
+      "Section A",
+      "Semester 2",
+      "BS (Software Engineering)",
+      "Mr. Abdul Manan",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831/834"
+    ],
+    "tags": [
+      "SCH-MTH201-SE2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH201-SE2-B",
+    "content": "Multivariable Calculus (MTH201) is offered in BS (Software Engineering), Semester 2, Section B during Spring 2026. It is taught by Mr. Abdul Manan. Schedule: Wednesday 10:40-12:45, Thursday 08:30-09:30. Room: Room 825/831.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "MTH201",
+      "course_title": "Multivariable Calculus",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Mr. Abdul Manan",
+      "schedule": "Wednesday 10:40-12:45, Thursday 08:30-09:30",
+      "room": "Room 825/831",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Multivariable Calculus",
+      "MTH201",
+      "Section B",
+      "Semester 2",
+      "BS (Software Engineering)",
+      "Mr. Abdul Manan",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 825/831"
+    ],
+    "tags": [
+      "SCH-MTH201-SE2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ENG100-SE2-A",
+    "content": "Functional English (ENG100) is offered in BS (Software Engineering), Semester 2, Section A during Spring 2026. It is taught by Eng. Dept. Teacher. Schedule: Wednesday 08:30-09:30, Thursday 08:30-09:30, Friday 08:30-09:30. Room: Room 826/834.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "ENG100",
+      "course_title": "Functional English",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Eng. Dept. Teacher",
+      "schedule": "Wednesday 08:30-09:30, Thursday 08:30-09:30, Friday 08:30-09:30",
+      "room": "Room 826/834",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Functional English",
+      "ENG100",
+      "Section A",
+      "Semester 2",
+      "BS (Software Engineering)",
+      "Eng. Dept. Teacher",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826/834"
+    ],
+    "tags": [
+      "SCH-ENG100-SE2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ENG100-SE2-B",
+    "content": "Functional English (ENG100) is offered in BS (Software Engineering), Semester 2, Section B during Spring 2026. It is taught by Eng. Dept. Teacher. Schedule: Thursday 09:35-11:40, Friday 09:35-10:35. Room: Room 828.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "ENG100",
+      "course_title": "Functional English",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Eng. Dept. Teacher",
+      "schedule": "Thursday 09:35-11:40, Friday 09:35-10:35",
+      "room": "Room 828",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Functional English",
+      "ENG100",
+      "Section B",
+      "Semester 2",
+      "BS (Software Engineering)",
+      "Eng. Dept. Teacher",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 828"
+    ],
+    "tags": [
+      "SCH-ENG100-SE2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-IRS201-SE2-A",
+    "content": "Fehem-e-Quran-II (IRS201) is offered in BS (Software Engineering), Semester 2, Section A during Spring 2026. It is taught by Dr. M. Ibrahim. Schedule: Tuesday 10:40-11:40, Wednesday 10:40-11:40, Thursday 11:45-12:45. Room: Room 826 / VR-2.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "IRS201",
+      "course_title": "Fehem-e-Quran-II",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Dr. M. Ibrahim",
+      "schedule": "Tuesday 10:40-11:40, Wednesday 10:40-11:40, Thursday 11:45-12:45",
+      "room": "Room 826 / VR-2",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Fehem-e-Quran-II",
+      "IRS201",
+      "Section A",
+      "Semester 2",
+      "BS (Software Engineering)",
+      "Dr. M. Ibrahim",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826 / VR-2"
+    ],
+    "tags": [
+      "SCH-IRS201-SE2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-IRS201-SE2-B",
+    "content": "Fehem-e-Quran-II (IRS201) is offered in BS (Software Engineering), Semester 2, Section B during Spring 2026. It is taught by Dr. Saeed ul Haq. Schedule: Wednesday 13:30-16:40. Room: Room 826.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "IRS201",
+      "course_title": "Fehem-e-Quran-II",
+      "semester": "Semester 2",
+      "section": "B",
+      "teacher": "Dr. Saeed ul Haq",
+      "schedule": "Wednesday 13:30-16:40",
+      "room": "Room 826",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Fehem-e-Quran-II",
+      "IRS201",
+      "Section B",
+      "Semester 2",
+      "BS (Software Engineering)",
+      "Dr. Saeed ul Haq",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826"
+    ],
+    "tags": [
+      "SCH-IRS201-SE2-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS200-SE4-A",
+    "content": "Data Structures (CS200) is offered in BS (Software Engineering), Semester 4, Section A during Spring 2026. It is taught by Mr. Ghulam Mustafa. Schedule: Monday 08:30-10:35, Tuesday 08:30-09:30, Tuesday 13:30-16:40 Lab. Room: Room 827 / Lab 835.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS200",
+      "course_title": "Data Structures",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Mr. Ghulam Mustafa",
+      "schedule": "Monday 08:30-10:35, Tuesday 08:30-09:30, Tuesday 13:30-16:40 Lab",
+      "room": "Room 827 / Lab 835",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Data Structures",
+      "CS200",
+      "Section A",
+      "Semester 4",
+      "BS (Software Engineering)",
+      "Mr. Ghulam Mustafa",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 827 / Lab 835"
+    ],
+    "tags": [
+      "SCH-CS200-SE4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS200-SE4-B",
+    "content": "Data Structures (CS200) is offered in BS (Software Engineering), Semester 4, Section B during Spring 2026. It is taught by Mr. Ghulam Mustafa. Schedule: Monday 10:40-12:45, Tuesday 11:45-12:45, Wednesday 09:35-13:30 Lab. Room: Room 827 / Lab 835.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS200",
+      "course_title": "Data Structures",
+      "semester": "Semester 4",
+      "section": "B",
+      "teacher": "Mr. Ghulam Mustafa",
+      "schedule": "Monday 10:40-12:45, Tuesday 11:45-12:45, Wednesday 09:35-13:30 Lab",
+      "room": "Room 827 / Lab 835",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Data Structures",
+      "CS200",
+      "Section B",
+      "Semester 4",
+      "BS (Software Engineering)",
+      "Mr. Ghulam Mustafa",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 827 / Lab 835"
+    ],
+    "tags": [
+      "SCH-CS200-SE4-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE212-SE4-A",
+    "content": "Software Design & Architecture (SE212) is offered in BS (Software Engineering), Semester 4, Section A during Spring 2026. It is taught by Mr. Nadir. Schedule: Monday 13:30-16:40. Room: Room 827.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE212",
+      "course_title": "Software Design & Architecture",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Mr. Nadir",
+      "schedule": "Monday 13:30-16:40",
+      "room": "Room 827",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Software Design & Architecture",
+      "SE212",
+      "Section A",
+      "Semester 4",
+      "BS (Software Engineering)",
+      "Mr. Nadir",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 827"
+    ],
+    "tags": [
+      "SCH-SE212-SE4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE212-SE4-B",
+    "content": "Software Design & Architecture (SE212) is offered in BS (Software Engineering), Semester 4, Section B during Spring 2026. It is taught by Mr. Nadir. Schedule: Tuesday 13:30-16:40. Room: Room 827.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE212",
+      "course_title": "Software Design & Architecture",
+      "semester": "Semester 4",
+      "section": "B",
+      "teacher": "Mr. Nadir",
+      "schedule": "Tuesday 13:30-16:40",
+      "room": "Room 827",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Software Design & Architecture",
+      "SE212",
+      "Section B",
+      "Semester 4",
+      "BS (Software Engineering)",
+      "Mr. Nadir",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 827"
+    ],
+    "tags": [
+      "SCH-SE212-SE4-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH210-SE4-A",
+    "content": "Linear Algebra (MTH210) is offered in BS (Software Engineering), Semester 4, Section A during Spring 2026. It is taught by Ms. Nosheen Riaz. Schedule: Tuesday 10:40-12:45, Wednesday 08:30-09:30. Room: Room 831/822.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "MTH210",
+      "course_title": "Linear Algebra",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Ms. Nosheen Riaz",
+      "schedule": "Tuesday 10:40-12:45, Wednesday 08:30-09:30",
+      "room": "Room 831/822",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Linear Algebra",
+      "MTH210",
+      "Section A",
+      "Semester 4",
+      "BS (Software Engineering)",
+      "Ms. Nosheen Riaz",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831/822"
+    ],
+    "tags": [
+      "SCH-MTH210-SE4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH210-SE4-B",
+    "content": "Linear Algebra (MTH210) is offered in BS (Software Engineering), Semester 4, Section B during Spring 2026. It is taught by Ms. Nosheen Riaz. Schedule: Tuesday 08:30-10:35, Thursday 11:45-12:45. Room: Room 831/822.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "MTH210",
+      "course_title": "Linear Algebra",
+      "semester": "Semester 4",
+      "section": "B",
+      "teacher": "Ms. Nosheen Riaz",
+      "schedule": "Tuesday 08:30-10:35, Thursday 11:45-12:45",
+      "room": "Room 831/822",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Linear Algebra",
+      "MTH210",
+      "Section B",
+      "Semester 4",
+      "BS (Software Engineering)",
+      "Ms. Nosheen Riaz",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831/822"
+    ],
+    "tags": [
+      "SCH-MTH210-SE4-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH102-SE4-A",
+    "content": "Discrete Structures (MTH102) is offered in BS (Software Engineering), Semester 4, Section A during Spring 2026. It is taught by Ms. Tayyba. Schedule: Wednesday 09:35-11:40, Thursday 10:40-11:40. Room: Room 828.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "MTH102",
+      "course_title": "Discrete Structures",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Ms. Tayyba",
+      "schedule": "Wednesday 09:35-11:40, Thursday 10:40-11:40",
+      "room": "Room 828",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Discrete Structures",
+      "MTH102",
+      "Section A",
+      "Semester 4",
+      "BS (Software Engineering)",
+      "Ms. Tayyba",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 828"
+    ],
+    "tags": [
+      "SCH-MTH102-SE4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH102-SE4-B",
+    "content": "Discrete Structures (MTH102) is offered in BS (Software Engineering), Semester 4, Section B during Spring 2026. It is taught by Ms. Tayyba. Schedule: Wednesday 08:30-09:30, Thursday 08:30-10:35. Room: Room 828.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "MTH102",
+      "course_title": "Discrete Structures",
+      "semester": "Semester 4",
+      "section": "B",
+      "teacher": "Ms. Tayyba",
+      "schedule": "Wednesday 08:30-09:30, Thursday 08:30-10:35",
+      "room": "Room 828",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Discrete Structures",
+      "MTH102",
+      "Section B",
+      "Semester 4",
+      "BS (Software Engineering)",
+      "Ms. Tayyba",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 828"
+    ],
+    "tags": [
+      "SCH-MTH102-SE4-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MGT173-SE4-A",
+    "content": "Professional Ethics (MGT173) is offered in BS (Software Engineering), Semester 4, Section A during Spring 2026. It is taught by Mr. Awais. Schedule: Monday 10:40-12:45. Room: Room 831.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "MGT173",
+      "course_title": "Professional Ethics",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Mr. Awais",
+      "schedule": "Monday 10:40-12:45",
+      "room": "Room 831",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Professional Ethics",
+      "MGT173",
+      "Section A",
+      "Semester 4",
+      "BS (Software Engineering)",
+      "Mr. Awais",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831"
+    ],
+    "tags": [
+      "SCH-MGT173-SE4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MGT173-SE4-B",
+    "content": "Professional Ethics (MGT173) is offered in BS (Software Engineering), Semester 4, Section B during Spring 2026. It is taught by Mr. Awais. Schedule: Monday 13:30-15:35. Room: Room 831.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "MGT173",
+      "course_title": "Professional Ethics",
+      "semester": "Semester 4",
+      "section": "B",
+      "teacher": "Mr. Awais",
+      "schedule": "Monday 13:30-15:35",
+      "room": "Room 831",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Professional Ethics",
+      "MGT173",
+      "Section B",
+      "Semester 4",
+      "BS (Software Engineering)",
+      "Mr. Awais",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831"
+    ],
+    "tags": [
+      "SCH-MGT173-SE4-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ENG102-SE4-A",
+    "content": "Expository Writing (ENG102) is offered in BS (Software Engineering), Semester 4, Section A during Spring 2026. It is taught by Ms. Akasha. Schedule: Thursday 08:30-10:35, Friday 09:35-10:35. Room: Room 824.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "ENG102",
+      "course_title": "Expository Writing",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Ms. Akasha",
+      "schedule": "Thursday 08:30-10:35, Friday 09:35-10:35",
+      "room": "Room 824",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Expository Writing",
+      "ENG102",
+      "Section A",
+      "Semester 4",
+      "BS (Software Engineering)",
+      "Ms. Akasha",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 824"
+    ],
+    "tags": [
+      "SCH-ENG102-SE4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ENG102-SE4-B",
+    "content": "Expository Writing (ENG102) is offered in BS (Software Engineering), Semester 4, Section B during Spring 2026. It is taught by Ms. Akasha. Schedule: Thursday 10:40-12:45, Friday 10:40-12:45. Room: Room 826.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "ENG102",
+      "course_title": "Expository Writing",
+      "semester": "Semester 4",
+      "section": "B",
+      "teacher": "Ms. Akasha",
+      "schedule": "Thursday 10:40-12:45, Friday 10:40-12:45",
+      "room": "Room 826",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Expository Writing",
+      "ENG102",
+      "Section B",
+      "Semester 4",
+      "BS (Software Engineering)",
+      "Ms. Akasha",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826"
+    ],
+    "tags": [
+      "SCH-ENG102-SE4-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE312-SE6-A",
+    "content": "Software Re-Engineering (SE312) is offered in BS (Software Engineering), Semester 6, Section A during Spring 2026. It is taught by Dr. Faisal. Schedule: Monday 08:30-10:35, Tuesday 13:30-16:40 Lab. Room: Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE312",
+      "course_title": "Software Re-Engineering",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Dr. Faisal",
+      "schedule": "Monday 08:30-10:35, Tuesday 13:30-16:40 Lab",
+      "room": "Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Software Re-Engineering",
+      "SE312",
+      "Section A",
+      "Semester 6",
+      "BS (Software Engineering)",
+      "Dr. Faisal",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Lab 333"
+    ],
+    "tags": [
+      "SCH-SE312-SE6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE312-SE6-B",
+    "content": "Software Re-Engineering (SE312) is offered in BS (Software Engineering), Semester 6, Section B during Spring 2026. It is taught by Dr. Faisal. Schedule: Tuesday 09:35-13:30 Lab, Friday 10:40-13:30. Room: Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE312",
+      "course_title": "Software Re-Engineering",
+      "semester": "Semester 6",
+      "section": "B",
+      "teacher": "Dr. Faisal",
+      "schedule": "Tuesday 09:35-13:30 Lab, Friday 10:40-13:30",
+      "room": "Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Software Re-Engineering",
+      "SE312",
+      "Section B",
+      "Semester 6",
+      "BS (Software Engineering)",
+      "Dr. Faisal",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Lab 333"
+    ],
+    "tags": [
+      "SCH-SE312-SE6-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE313-SE6-A",
+    "content": "Web Engineering (SE313) is offered in BS (Software Engineering), Semester 6, Section A during Spring 2026. It is taught by Mr. Imtiaz. Schedule: Wednesday 09:35-10:35, Friday 08:30-09:30, Monday 13:30-16:40 Lab. Room: Room 825 / Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE313",
+      "course_title": "Web Engineering",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Mr. Imtiaz",
+      "schedule": "Wednesday 09:35-10:35, Friday 08:30-09:30, Monday 13:30-16:40 Lab",
+      "room": "Room 825 / Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Web Engineering",
+      "SE313",
+      "Section A",
+      "Semester 6",
+      "BS (Software Engineering)",
+      "Mr. Imtiaz",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 825 / Lab 333"
+    ],
+    "tags": [
+      "SCH-SE313-SE6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE313-SE6-B",
+    "content": "Web Engineering (SE313) is offered in BS (Software Engineering), Semester 6, Section B during Spring 2026. It is taught by Mr. Imtiaz. Schedule: Monday 08:30-11:40 Lab, Tuesday 13:30-15:35, Wednesday 09:35-10:35 (shared). Room: Room 823 / Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE313",
+      "course_title": "Web Engineering",
+      "semester": "Semester 6",
+      "section": "B",
+      "teacher": "Mr. Imtiaz",
+      "schedule": "Monday 08:30-11:40 Lab, Tuesday 13:30-15:35, Wednesday 09:35-10:35 (shared)",
+      "room": "Room 823 / Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Web Engineering",
+      "SE313",
+      "Section B",
+      "Semester 6",
+      "BS (Software Engineering)",
+      "Mr. Imtiaz",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 823 / Lab 333"
+    ],
+    "tags": [
+      "SCH-SE313-SE6-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS313-SE6-A",
+    "content": "Computer Architecture (CS313) is offered in BS (Software Engineering), Semester 6, Section A during Spring 2026. It is taught by Mr. Bilal Haider. Schedule: Friday 10:40-12:45, Thursday 13:30-16:40 Lab. Room: Room 824 / Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS313",
+      "course_title": "Computer Architecture",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Mr. Bilal Haider",
+      "schedule": "Friday 10:40-12:45, Thursday 13:30-16:40 Lab",
+      "room": "Room 824 / Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Computer Architecture",
+      "CS313",
+      "Section A",
+      "Semester 6",
+      "BS (Software Engineering)",
+      "Mr. Bilal Haider",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 824 / Lab 333"
+    ],
+    "tags": [
+      "SCH-CS313-SE6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS313-SE6-B",
+    "content": "Computer Architecture (CS313) is offered in BS (Software Engineering), Semester 6, Section B during Spring 2026. It is taught by Mr. Bilal Haider. Schedule: Friday 08:30-10:35, Friday 13:30-16:40 Lab. Room: Room 822 / Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS313",
+      "course_title": "Computer Architecture",
+      "semester": "Semester 6",
+      "section": "B",
+      "teacher": "Mr. Bilal Haider",
+      "schedule": "Friday 08:30-10:35, Friday 13:30-16:40 Lab",
+      "room": "Room 822 / Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Computer Architecture",
+      "CS313",
+      "Section B",
+      "Semester 6",
+      "BS (Software Engineering)",
+      "Mr. Bilal Haider",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 822 / Lab 333"
+    ],
+    "tags": [
+      "SCH-CS313-SE6-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH210-SE6-A",
+    "content": "Linear Algebra (MTH210) is offered in BS (Software Engineering), Semester 6, Section A during Spring 2026. It is taught by Ms. Nosheen Riaz. Schedule: Thursday 08:30-10:35, Wednesday 11:45-12:45. Room: Room 823/836.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "MTH210",
+      "course_title": "Linear Algebra",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Ms. Nosheen Riaz",
+      "schedule": "Thursday 08:30-10:35, Wednesday 11:45-12:45",
+      "room": "Room 823/836",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Linear Algebra",
+      "MTH210",
+      "Section A",
+      "Semester 6",
+      "BS (Software Engineering)",
+      "Ms. Nosheen Riaz",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 823/836"
+    ],
+    "tags": [
+      "SCH-MTH210-SE6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH210-SE6-B",
+    "content": "Linear Algebra (MTH210) is offered in BS (Software Engineering), Semester 6, Section B during Spring 2026. It is taught by Ms. Nosheen Riaz. Schedule: Wednesday 09:35-11:40, Thursday 10:40-12:45. Room: Room 826 / VR-1 / Room 822.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "MTH210",
+      "course_title": "Linear Algebra",
+      "semester": "Semester 6",
+      "section": "B",
+      "teacher": "Ms. Nosheen Riaz",
+      "schedule": "Wednesday 09:35-11:40, Thursday 10:40-12:45",
+      "room": "Room 826 / VR-1 / Room 822",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Linear Algebra",
+      "MTH210",
+      "Section B",
+      "Semester 6",
+      "BS (Software Engineering)",
+      "Ms. Nosheen Riaz",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826 / VR-1 / Room 822"
+    ],
+    "tags": [
+      "SCH-MTH210-SE6-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE311-SE6-A",
+    "content": "Software Quality Engineering (SE311) is offered in BS (Software Engineering), Semester 6, Section A during Spring 2026. It is taught by Dr. Asfandyar. Schedule: Tuesday 08:30-13:30 Lab, Thursday 10:40-12:45. Room: Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE311",
+      "course_title": "Software Quality Engineering",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Dr. Asfandyar",
+      "schedule": "Tuesday 08:30-13:30 Lab, Thursday 10:40-12:45",
+      "room": "Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Software Quality Engineering",
+      "SE311",
+      "Section A",
+      "Semester 6",
+      "BS (Software Engineering)",
+      "Dr. Asfandyar",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Lab 333"
+    ],
+    "tags": [
+      "SCH-SE311-SE6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE311-SE6-B",
+    "content": "Software Quality Engineering (SE311) is offered in BS (Software Engineering), Semester 6, Section B during Spring 2026. It is taught by Dr. Asfandyar. Schedule: Thursday 08:30-10:35, Thursday 13:30-16:40 Lab. Room: Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE311",
+      "course_title": "Software Quality Engineering",
+      "semester": "Semester 6",
+      "section": "B",
+      "teacher": "Dr. Asfandyar",
+      "schedule": "Thursday 08:30-10:35, Thursday 13:30-16:40 Lab",
+      "room": "Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Software Quality Engineering",
+      "SE311",
+      "Section B",
+      "Semester 6",
+      "BS (Software Engineering)",
+      "Dr. Asfandyar",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Lab 333"
+    ],
+    "tags": [
+      "SCH-SE311-SE6-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS212-SE6-A",
+    "content": "Theory of Automata (CS212) is offered in BS (Software Engineering), Semester 6, Section A during Spring 2026. It is taught by Dr. Hizbullah Khattak. Schedule: Monday 10:40-12:45, Tuesday 11:45-12:45. Room: Room 823.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS212",
+      "course_title": "Theory of Automata",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Dr. Hizbullah Khattak",
+      "schedule": "Monday 10:40-12:45, Tuesday 11:45-12:45",
+      "room": "Room 823",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Theory of Automata",
+      "CS212",
+      "Section A",
+      "Semester 6",
+      "BS (Software Engineering)",
+      "Dr. Hizbullah Khattak",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 823"
+    ],
+    "tags": [
+      "SCH-CS212-SE6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS212-SE6-B",
+    "content": "Theory of Automata (CS212) is offered in BS (Software Engineering), Semester 6, Section B during Spring 2026. It is taught by Dr. Hizbullah Khattak. Schedule: Monday 13:30-15:35, Tuesday 13:30-14:35, Tuesday 14:35-15:35. Room: Room 823.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS212",
+      "course_title": "Theory of Automata",
+      "semester": "Semester 6",
+      "section": "B",
+      "teacher": "Dr. Hizbullah Khattak",
+      "schedule": "Monday 13:30-15:35, Tuesday 13:30-14:35, Tuesday 14:35-15:35",
+      "room": "Room 823",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Theory of Automata",
+      "CS212",
+      "Section B",
+      "Semester 6",
+      "BS (Software Engineering)",
+      "Dr. Hizbullah Khattak",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 823"
+    ],
+    "tags": [
+      "SCH-CS212-SE6-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS401-SE8-A",
+    "content": "Final Year Project - II (CS401) is offered in BS (Software Engineering), Semester 8, Section A during Spring 2026. It is taught by Mr. Saqib Haneef. Schedule: Supervisor meetings as scheduled. Room: TBD.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS401",
+      "course_title": "Final Year Project - II",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Mr. Saqib Haneef",
+      "schedule": "Supervisor meetings as scheduled",
+      "room": "TBD",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Final Year Project - II",
+      "CS401",
+      "Section A",
+      "Semester 8",
+      "BS (Software Engineering)",
+      "Mr. Saqib Haneef",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "TBD"
+    ],
+    "tags": [
+      "SCH-CS401-SE8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS401-SE8-B",
+    "content": "Final Year Project - II (CS401) is offered in BS (Software Engineering), Semester 8, Section B during Spring 2026. It is taught by Mr. Saqib Haneef. Schedule: Supervisor meetings as scheduled. Room: TBD.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS401",
+      "course_title": "Final Year Project - II",
+      "semester": "Semester 8",
+      "section": "B",
+      "teacher": "Mr. Saqib Haneef",
+      "schedule": "Supervisor meetings as scheduled",
+      "room": "TBD",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Final Year Project - II",
+      "CS401",
+      "Section B",
+      "Semester 8",
+      "BS (Software Engineering)",
+      "Mr. Saqib Haneef",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "TBD"
+    ],
+    "tags": [
+      "SCH-CS401-SE8-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE332-SE8-A",
+    "content": "Operation Research (SE332) is offered in BS (Software Engineering), Semester 8, Section A during Spring 2026. It is taught by Mr. Nadir. Schedule: Wednesday 13:30-16:40. Room: Room 827.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE332",
+      "course_title": "Operation Research",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Mr. Nadir",
+      "schedule": "Wednesday 13:30-16:40",
+      "room": "Room 827",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Operation Research",
+      "SE332",
+      "Section A",
+      "Semester 8",
+      "BS (Software Engineering)",
+      "Mr. Nadir",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 827"
+    ],
+    "tags": [
+      "SCH-SE332-SE8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE332-SE8-B",
+    "content": "Operation Research (SE332) is offered in BS (Software Engineering), Semester 8, Section B during Spring 2026. It is taught by Mr. Nadir. Schedule: Wednesday 09:35-13:30. Room: Room 827.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE332",
+      "course_title": "Operation Research",
+      "semester": "Semester 8",
+      "section": "B",
+      "teacher": "Mr. Nadir",
+      "schedule": "Wednesday 09:35-13:30",
+      "room": "Room 827",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Operation Research",
+      "SE332",
+      "Section B",
+      "Semester 8",
+      "BS (Software Engineering)",
+      "Mr. Nadir",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 827"
+    ],
+    "tags": [
+      "SCH-SE332-SE8-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE423-SE8-A",
+    "content": "Software Testing (SE423) is offered in BS (Software Engineering), Semester 8, Section A during Spring 2026. It is taught by Ms. Romana Saleem. Schedule: Wednesday 09:35-13:30. Room: Room 822.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE423",
+      "course_title": "Software Testing",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Ms. Romana Saleem",
+      "schedule": "Wednesday 09:35-13:30",
+      "room": "Room 822",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Software Testing",
+      "SE423",
+      "Section A",
+      "Semester 8",
+      "BS (Software Engineering)",
+      "Ms. Romana Saleem",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 822"
+    ],
+    "tags": [
+      "SCH-SE423-SE8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE423-SE8-B",
+    "content": "Software Testing (SE423) is offered in BS (Software Engineering), Semester 8, Section B during Spring 2026. It is taught by Dr. Faisal. Schedule: Wednesday 13:30-16:40. Room: Room 823.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE423",
+      "course_title": "Software Testing",
+      "semester": "Semester 8",
+      "section": "B",
+      "teacher": "Dr. Faisal",
+      "schedule": "Wednesday 13:30-16:40",
+      "room": "Room 823",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Software Testing",
+      "SE423",
+      "Section B",
+      "Semester 8",
+      "BS (Software Engineering)",
+      "Dr. Faisal",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 823"
+    ],
+    "tags": [
+      "SCH-SE423-SE8-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS340-SE8-A",
+    "content": "Professional Practices (CS340) is offered in BS (Software Engineering), Semester 8, Section A during Spring 2026. It is taught by Mr. Rizwan Munawar. Schedule: Tuesday 13:30-16:40. Room: Room 831.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS340",
+      "course_title": "Professional Practices",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Mr. Rizwan Munawar",
+      "schedule": "Tuesday 13:30-16:40",
+      "room": "Room 831",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Professional Practices",
+      "CS340",
+      "Section A",
+      "Semester 8",
+      "BS (Software Engineering)",
+      "Mr. Rizwan Munawar",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831"
+    ],
+    "tags": [
+      "SCH-CS340-SE8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS340-SE8-B",
+    "content": "Professional Practices (CS340) is offered in BS (Software Engineering), Semester 8, Section B during Spring 2026. It is taught by Mr. Rizwan Munawar. Schedule: Monday 13:30-16:40. Room: Room 836.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS340",
+      "course_title": "Professional Practices",
+      "semester": "Semester 8",
+      "section": "B",
+      "teacher": "Mr. Rizwan Munawar",
+      "schedule": "Monday 13:30-16:40",
+      "room": "Room 836",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Professional Practices",
+      "CS340",
+      "Section B",
+      "Semester 8",
+      "BS (Software Engineering)",
+      "Mr. Rizwan Munawar",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 836"
+    ],
+    "tags": [
+      "SCH-CS340-SE8-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS402-SE8-A",
+    "content": "Information Security (CS402) is offered in BS (Software Engineering), Semester 8, Section A during Spring 2026. It is taught by Dr. Ibrar Afzal. Schedule: Thursday 13:30-16:40. Room: Room 826.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS402",
+      "course_title": "Information Security",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Dr. Ibrar Afzal",
+      "schedule": "Thursday 13:30-16:40",
+      "room": "Room 826",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Information Security",
+      "CS402",
+      "Section A",
+      "Semester 8",
+      "BS (Software Engineering)",
+      "Dr. Ibrar Afzal",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826"
+    ],
+    "tags": [
+      "SCH-CS402-SE8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS402-SE8-B",
+    "content": "Information Security (CS402) is offered in BS (Software Engineering), Semester 8, Section B during Spring 2026. It is taught by Dr. Ibrar Afzal. Schedule: Tuesday 13:30-16:40. Room: Room 826.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "CS402",
+      "course_title": "Information Security",
+      "semester": "Semester 8",
+      "section": "B",
+      "teacher": "Dr. Ibrar Afzal",
+      "schedule": "Tuesday 13:30-16:40",
+      "room": "Room 826",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Information Security",
+      "CS402",
+      "Section B",
+      "Semester 8",
+      "BS (Software Engineering)",
+      "Dr. Ibrar Afzal",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826"
+    ],
+    "tags": [
+      "SCH-CS402-SE8-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE422-SE8-A",
+    "content": "Software Metrics (SE422) is offered in BS (Software Engineering), Semester 8, Section A during Spring 2026. It is taught by Dr. Faisal. Schedule: Friday 13:30-16:40. Room: Room 823.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE422",
+      "course_title": "Software Metrics",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Dr. Faisal",
+      "schedule": "Friday 13:30-16:40",
+      "room": "Room 823",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Software Metrics",
+      "SE422",
+      "Section A",
+      "Semester 8",
+      "BS (Software Engineering)",
+      "Dr. Faisal",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 823"
+    ],
+    "tags": [
+      "SCH-SE422-SE8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-SE422-SE8-B",
+    "content": "Software Metrics (SE422) is offered in BS (Software Engineering), Semester 8, Section B during Spring 2026. It is taught by Dr. Faisal. Schedule: Thursday 13:30-16:40. Room: Room 823.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Software Engineering)",
+      "course_code": "SE422",
+      "course_title": "Software Metrics",
+      "semester": "Semester 8",
+      "section": "B",
+      "teacher": "Dr. Faisal",
+      "schedule": "Thursday 13:30-16:40",
+      "room": "Room 823",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Software Metrics",
+      "SE422",
+      "Section B",
+      "Semester 8",
+      "BS (Software Engineering)",
+      "Dr. Faisal",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 823"
+    ],
+    "tags": [
+      "SCH-SE422-SE8-B",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS102-AI2-A",
+    "content": "Object Oriented Programming (CS102) is offered in BS (Artificial Intelligence), Semester 2, Section A during Spring 2026. It is taught by Mr. Najeeb. Schedule: Monday 13:30-16:40 Lab, Friday 13:30-16:40. Room: Room 334 / Lab 334.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "CS102",
+      "course_title": "Object Oriented Programming",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Mr. Najeeb",
+      "schedule": "Monday 13:30-16:40 Lab, Friday 13:30-16:40",
+      "room": "Room 334 / Lab 334",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Object Oriented Programming",
+      "CS102",
+      "Section A",
+      "Semester 2",
+      "BS (Artificial Intelligence)",
+      "Mr. Najeeb",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 334 / Lab 334"
+    ],
+    "tags": [
+      "SCH-CS102-AI2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS300-AI2-A",
+    "content": "Database Systems (CS300) is offered in BS (Artificial Intelligence), Semester 2, Section A during Spring 2026. It is taught by Mr. Bilal Haider. Schedule: Tuesday 10:40-12:45, Wednesday 10:40-13:30, Wednesday 13:30-16:40 Lab. Room: Room 823 / Lab 833.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "CS300",
+      "course_title": "Database Systems",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Mr. Bilal Haider",
+      "schedule": "Tuesday 10:40-12:45, Wednesday 10:40-13:30, Wednesday 13:30-16:40 Lab",
+      "room": "Room 823 / Lab 833",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Database Systems",
+      "CS300",
+      "Section A",
+      "Semester 2",
+      "BS (Artificial Intelligence)",
+      "Mr. Bilal Haider",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 823 / Lab 833"
+    ],
+    "tags": [
+      "SCH-CS300-AI2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS211-AI2-A",
+    "content": "Digital Logic Design (CS211) is offered in BS (Artificial Intelligence), Semester 2, Section A during Spring 2026. It is taught by Ms. Yusra. Schedule: Monday 09:35-13:30 Lab, Wednesday 08:30-10:35. Room: Room 831/834 / Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "CS211",
+      "course_title": "Digital Logic Design",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Ms. Yusra",
+      "schedule": "Monday 09:35-13:30 Lab, Wednesday 08:30-10:35",
+      "room": "Room 831/834 / Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Digital Logic Design",
+      "CS211",
+      "Section A",
+      "Semester 2",
+      "BS (Artificial Intelligence)",
+      "Ms. Yusra",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831/834 / Lab 333"
+    ],
+    "tags": [
+      "SCH-CS211-AI2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH201-AI2-A",
+    "content": "Multivariable Calculus (MTH201) is offered in BS (Artificial Intelligence), Semester 2, Section A during Spring 2026. It is taught by Dr. Zaheer Abbas. Schedule: Monday 08:30-09:30, Tuesday 08:30-10:35. Room: Room 834.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "MTH201",
+      "course_title": "Multivariable Calculus",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Dr. Zaheer Abbas",
+      "schedule": "Monday 08:30-09:30, Tuesday 08:30-10:35",
+      "room": "Room 834",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Multivariable Calculus",
+      "MTH201",
+      "Section A",
+      "Semester 2",
+      "BS (Artificial Intelligence)",
+      "Dr. Zaheer Abbas",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 834"
+    ],
+    "tags": [
+      "SCH-MTH201-AI2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ENG100-AI2-A",
+    "content": "Functional English (ENG100) is offered in BS (Artificial Intelligence), Semester 2, Section A during Spring 2026. It is taught by Ms. Saira Gul. Schedule: Thursday 08:30-10:35, Friday 08:30-09:30. Room: Room 831.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "ENG100",
+      "course_title": "Functional English",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Ms. Saira Gul",
+      "schedule": "Thursday 08:30-10:35, Friday 08:30-09:30",
+      "room": "Room 831",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Functional English",
+      "ENG100",
+      "Section A",
+      "Semester 2",
+      "BS (Artificial Intelligence)",
+      "Ms. Saira Gul",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831"
+    ],
+    "tags": [
+      "SCH-ENG100-AI2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-IRS201-AI2-A",
+    "content": "Fehem-e-Quran-II (IRS201) is offered in BS (Artificial Intelligence), Semester 2, Section A during Spring 2026. It is taught by Isl. Dept.. Schedule: Tuesday 13:30-16:40. Room: VR-2.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "IRS201",
+      "course_title": "Fehem-e-Quran-II",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Isl. Dept.",
+      "schedule": "Tuesday 13:30-16:40",
+      "room": "VR-2",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Fehem-e-Quran-II",
+      "IRS201",
+      "Section A",
+      "Semester 2",
+      "BS (Artificial Intelligence)",
+      "Isl. Dept.",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "VR-2"
+    ],
+    "tags": [
+      "SCH-IRS201-AI2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ELM100-AI2-A",
+    "content": "Elementary Mathematics (For Pre-Medical) (ELM100) is offered in BS (Artificial Intelligence), Semester 2, Section A during Spring 2026. It is taught by Dr. Ahmad Bin Azim. Schedule: Thursday 13:30-16:40. Room: Room 831.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "ELM100",
+      "course_title": "Elementary Mathematics (For Pre-Medical)",
+      "semester": "Semester 2",
+      "section": "A",
+      "teacher": "Dr. Ahmad Bin Azim",
+      "schedule": "Thursday 13:30-16:40",
+      "room": "Room 831",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Elementary Mathematics (For Pre-Medical)",
+      "ELM100",
+      "Section A",
+      "Semester 2",
+      "BS (Artificial Intelligence)",
+      "Dr. Ahmad Bin Azim",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831"
+    ],
+    "tags": [
+      "SCH-ELM100-AI2-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS200-AI4-A",
+    "content": "Data Structures (CS200) is offered in BS (Artificial Intelligence), Semester 4, Section A during Spring 2026. It is taught by Mr. Ghulam Mustafa. Schedule: Tuesday 09:35-11:40, Wednesday 08:30-09:30, Wednesday 13:30-16:40 Lab. Room: Room 827 / Lab 835.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "CS200",
+      "course_title": "Data Structures",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Mr. Ghulam Mustafa",
+      "schedule": "Tuesday 09:35-11:40, Wednesday 08:30-09:30, Wednesday 13:30-16:40 Lab",
+      "room": "Room 827 / Lab 835",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Data Structures",
+      "CS200",
+      "Section A",
+      "Semester 4",
+      "BS (Artificial Intelligence)",
+      "Mr. Ghulam Mustafa",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 827 / Lab 835"
+    ],
+    "tags": [
+      "SCH-CS200-AI4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-AI210-AI4-A",
+    "content": "Programming for AI (AI210) is offered in BS (Artificial Intelligence), Semester 4, Section A during Spring 2026. It is taught by Dr. Zulfiqar Ahmad. Schedule: Tuesday 13:30-15:35, Thursday 09:35-13:30 Lab. Room: Room 827 / Lab 833.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "AI210",
+      "course_title": "Programming for AI",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Dr. Zulfiqar Ahmad",
+      "schedule": "Tuesday 13:30-15:35, Thursday 09:35-13:30 Lab",
+      "room": "Room 827 / Lab 833",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Programming for AI",
+      "AI210",
+      "Section A",
+      "Semester 4",
+      "BS (Artificial Intelligence)",
+      "Dr. Zulfiqar Ahmad",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 827 / Lab 833"
+    ],
+    "tags": [
+      "SCH-AI210-AI4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH210-AI4-A",
+    "content": "Linear Algebra (MTH210) is offered in BS (Artificial Intelligence), Semester 4, Section A during Spring 2026. It is taught by Ms. Sidra Naz. Schedule: Monday 09:35-13:30. Room: Room 826.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "MTH210",
+      "course_title": "Linear Algebra",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Ms. Sidra Naz",
+      "schedule": "Monday 09:35-13:30",
+      "room": "Room 826",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Linear Algebra",
+      "MTH210",
+      "Section A",
+      "Semester 4",
+      "BS (Artificial Intelligence)",
+      "Ms. Sidra Naz",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826"
+    ],
+    "tags": [
+      "SCH-MTH210-AI4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MTH102-AI4-A",
+    "content": "Discrete Structures (MTH102) is offered in BS (Artificial Intelligence), Semester 4, Section A during Spring 2026. It is taught by Dr. Ibrar Afzal. Schedule: Monday 13:30-16:40. Room: Room 826.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "MTH102",
+      "course_title": "Discrete Structures",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Dr. Ibrar Afzal",
+      "schedule": "Monday 13:30-16:40",
+      "room": "Room 826",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Discrete Structures",
+      "MTH102",
+      "Section A",
+      "Semester 4",
+      "BS (Artificial Intelligence)",
+      "Dr. Ibrar Afzal",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 826"
+    ],
+    "tags": [
+      "SCH-MTH102-AI4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-ENG102-AI4-A",
+    "content": "Expository Writing (ENG102) is offered in BS (Artificial Intelligence), Semester 4, Section A during Spring 2026. It is taught by Ms. Akasha. Schedule: Thursday 13:30-14:35, Friday 13:30-15:35. Room: Room 824.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "ENG102",
+      "course_title": "Expository Writing",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Ms. Akasha",
+      "schedule": "Thursday 13:30-14:35, Friday 13:30-15:35",
+      "room": "Room 824",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Expository Writing",
+      "ENG102",
+      "Section A",
+      "Semester 4",
+      "BS (Artificial Intelligence)",
+      "Ms. Akasha",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 824"
+    ],
+    "tags": [
+      "SCH-ENG102-AI4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MGT173-AI4-A",
+    "content": "Professional Ethics (MGT173) is offered in BS (Artificial Intelligence), Semester 4, Section A during Spring 2026. It is taught by Mr. Awais Khan. Schedule: Wednesday 10:40-12:45. Room: Room 831.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "MGT173",
+      "course_title": "Professional Ethics",
+      "semester": "Semester 4",
+      "section": "A",
+      "teacher": "Mr. Awais Khan",
+      "schedule": "Wednesday 10:40-12:45",
+      "room": "Room 831",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Professional Ethics",
+      "MGT173",
+      "Section A",
+      "Semester 4",
+      "BS (Artificial Intelligence)",
+      "Mr. Awais Khan",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831"
+    ],
+    "tags": [
+      "SCH-MGT173-AI4-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-AI317-AI6-A",
+    "content": "Artificial Neural Networks & Deep Learning (AI317) is offered in BS (Artificial Intelligence), Semester 6, Section A during Spring 2026. It is taught by Dr. Hamad Shirazi. Schedule: Monday 08:30-10:35, Tuesday 08:30-11:40 Lab, Wednesday 13:30-16:40 Lab. Room: Lab 333/833.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "AI317",
+      "course_title": "Artificial Neural Networks & Deep Learning",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Dr. Hamad Shirazi",
+      "schedule": "Monday 08:30-10:35, Tuesday 08:30-11:40 Lab, Wednesday 13:30-16:40 Lab",
+      "room": "Lab 333/833",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Artificial Neural Networks & Deep Learning",
+      "AI317",
+      "Section A",
+      "Semester 6",
+      "BS (Artificial Intelligence)",
+      "Dr. Hamad Shirazi",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Lab 333/833"
+    ],
+    "tags": [
+      "SCH-AI317-AI6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-AI314-AI6-A",
+    "content": "Natural Language Processing (AI314) is offered in BS (Artificial Intelligence), Semester 6, Section A during Spring 2026. It is taught by Dr. Assad Khan. Schedule: Tuesday 11:45-12:45, Thursday 08:30-09:30, Wednesday 09:35-13:30 Lab. Room: Room 835/826 / Lab 837.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "AI314",
+      "course_title": "Natural Language Processing",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Dr. Assad Khan",
+      "schedule": "Tuesday 11:45-12:45, Thursday 08:30-09:30, Wednesday 09:35-13:30 Lab",
+      "room": "Room 835/826 / Lab 837",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Natural Language Processing",
+      "AI314",
+      "Section A",
+      "Semester 6",
+      "BS (Artificial Intelligence)",
+      "Dr. Assad Khan",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 835/826 / Lab 837"
+    ],
+    "tags": [
+      "SCH-AI314-AI6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-AI315-AI6-A",
+    "content": "Data Mining (AI315) is offered in BS (Artificial Intelligence), Semester 6, Section A during Spring 2026. It is taught by Dr. Hamad Shirazi. Schedule: Monday 10:40-12:45, Wednesday 13:30-16:40 Lab. Room: Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "AI315",
+      "course_title": "Data Mining",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Dr. Hamad Shirazi",
+      "schedule": "Monday 10:40-12:45, Wednesday 13:30-16:40 Lab",
+      "room": "Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Data Mining",
+      "AI315",
+      "Section A",
+      "Semester 6",
+      "BS (Artificial Intelligence)",
+      "Dr. Hamad Shirazi",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Lab 333"
+    ],
+    "tags": [
+      "SCH-AI315-AI6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-AI316-AI6-A",
+    "content": "Reinforcement Learning (AI316) is offered in BS (Artificial Intelligence), Semester 6, Section A during Spring 2026. It is taught by Dr. Assad Khan. Schedule: Thursday 10:40-12:45, Monday 13:30-16:40 Lab. Room: Room 836 / Lab 835.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "AI316",
+      "course_title": "Reinforcement Learning",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Dr. Assad Khan",
+      "schedule": "Thursday 10:40-12:45, Monday 13:30-16:40 Lab",
+      "room": "Room 836 / Lab 835",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Reinforcement Learning",
+      "AI316",
+      "Section A",
+      "Semester 6",
+      "BS (Artificial Intelligence)",
+      "Dr. Assad Khan",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 836 / Lab 835"
+    ],
+    "tags": [
+      "SCH-AI316-AI6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-AI311-AI6-A",
+    "content": "Knowledge Representation & Reasoning (AI311) is offered in BS (Artificial Intelligence), Semester 6, Section A during Spring 2026. It is taught by Dr. Hizbullah Khattak. Schedule: Tuesday 14:35-16:40, Thursday 13:30-16:40 Lab. Room: Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "AI311",
+      "course_title": "Knowledge Representation & Reasoning",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Dr. Hizbullah Khattak",
+      "schedule": "Tuesday 14:35-16:40, Thursday 13:30-16:40 Lab",
+      "room": "Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Knowledge Representation & Reasoning",
+      "AI311",
+      "Section A",
+      "Semester 6",
+      "BS (Artificial Intelligence)",
+      "Dr. Hizbullah Khattak",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Lab 333"
+    ],
+    "tags": [
+      "SCH-AI311-AI6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-AI313-AI6-A",
+    "content": "Computer Vision (AI313) is offered in BS (Artificial Intelligence), Semester 6, Section A during Spring 2026. It is taught by Dr. Faqir Gul. Schedule: Friday 10:40-12:45, Friday 13:30-16:40 Lab. Room: Lab 333.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "AI313",
+      "course_title": "Computer Vision",
+      "semester": "Semester 6",
+      "section": "A",
+      "teacher": "Dr. Faqir Gul",
+      "schedule": "Friday 10:40-12:45, Friday 13:30-16:40 Lab",
+      "room": "Lab 333",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Computer Vision",
+      "AI313",
+      "Section A",
+      "Semester 6",
+      "BS (Artificial Intelligence)",
+      "Dr. Faqir Gul",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Lab 333"
+    ],
+    "tags": [
+      "SCH-AI313-AI6-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS401-AI8-A",
+    "content": "Final Year Project - II (CS401) is offered in BS (Artificial Intelligence), Semester 8, Section A during Spring 2026. It is taught by Mr. Saqib Haneef. Schedule: Supervisor meetings as scheduled. Room: TBD.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "CS401",
+      "course_title": "Final Year Project - II",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Mr. Saqib Haneef",
+      "schedule": "Supervisor meetings as scheduled",
+      "room": "TBD",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Final Year Project - II",
+      "CS401",
+      "Section A",
+      "Semester 8",
+      "BS (Artificial Intelligence)",
+      "Mr. Saqib Haneef",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "TBD"
+    ],
+    "tags": [
+      "SCH-CS401-AI8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-AI321-AI8-A",
+    "content": "Deep Learning (AI321) is offered in BS (Artificial Intelligence), Semester 8, Section A during Spring 2026. It is taught by Dr. Hamad Shirazi. Schedule: Monday 13:30-16:40. Room: Room 828.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "AI321",
+      "course_title": "Deep Learning",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Dr. Hamad Shirazi",
+      "schedule": "Monday 13:30-16:40",
+      "room": "Room 828",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Deep Learning",
+      "AI321",
+      "Section A",
+      "Semester 8",
+      "BS (Artificial Intelligence)",
+      "Dr. Hamad Shirazi",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 828"
+    ],
+    "tags": [
+      "SCH-AI321-AI8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-MGT100-AI8-A",
+    "content": "Principles of Management (MGT100) is offered in BS (Artificial Intelligence), Semester 8, Section A during Spring 2026. It is taught by Mr. Awais Khan. Schedule: Tuesday 13:30-16:40. Room: Room 836.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "MGT100",
+      "course_title": "Principles of Management",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Mr. Awais Khan",
+      "schedule": "Tuesday 13:30-16:40",
+      "room": "Room 836",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Principles of Management",
+      "MGT100",
+      "Section A",
+      "Semester 8",
+      "BS (Artificial Intelligence)",
+      "Mr. Awais Khan",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 836"
+    ],
+    "tags": [
+      "SCH-MGT100-AI8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS340-AI8-A",
+    "content": "Professional Practices (CS340) is offered in BS (Artificial Intelligence), Semester 8, Section A during Spring 2026. It is taught by Mr. Awais Khan. Schedule: Wednesday 13:30-16:40. Room: Room 822.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "CS340",
+      "course_title": "Professional Practices",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Mr. Awais Khan",
+      "schedule": "Wednesday 13:30-16:40",
+      "room": "Room 822",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Professional Practices",
+      "CS340",
+      "Section A",
+      "Semester 8",
+      "BS (Artificial Intelligence)",
+      "Mr. Awais Khan",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 822"
+    ],
+    "tags": [
+      "SCH-CS340-AI8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  },
+  {
+    "id": "SCH-CS201-AI8-A",
+    "content": "Discrete Structures (CS201) is offered in BS (Artificial Intelligence), Semester 8, Section A during Spring 2026. It is taught by Dr. Aman Ullah. Schedule: Thursday 09:35-13:30. Room: Room 831.",
+    "metadata": {
+      "type": "schedule",
+      "category": "timetable",
+      "institution": "Hazara University",
+      "department": "BS (Artificial Intelligence)",
+      "course_code": "CS201",
+      "course_title": "Discrete Structures",
+      "semester": "Semester 8",
+      "section": "A",
+      "teacher": "Dr. Aman Ullah",
+      "schedule": "Thursday 09:35-13:30",
+      "room": "Room 831",
+      "session": "Spring 2026"
+    },
+    "keywords": [
+      "Discrete Structures",
+      "CS201",
+      "Section A",
+      "Semester 8",
+      "BS (Artificial Intelligence)",
+      "Dr. Aman Ullah",
+      "Spring 2026",
+      "timetable",
+      "schedule",
+      "Room 831"
+    ],
+    "tags": [
+      "SCH-CS201-AI8-A",
+      "schedule",
+      "timetable",
+      "Spring 2026"
+    ]
+  }
+]

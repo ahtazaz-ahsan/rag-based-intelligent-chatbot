@@ -1,0 +1,135 @@
+[
+  {
+    "id": "HR-01",
+    "content": "Hostel admission at Hazara University is open to students enrolled in BS programs of the CS & IT department. Priority is given to students coming from distant areas. Students must apply for hostel accommodation at the start of each semester through the hostel office. Admission is not automatic and depends on availability of seats.",
+    "metadata": {
+      "type": "hostel_policy",
+      "category": "admission",
+      "institution": "Hazara University",
+      "department": "CS & IT"
+    },
+    "keywords": ["hostel", "admission", "accommodation", "apply", "seats", "enrollment"],
+    "tags": ["HR-01", "hostel_admission"]
+  },
+  {
+    "id": "HR-02",
+    "content": "Hostel residents must vacate their rooms at the end of each semester. Re-admission to the hostel for the next semester requires a fresh application. Students on academic probation (CGPA below 2.00) may not be eligible for hostel accommodation.",
+    "metadata": {
+      "type": "hostel_policy",
+      "category": "admission",
+      "institution": "Hazara University"
+    },
+    "keywords": ["hostel", "vacate", "re-admission", "semester", "CGPA", "probation"],
+    "tags": ["HR-02", "hostel_admission"]
+  },
+  {
+    "id": "HR-03",
+    "content": "Hostel timings are strictly enforced. Students must return to the hostel by 9:00 PM on weekdays and 10:00 PM on Fridays and Saturdays. Entry after closing time requires prior written permission from the hostel warden. Repeated late entries may result in disciplinary action or cancellation of hostel accommodation.",
+    "metadata": {
+      "type": "hostel_policy",
+      "category": "timings",
+      "institution": "Hazara University"
+    },
+    "keywords": ["hostel", "timing", "curfew", "warden", "entry", "9 PM", "10 PM"],
+    "tags": ["HR-03", "hostel_timings"]
+  },
+  {
+    "id": "HR-04",
+    "content": "Hostel residents are required to maintain cleanliness and discipline in their rooms and common areas. Students are responsible for keeping their rooms tidy. Damage to hostel property will result in a fine and the student will be charged for repair or replacement. Littering in common areas is strictly prohibited.",
+    "metadata": {
+      "type": "hostel_policy",
+      "category": "discipline",
+      "institution": "Hazara University"
+    },
+    "keywords": ["hostel", "cleanliness", "discipline", "damage", "fine", "property"],
+    "tags": ["HR-04", "hostel_discipline"]
+  },
+  {
+    "id": "HR-05",
+    "content": "Hostel residents are strictly prohibited from bringing or consuming alcohol, drugs, or any other illegal substances on hostel premises. Smoking is not allowed inside hostel buildings. Violation of this rule will result in immediate expulsion from the hostel and may lead to disciplinary proceedings at the university level.",
+    "metadata": {
+      "type": "hostel_policy",
+      "category": "prohibited_items",
+      "institution": "Hazara University"
+    },
+    "keywords": ["hostel", "alcohol", "drugs", "smoking", "prohibited", "expulsion"],
+    "tags": ["HR-05", "hostel_prohibited"]
+  },
+  {
+    "id": "HR-06",
+    "content": "Visitors are not allowed inside hostel rooms. Guests may only be met in the designated visitor lounge during visiting hours, which are 4:00 PM to 7:00 PM on weekdays and 10:00 AM to 7:00 PM on weekends. Overnight stay of any visitor is strictly prohibited.",
+    "metadata": {
+      "type": "hostel_policy",
+      "category": "visitors",
+      "institution": "Hazara University"
+    },
+    "keywords": ["hostel", "visitors", "guests", "visiting hours", "lounge", "overnight"],
+    "tags": ["HR-06", "hostel_visitors"]
+  },
+  {
+    "id": "HR-07",
+    "content": "Hostel fee must be paid at the start of each semester along with tuition fees. The hostel fee covers accommodation and basic utilities. Mess charges are separate and billed monthly. Students who fail to pay hostel dues on time will be issued a warning; continued non-payment may result in cancellation of accommodation.",
+    "metadata": {
+      "type": "hostel_policy",
+      "category": "fees",
+      "institution": "Hazara University"
+    },
+    "keywords": ["hostel", "fee", "charges", "mess", "payment", "dues", "utilities"],
+    "tags": ["HR-07", "hostel_fees"]
+  },
+  {
+    "id": "HR-08",
+    "content": "Students wishing to leave the hostel overnight or for the weekend must obtain a gate pass from the hostel warden. The gate pass requires the signature of the student's parent or guardian and must be submitted at least one day in advance. Leaving without a gate pass is a serious disciplinary offense.",
+    "metadata": {
+      "type": "hostel_policy",
+      "category": "gate_pass",
+      "institution": "Hazara University"
+    },
+    "keywords": ["hostel", "gate pass", "overnight", "weekend", "warden", "guardian", "leave"],
+    "tags": ["HR-08", "hostel_gate_pass"]
+  },
+  {
+    "id": "HR-09",
+    "content": "Noise must be kept to a minimum in the hostel, especially during study hours from 9:00 PM to 11:00 PM and after lights-out at 11:00 PM. Playing loud music, shouting, or any activity that disturbs other residents is prohibited. Lights-out is mandatory at 11:00 PM on weekdays.",
+    "metadata": {
+      "type": "hostel_policy",
+      "category": "conduct",
+      "institution": "Hazara University"
+    },
+    "keywords": ["hostel", "noise", "study hours", "lights out", "quiet", "conduct"],
+    "tags": ["HR-09", "hostel_conduct"]
+  },
+  {
+    "id": "HR-10",
+    "content": "In case of any medical emergency in the hostel, the hostel warden must be immediately informed. The university has a first aid facility available at the hostel office. For serious cases, the university will arrange transport to the nearest hospital. Students are advised to keep their medical records and emergency contact numbers updated with the hostel office.",
+    "metadata": {
+      "type": "hostel_policy",
+      "category": "medical",
+      "institution": "Hazara University"
+    },
+    "keywords": ["hostel", "medical", "emergency", "first aid", "hospital", "warden", "health"],
+    "tags": ["HR-10", "hostel_medical"]
+  },
+  {
+    "id": "HR-11",
+    "content": "Use of electric appliances such as heaters, irons, or personal kettles in hostel rooms is subject to approval by the hostel warden. Unauthorized use of high-wattage electrical appliances is prohibited due to fire hazard and overloading concerns. Laptops and mobile phone chargers are permitted.",
+    "metadata": {
+      "type": "hostel_policy",
+      "category": "appliances",
+      "institution": "Hazara University"
+    },
+    "keywords": ["hostel", "appliances", "heater", "iron", "electrical", "fire", "laptop"],
+    "tags": ["HR-11", "hostel_appliances"]
+  },
+  {
+    "id": "HR-12",
+    "content": "Ragging, bullying, or harassment of any kind is strictly prohibited in the hostel. Any student found involved in ragging or bullying will face immediate expulsion from the hostel and strict disciplinary action by the university. Students who experience ragging or bullying should report it to the hostel warden or the university administration immediately.",
+    "metadata": {
+      "type": "hostel_policy",
+      "category": "anti_ragging",
+      "institution": "Hazara University"
+    },
+    "keywords": ["hostel", "ragging", "bullying", "harassment", "expulsion", "report"],
+    "tags": ["HR-12", "hostel_anti_ragging"]
+  }
+]
